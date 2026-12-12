@@ -1318,11 +1318,7 @@
    "detail": "EBIT covers interest only -0.1x"
   }
  ],
- "results_date": {
-  "date": "[]",
-  "purpose": "Earnings (Yahoo)",
-  "days_away": null
- },
+ "results_date": null,
  "insiders": {
   "buy_cr": 0.0,
   "sell_cr": 0.0,

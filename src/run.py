@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 import traceback
 from datetime import datetime, timezone, timedelta
@@ -102,8 +103,10 @@ def analyse_one(entry, st, notify=True):
     insiders = nse.insider_trades(sym)
     pledge_pct = nse.pledge(sym)
     results = nse.next_results_date(sym)
-    if not results and d["calendar"].get("Earnings Date"):
-        results = {"date": d["calendar"]["Earnings Date"][:10], "purpose": "Earnings (Yahoo)", "days_away": None}
+    m = re.search(r"\d{4}-\d{2}-\d{2}", d["calendar"].get("Earnings Date", ""))
+    if not results and m:
+        days = (datetime.fromisoformat(m.group()).date() - now().date()).days
+        results = {"date": m.group(), "purpose": "Earnings (Yahoo)", "days_away": days} if days >= 0 else None
     nums = metrics.analyse_numbers(info, fin, {"pledge_pct": pledge_pct})
     tech = technicals.analyse(d["history"])
 

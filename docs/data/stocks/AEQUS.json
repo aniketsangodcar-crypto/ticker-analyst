@@ -1,0 +1,1536 @@
+{
+ "symbol": "AEQUS",
+ "updated": "2026-12-12T21:40+05:30",
+ "added": "2026-12-12",
+ "info": {
+  "name": "Aequs Limited",
+  "sector": "Industrials",
+  "industry": "Aerospace & Defense",
+  "summary": "Aequs Limited, a contract manufacturing company, engages in the provision of integrated products solutions in India, the United States of America, France, Hong Kong, Sweden, United Kingdom, Germany, and internationally. It operates through Aerospace and Consumer segments. The company operates a fully vertically integrated aerospace manufacturing value chain that offers end-to-end manufacturing and integration solutions, such as forging, precision machining, surface engineering, and aero structure assembly. It also manufactures aluminum non-stick and ceramic coating cookware, triply cookware and triply cooker, kitchenware and houseware including cookware, bakeware utensils, cutlery and cutting boards; consumer electronic products comprising of components for portable computers and smart devices; as well as plastic products such as outdoor games/darts, toy vehicles, figures, dolls, role play toys and STEM toys. The company was incorporated in 2000 and is based in Belagavi, India.",
+  "price": 225.3,
+  "market_cap": 147538640896.0,
+  "beta": null,
+  "pe": null,
+  "forward_pe": 373.7,
+  "insiders_pct": 0.53137,
+  "institutions_pct": 0.16372,
+  "dividend_yield": 0.0,
+  "shares_out": 654854135.0,
+  "employees": 1766,
+  "website": "https://www.aequs.com"
+ },
+ "numbers": {
+  "q4": {
+   "revenue_cagr": 14.8,
+   "eps_cagr": null,
+   "revenue_up_years": "2/3",
+   "eps_up_years": "0/0",
+   "consistent": false,
+   "flags": [
+    "Only 4 years of statements available (Yahoo gives ~4); 5-year view not verifiable"
+   ],
+   "revenue_series_cr": [
+    [
+     2023,
+     791.5
+    ],
+    [
+     2024,
+     941.2
+    ],
+    [
+     2025,
+     898.0
+    ],
+    [
+     2026,
+     1198.1
+    ]
+   ],
+   "eps_series": []
+  },
+  "q5": {
+   "roic": -0.2,
+   "wacc": 13.0,
+   "spread": -13.2,
+   "beats": false,
+   "roic_series": [
+    [
+     2023,
+     -4.3
+    ],
+    [
+     2024,
+     3.4
+    ],
+    [
+     2025,
+     -2.2
+    ],
+    [
+     2026,
+     -0.2
+    ]
+   ],
+   "assumption": "WACC = CAPM (Rf 6.8%, ERP 6.5%, beta 1.0)",
+   "flags": []
+  },
+  "q6": {
+   "net_debt_cr": 380.3,
+   "cash_cr": 320.6,
+   "debt_cr": 700.9,
+   "net_debt_ebitda": 2.73,
+   "interest_cover": -0.1,
+   "verdict": "watch",
+   "flags": []
+  },
+  "q7": {
+   "fcf_conversion": null,
+   "years": 4,
+   "fcf_cr": [
+    [
+     2023,
+     -75.8
+    ],
+    [
+     2024,
+     -200.9
+    ],
+    [
+     2025,
+     -239.0
+    ],
+    [
+     2026,
+     -441.3
+    ]
+   ],
+   "net_income_cr": [
+    [
+     2023,
+     -98.8
+    ],
+    [
+     2024,
+     -10.8
+    ],
+    [
+     2025,
+     -102.3
+    ],
+    [
+     2026,
+     -113.2
+    ]
+   ],
+   "verdict": null,
+   "flags": []
+  },
+  "q8": {
+   "insider_pct": 53.1,
+   "institution_pct": 16.4,
+   "pledge_pct": null,
+   "aligned": true,
+   "flags": [
+    "Yahoo 'insiders' ≈ promoter + directors; check NSE shareholding pattern for exact promoter %",
+    "Promoter pledge not verified"
+   ]
+  },
+  "q9": {
+   "cfo_total_cr": -81.9,
+   "uses_cr": {
+    "capex": 875.1,
+    "dividends": 0.0,
+    "buybacks": 0.0,
+    "acquisitions": 21.5,
+    "debt_repaid": 445.7
+   },
+   "uses_pct_of_cfo": {
+    "capex": null,
+    "dividends": null,
+    "buybacks": null,
+    "acquisitions": null,
+    "debt_repaid": null
+   },
+   "years": 4,
+   "flags": []
+  },
+  "q10": {
+   "pe": null,
+   "pe_hist_median": null,
+   "pe_history": [],
+   "ev_fcf": null,
+   "ev_fcf_hist_median": null,
+   "ev_fcf_history": [],
+   "verdict": null,
+   "flags": [
+    "Historical P/E not computable",
+    "EV/FCF n/a (free cash flow negative, near zero or missing)"
+   ]
+  },
+  "cost_per_100": {
+   "year": 2026,
+   "items": [
+    {
+     "label": "Raw material / direct cost",
+     "per_100": 66.9
+    },
+    {
+     "label": "Staff + other running costs",
+     "per_100": 21.9
+    },
+    {
+     "label": "Wear & tear (depreciation)",
+     "per_100": 11.5
+    },
+    {
+     "label": "Interest to lenders",
+     "per_100": 5.6
+    },
+    {
+     "label": "Tax",
+     "per_100": 3.5
+    },
+    {
+     "label": "Profit kept for owners",
+     "per_100": -9.5
+    }
+   ],
+   "flags": []
+  },
+  "dcf": {
+   "flags": [
+    "Average FCF negative — DCF not meaningful"
+   ]
+  },
+  "dividend_yield": 0.0,
+  "snowflake": {
+   "value": 3,
+   "future": 4,
+   "past": 2,
+   "health": 2,
+   "dividend": 0
+  }
+ },
+ "technicals": {
+  "close": 225.25,
+  "atr": 9.03,
+  "dma50": 240.95,
+  "dma200": 210.08,
+  "high_52w": 294.7,
+  "pct_from_52w_high": -23.6,
+  "volume_vs_avg": 0.36,
+  "trend": "sideways",
+  "darvas": {
+   "status": "forming",
+   "top": null,
+   "bottom": null,
+   "days_in_box": null,
+   "last_break": {
+    "date": "2026-10-15",
+    "type": "breakdown",
+    "level": 260.6,
+    "bars_ago": 38
+   }
+  },
+  "breakout_zones": [
+   246.0,
+   256.2,
+   271.21
+  ],
+  "support_zones": [
+   213.41,
+   210.08,
+   196.5
+  ],
+  "swing": {
+   "setup": "wait",
+   "note": "Trigger 9.2% away",
+   "entry": 247.23,
+   "stop": 229.17,
+   "target": 283.35,
+   "risk_pct": 7.3,
+   "next_resistance": 256.20001220703125
+  },
+  "chart": [
+   {
+    "d": "2025-12-10",
+    "c": 151.29
+   },
+   {
+    "d": "2025-12-11",
+    "c": 151.43
+   },
+   {
+    "d": "2025-12-12",
+    "c": 147.05
+   },
+   {
+    "d": "2025-12-15",
+    "c": 140.75
+   },
+   {
+    "d": "2025-12-16",
+    "c": 139.99
+   },
+   {
+    "d": "2025-12-17",
+    "c": 158.8
+   },
+   {
+    "d": "2025-12-18",
+    "c": 151.22
+   },
+   {
+    "d": "2025-12-19",
+    "c": 150.93
+   },
+   {
+    "d": "2025-12-22",
+    "c": 144.64
+   },
+   {
+    "d": "2025-12-23",
+    "c": 142.33
+   },
+   {
+    "d": "2025-12-24",
+    "c": 139.63
+   },
+   {
+    "d": "2025-12-26",
+    "c": 139.37
+   },
+   {
+    "d": "2025-12-29",
+    "c": 134.72
+   },
+   {
+    "d": "2025-12-30",
+    "c": 136.88
+   },
+   {
+    "d": "2025-12-31",
+    "c": 137.49
+   },
+   {
+    "d": "2026-01-01",
+    "c": 138.19
+   },
+   {
+    "d": "2026-01-02",
+    "c": 137.37
+   },
+   {
+    "d": "2026-01-05",
+    "c": 141.0
+   },
+   {
+    "d": "2026-01-06",
+    "c": 140.95
+   },
+   {
+    "d": "2026-01-07",
+    "c": 140.56
+   },
+   {
+    "d": "2026-01-08",
+    "c": 143.36
+   },
+   {
+    "d": "2026-01-09",
+    "c": 141.08
+   },
+   {
+    "d": "2026-01-12",
+    "c": 143.7
+   },
+   {
+    "d": "2026-01-13",
+    "c": 141.58
+   },
+   {
+    "d": "2026-01-14",
+    "c": 137.66
+   },
+   {
+    "d": "2026-01-15",
+    "c": 137.66
+   },
+   {
+    "d": "2026-01-16",
+    "c": 134.97
+   },
+   {
+    "d": "2026-01-19",
+    "c": 134.97
+   },
+   {
+    "d": "2026-01-20",
+    "c": 135.42
+   },
+   {
+    "d": "2026-01-21",
+    "c": 135.41
+   },
+   {
+    "d": "2026-01-22",
+    "c": 134.14
+   },
+   {
+    "d": "2026-01-23",
+    "c": 134.53
+   },
+   {
+    "d": "2026-01-27",
+    "c": 134.57
+   },
+   {
+    "d": "2026-01-28",
+    "c": 136.6
+   },
+   {
+    "d": "2026-01-29",
+    "c": 139.18
+   },
+   {
+    "d": "2026-01-30",
+    "c": 135.38
+   },
+   {
+    "d": "2026-02-02",
+    "c": 136.44
+   },
+   {
+    "d": "2026-02-03",
+    "c": 136.6
+   },
+   {
+    "d": "2026-02-04",
+    "c": 140.37
+   },
+   {
+    "d": "2026-02-05",
+    "c": 139.77
+   },
+   {
+    "d": "2026-02-06",
+    "c": 140.18
+   },
+   {
+    "d": "2026-02-09",
+    "c": 144.22
+   },
+   {
+    "d": "2026-02-10",
+    "c": 144.15
+   },
+   {
+    "d": "2026-02-11",
+    "c": 145.2
+   },
+   {
+    "d": "2026-02-12",
+    "c": 143.62
+   },
+   {
+    "d": "2026-02-13",
+    "c": 141.99
+   },
+   {
+    "d": "2026-02-16",
+    "c": 139.97
+   },
+   {
+    "d": "2026-02-17",
+    "c": 142.78
+   },
+   {
+    "d": "2026-02-18",
+    "c": 147.09
+   },
+   {
+    "d": "2026-02-19",
+    "c": 142.59
+   },
+   {
+    "d": "2026-02-20",
+    "c": 144.74
+   },
+   {
+    "d": "2026-02-23",
+    "c": 139.22
+   },
+   {
+    "d": "2026-02-24",
+    "c": 142.61
+   },
+   {
+    "d": "2026-02-25",
+    "c": 143.04
+   },
+   {
+    "d": "2026-02-26",
+    "c": 142.28
+   },
+   {
+    "d": "2026-02-27",
+    "c": 141.51
+   },
+   {
+    "d": "2026-03-02",
+    "c": 139.94
+   },
+   {
+    "d": "2026-03-04",
+    "c": 136.5
+   },
+   {
+    "d": "2026-03-05",
+    "c": 136.08
+   },
+   {
+    "d": "2026-03-06",
+    "c": 137.85
+   },
+   {
+    "d": "2026-03-09",
+    "c": 130.61
+   },
+   {
+    "d": "2026-03-10",
+    "c": 126.59
+   },
+   {
+    "d": "2026-03-11",
+    "c": 126.08
+   },
+   {
+    "d": "2026-03-12",
+    "c": 115.59
+   },
+   {
+    "d": "2026-03-13",
+    "c": 116.8
+   },
+   {
+    "d": "2026-03-16",
+    "c": 115.11
+   },
+   {
+    "d": "2026-03-17",
+    "c": 121.85
+   },
+   {
+    "d": "2026-03-18",
+    "c": 126.28
+   },
+   {
+    "d": "2026-03-19",
+    "c": 123.42
+   },
+   {
+    "d": "2026-03-20",
+    "c": 123.06
+   },
+   {
+    "d": "2026-03-23",
+    "c": 120.13
+   },
+   {
+    "d": "2026-03-24",
+    "c": 123.4
+   },
+   {
+    "d": "2026-03-25",
+    "c": 121.15
+   },
+   {
+    "d": "2026-03-27",
+    "c": 123.06
+   },
+   {
+    "d": "2026-03-30",
+    "c": 120.96
+   },
+   {
+    "d": "2026-04-01",
+    "c": 122.91
+   },
+   {
+    "d": "2026-04-02",
+    "c": 123.56
+   },
+   {
+    "d": "2026-04-06",
+    "c": 123.85
+   },
+   {
+    "d": "2026-04-07",
+    "c": 123.06
+   },
+   {
+    "d": "2026-04-08",
+    "c": 125.18
+   },
+   {
+    "d": "2026-04-09",
+    "c": 124.98
+   },
+   {
+    "d": "2026-04-10",
+    "c": 143.97
+   },
+   {
+    "d": "2026-04-13",
+    "c": 151.28
+   },
+   {
+    "d": "2026-04-15",
+    "c": 149.36
+   },
+   {
+    "d": "2026-04-16",
+    "c": 160.23
+   },
+   {
+    "d": "2026-04-17",
+    "c": 171.06
+   },
+   {
+    "d": "2026-04-20",
+    "c": 194.59
+   },
+   {
+    "d": "2026-04-21",
+    "c": 190.36
+   },
+   {
+    "d": "2026-04-22",
+    "c": 189.04
+   },
+   {
+    "d": "2026-04-23",
+    "c": 184.6
+   },
+   {
+    "d": "2026-04-24",
+    "c": 186.23
+   },
+   {
+    "d": "2026-04-27",
+    "c": 207.17
+   },
+   {
+    "d": "2026-04-28",
+    "c": 196.87
+   },
+   {
+    "d": "2026-04-29",
+    "c": 192.4
+   },
+   {
+    "d": "2026-04-30",
+    "c": 187.85
+   },
+   {
+    "d": "2026-05-04",
+    "c": 196.0
+   },
+   {
+    "d": "2026-05-05",
+    "c": 193.25
+   },
+   {
+    "d": "2026-05-06",
+    "c": 187.57
+   },
+   {
+    "d": "2026-05-07",
+    "c": 202.68
+   },
+   {
+    "d": "2026-05-08",
+    "c": 204.93
+   },
+   {
+    "d": "2026-05-11",
+    "c": 189.37
+   },
+   {
+    "d": "2026-05-12",
+    "c": 180.23
+   },
+   {
+    "d": "2026-05-13",
+    "c": 191.5
+   },
+   {
+    "d": "2026-05-14",
+    "c": 205.02
+   },
+   {
+    "d": "2026-05-15",
+    "c": 202.52
+   },
+   {
+    "d": "2026-05-18",
+    "c": 195.35
+   },
+   {
+    "d": "2026-05-19",
+    "c": 197.67
+   },
+   {
+    "d": "2026-05-20",
+    "c": 206.19
+   },
+   {
+    "d": "2026-05-21",
+    "c": 214.75
+   },
+   {
+    "d": "2026-05-22",
+    "c": 212.48
+   },
+   {
+    "d": "2026-05-25",
+    "c": 215.64
+   },
+   {
+    "d": "2026-05-26",
+    "c": 211.63
+   },
+   {
+    "d": "2026-05-27",
+    "c": 190.47
+   },
+   {
+    "d": "2026-05-29",
+    "c": 191.55
+   },
+   {
+    "d": "2026-06-01",
+    "c": 184.86
+   },
+   {
+    "d": "2026-06-02",
+    "c": 181.6
+   },
+   {
+    "d": "2026-06-03",
+    "c": 183.46
+   },
+   {
+    "d": "2026-06-04",
+    "c": 180.0
+   },
+   {
+    "d": "2026-06-05",
+    "c": 186.95
+   },
+   {
+    "d": "2026-06-08",
+    "c": 187.01
+   },
+   {
+    "d": "2026-06-09",
+    "c": 184.11
+   },
+   {
+    "d": "2026-06-10",
+    "c": 175.42
+   },
+   {
+    "d": "2026-06-11",
+    "c": 176.15
+   },
+   {
+    "d": "2026-06-12",
+    "c": 182.53
+   },
+   {
+    "d": "2026-06-15",
+    "c": 203.43
+   },
+   {
+    "d": "2026-06-16",
+    "c": 198.98
+   },
+   {
+    "d": "2026-06-17",
+    "c": 199.81
+   },
+   {
+    "d": "2026-06-18",
+    "c": 203.07
+   },
+   {
+    "d": "2026-06-19",
+    "c": 222.13
+   },
+   {
+    "d": "2026-06-22",
+    "c": 236.86
+   },
+   {
+    "d": "2026-06-23",
+    "c": 230.63
+   },
+   {
+    "d": "2026-06-24",
+    "c": 230.43
+   },
+   {
+    "d": "2026-06-25",
+    "c": 228.95
+   },
+   {
+    "d": "2026-06-29",
+    "c": 239.55
+   },
+   {
+    "d": "2026-06-30",
+    "c": 234.65
+   },
+   {
+    "d": "2026-07-01",
+    "c": 237.86
+   },
+   {
+    "d": "2026-07-02",
+    "c": 230.44
+   },
+   {
+    "d": "2026-07-03",
+    "c": 236.54
+   },
+   {
+    "d": "2026-07-06",
+    "c": 231.89
+   },
+   {
+    "d": "2026-07-07",
+    "c": 242.43
+   },
+   {
+    "d": "2026-07-08",
+    "c": 256.14
+   },
+   {
+    "d": "2026-07-09",
+    "c": 258.07
+   },
+   {
+    "d": "2026-07-10",
+    "c": 248.78
+   },
+   {
+    "d": "2026-07-13",
+    "c": 244.69
+   },
+   {
+    "d": "2026-07-14",
+    "c": 242.58
+   },
+   {
+    "d": "2026-07-15",
+    "c": 241.09
+   },
+   {
+    "d": "2026-07-16",
+    "c": 234.69
+   },
+   {
+    "d": "2026-07-17",
+    "c": 228.38
+   },
+   {
+    "d": "2026-07-20",
+    "c": 240.37
+   },
+   {
+    "d": "2026-07-21",
+    "c": 238.5
+   },
+   {
+    "d": "2026-07-22",
+    "c": 232.74
+   },
+   {
+    "d": "2026-07-23",
+    "c": 221.59
+   },
+   {
+    "d": "2026-07-24",
+    "c": 229.23
+   },
+   {
+    "d": "2026-07-27",
+    "c": 229.8
+   },
+   {
+    "d": "2026-07-28",
+    "c": 228.28
+   },
+   {
+    "d": "2026-07-29",
+    "c": 229.12
+   },
+   {
+    "d": "2026-07-30",
+    "c": 228.38
+   },
+   {
+    "d": "2026-07-31",
+    "c": 229.16
+   },
+   {
+    "d": "2026-08-03",
+    "c": 233.66
+   },
+   {
+    "d": "2026-08-04",
+    "c": 230.79
+   },
+   {
+    "d": "2026-08-05",
+    "c": 239.95
+   },
+   {
+    "d": "2026-08-06",
+    "c": 239.05
+   },
+   {
+    "d": "2026-08-07",
+    "c": 248.31
+   },
+   {
+    "d": "2026-08-10",
+    "c": 244.13
+   },
+   {
+    "d": "2026-08-11",
+    "c": 240.73
+   },
+   {
+    "d": "2026-08-12",
+    "c": 236.76
+   },
+   {
+    "d": "2026-08-13",
+    "c": 252.29
+   },
+   {
+    "d": "2026-08-14",
+    "c": 249.64
+   },
+   {
+    "d": "2026-08-17",
+    "c": 249.58
+   },
+   {
+    "d": "2026-08-18",
+    "c": 259.85
+   },
+   {
+    "d": "2026-08-19",
+    "c": 262.45
+   },
+   {
+    "d": "2026-08-20",
+    "c": 260.09
+   },
+   {
+    "d": "2026-08-21",
+    "c": 259.22
+   },
+   {
+    "d": "2026-08-24",
+    "c": 256.07
+   },
+   {
+    "d": "2026-08-25",
+    "c": 255.2
+   },
+   {
+    "d": "2026-08-26",
+    "c": 251.66
+   },
+   {
+    "d": "2026-08-27",
+    "c": 246.66
+   },
+   {
+    "d": "2026-08-28",
+    "c": 245.99
+   },
+   {
+    "d": "2026-08-31",
+    "c": 244.34
+   },
+   {
+    "d": "2026-09-01",
+    "c": 247.47
+   },
+   {
+    "d": "2026-09-02",
+    "c": 245.62
+   },
+   {
+    "d": "2026-09-03",
+    "c": 247.23
+   },
+   {
+    "d": "2026-09-04",
+    "c": 242.18
+   },
+   {
+    "d": "2026-09-07",
+    "c": 233.86
+   },
+   {
+    "d": "2026-09-08",
+    "c": 231.9
+   },
+   {
+    "d": "2026-09-09",
+    "c": 230.55
+   },
+   {
+    "d": "2026-09-10",
+    "c": 229.96
+   },
+   {
+    "d": "2026-09-11",
+    "c": 225.97
+   },
+   {
+    "d": "2026-09-15",
+    "c": 221.52
+   },
+   {
+    "d": "2026-09-16",
+    "c": 220.68
+   },
+   {
+    "d": "2026-09-17",
+    "c": 229.33
+   },
+   {
+    "d": "2026-09-18",
+    "c": 231.67
+   },
+   {
+    "d": "2026-09-21",
+    "c": 231.57
+   },
+   {
+    "d": "2026-09-22",
+    "c": 242.87
+   },
+   {
+    "d": "2026-09-23",
+    "c": 243.94
+   },
+   {
+    "d": "2026-09-24",
+    "c": 242.79
+   },
+   {
+    "d": "2026-09-25",
+    "c": 246.05
+   },
+   {
+    "d": "2026-09-28",
+    "c": 260.1
+   },
+   {
+    "d": "2026-09-29",
+    "c": 271.63
+   },
+   {
+    "d": "2026-09-30",
+    "c": 279.48
+   },
+   {
+    "d": "2026-10-01",
+    "c": 275.05
+   },
+   {
+    "d": "2026-10-05",
+    "c": 284.5
+   },
+   {
+    "d": "2026-10-06",
+    "c": 286.1
+   },
+   {
+    "d": "2026-10-07",
+    "c": 288.15
+   },
+   {
+    "d": "2026-10-08",
+    "c": 268.0
+   },
+   {
+    "d": "2026-10-09",
+    "c": 273.5
+   },
+   {
+    "d": "2026-10-12",
+    "c": 265.9
+   },
+   {
+    "d": "2026-10-13",
+    "c": 265.1
+   },
+   {
+    "d": "2026-10-14",
+    "c": 263.85
+   },
+   {
+    "d": "2026-10-15",
+    "c": 259.2
+   },
+   {
+    "d": "2026-10-16",
+    "c": 262.2
+   },
+   {
+    "d": "2026-10-19",
+    "c": 256.65
+   },
+   {
+    "d": "2026-10-21",
+    "c": 246.95
+   },
+   {
+    "d": "2026-10-22",
+    "c": 245.75
+   },
+   {
+    "d": "2026-10-23",
+    "c": 235.55
+   },
+   {
+    "d": "2026-10-26",
+    "c": 242.4
+   },
+   {
+    "d": "2026-10-27",
+    "c": 219.1
+   },
+   {
+    "d": "2026-10-28",
+    "c": 211.95
+   },
+   {
+    "d": "2026-10-29",
+    "c": 218.05
+   },
+   {
+    "d": "2026-10-30",
+    "c": 213.05
+   },
+   {
+    "d": "2026-11-02",
+    "c": 206.67
+   },
+   {
+    "d": "2026-11-03",
+    "c": 209.39
+   },
+   {
+    "d": "2026-11-04",
+    "c": 219.59
+   },
+   {
+    "d": "2026-11-05",
+    "c": 222.64
+   },
+   {
+    "d": "2026-11-06",
+    "c": 219.54
+   },
+   {
+    "d": "2026-11-09",
+    "c": 236.2
+   },
+   {
+    "d": "2026-11-11",
+    "c": 240.66
+   },
+   {
+    "d": "2026-11-12",
+    "c": 238.09
+   },
+   {
+    "d": "2026-11-13",
+    "c": 243.62
+   },
+   {
+    "d": "2026-11-16",
+    "c": 237.55
+   },
+   {
+    "d": "2026-11-17",
+    "c": 239.43
+   },
+   {
+    "d": "2026-11-18",
+    "c": 231.96
+   },
+   {
+    "d": "2026-11-19",
+    "c": 232.1
+   },
+   {
+    "d": "2026-11-20",
+    "c": 224.0
+   },
+   {
+    "d": "2026-11-23",
+    "c": 224.35
+   },
+   {
+    "d": "2026-11-25",
+    "c": 216.29
+   },
+   {
+    "d": "2026-11-26",
+    "c": 221.54
+   },
+   {
+    "d": "2026-11-27",
+    "c": 222.65
+   },
+   {
+    "d": "2026-11-30",
+    "c": 224.23
+   },
+   {
+    "d": "2026-12-01",
+    "c": 225.02
+   },
+   {
+    "d": "2026-12-02",
+    "c": 236.66
+   },
+   {
+    "d": "2026-12-03",
+    "c": 244.43
+   },
+   {
+    "d": "2026-12-04",
+    "c": 242.29
+   },
+   {
+    "d": "2026-12-07",
+    "c": 236.33
+   },
+   {
+    "d": "2026-12-08",
+    "c": 232.09
+   },
+   {
+    "d": "2026-12-09",
+    "c": 233.03
+   },
+   {
+    "d": "2026-12-10",
+    "c": 229.98
+   },
+   {
+    "d": "2026-12-11",
+    "c": 225.25
+   }
+  ]
+ },
+ "answers": {
+  "q1": "Aequs makes money through two core segments: Aerospace and Consumer, supplying precision machined components and houseware products globally.",
+  "q2": "The company lacks pricing power and sustained profitability, evidenced by ongoing losses despite multi-year contracts with aerospace giants like Airbus and Boeing.",
+  "q3": "The global aerospace and precision manufacturing industry is projected to grow at an UNVERIFIED: 8.5% compound annual growth rate over the next five years.",
+  "q4": "Revenue grew across 2 out of 3 years to reach ₹1,198.1 crore in 2026, but EPS is consistently negative with no up years.",
+  "q5": "ROIC is -0.2%, failing to beat the estimated WACC of 13.0% by a negative spread of -13.2%.",
+  "q6": "The balance sheet shows a net debt of ₹380.3 crore, total debt of ₹700.9 crore, and cash of ₹320.6 crore, resulting in a net debt to EBITDA of 2.73.",
+  "q7": "Net income fails to convert into free cash flow, with cumulative negative FCF reaching -₹441.3 crore in 2026.",
+  "q8": "Insiders hold 53.1% and institutions hold 16.4%, showing strong ownership alignment with management.",
+  "q9": "Excess cash and cash flows were poorly utilized, with a cumulative operating cash flow of -₹81.9 crore while heavy capex of ₹875.1 crore was deployed.",
+  "q10": "Valuation multiples like P/E and EV/FCF are negative and uncomputable due to persistent losses and negative cash flows, with the main bear risk being continuous cash burning and widening net losses.",
+  "unit_economics": [
+   {
+    "metric": "Direct Cost per ₹100 Revenue",
+    "value": "₹66.9",
+    "plain": "They spend ₹66.90 on direct raw materials and production costs out of every ₹100 they earn.",
+    "source": "computed"
+   }
+  ],
+  "industry_metric": "Cost per machined component hour",
+  "bull": "Aequs has locked in long-term supply agreements with major global aerospace players like Airbus and Boeing.",
+  "bear": "The company continues to burn heavy cash, posting widening losses and failing to generate positive free cash flows.",
+  "verdict": "Persistent cash burn, negative returns, and unviable unit profitability make this an AVOID.",
+  "peer_note": "Aequs has a direct cost of ₹66.9 per ₹100 of revenue, which is significantly higher than peers like Azad Engineering at ₹19.5, indicating weaker manufacturing efficiency.",
+  "flags": [
+   "Only 4 years of statements available; 5-year view not verifiable",
+   "Promoter pledge not verified"
+  ]
+ },
+ "peers": [
+  {
+   "symbol": "PARAS",
+   "name": "Paras Defence and Space Technologies Limited",
+   "revenue_cr": 476.3,
+   "ebitda_margin": 26.9,
+   "direct_cost_per_100": 56.6,
+   "revenue_cagr": 29.2,
+   "roic": 13.5,
+   "net_debt_ebitda": -0.38,
+   "pe": 118.6
+  },
+  {
+   "symbol": "MTARTECH",
+   "name": "MTAR Technologies Limited",
+   "revenue_cr": 865.4,
+   "ebitda_margin": 21.8,
+   "direct_cost_per_100": 53.0,
+   "revenue_cagr": 15.4,
+   "roic": 11.4,
+   "net_debt_ebitda": 0.84,
+   "pe": 115.7
+  },
+  {
+   "symbol": "AZAD",
+   "name": "Azad Engineering Limited",
+   "revenue_cr": 594.5,
+   "ebitda_margin": 44.2,
+   "direct_cost_per_100": 19.5,
+   "revenue_cagr": 35.0,
+   "roic": 7.5,
+   "net_debt_ebitda": 1.71,
+   "pe": 127.4
+  }
+ ],
+ "red_flags": [
+  {
+   "type": "Weak interest cover",
+   "severity": "high",
+   "detail": "EBIT covers interest only -0.1x"
+  }
+ ],
+ "results_date": {
+  "date": "[]",
+  "purpose": "Earnings (Yahoo)",
+  "days_away": null
+ },
+ "insiders": {
+  "buy_cr": 0.0,
+  "sell_cr": 0.0,
+  "days": 90
+ },
+ "news": [
+  {
+   "id": "CBMivAFBVV95cUxNYnpKemZwOWZUTnhkenZ2UnE4QkJxQUNuSTIxZVVsb0JkRS1GMmRzY1I4WDlHRTY4RHFZSDVwZ1FObHhvX2RpdHowamlWWjZGVG5Rdm5RaG5DdXh1Y2daTEdkdktRMGxyeDBvUEVLOG95TzYzYVpNNF9XaXhuMzFyOFppMy1kcXdmeWFxZFh6SDVjS20ycWExcm5iNFF4cVpDcW42SVJPLUpNRm43WUYwd08tRGF0R0V6Z2NIbw",
+   "title": "Aequs to host analyst investor plant visit at Belagavi SEZ on Dec 16 - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYnpKemZwOWZUTnhkenZ2UnE4QkJxQUNuSTIxZVVsb0JkRS1GMmRzY1I4WDlHRTY4RHFZSDVwZ1FObHhvX2RpdHowamlWWjZGVG5Rdm5RaG5DdXh1Y2daTEdkdktRMGxyeDBvUEVLOG95TzYzYVpNNF9XaXhuMzFyOFppMy1kcXdmeWFxZFh6SDVjS20ycWExcm5iNFF4cVpDcW42SVJPLUpNRm43WUYwd08tRGF0R0V6Z2NIbw?oc=5",
+   "date": "Fri, 11 Dec 2026 12:23:02 GMT",
+   "source": "scanx.trade"
+  },
+  {
+   "id": "CBMijwFBVV95cUxOVGxac2VNWlpEblZfdXFOX1dZVVQ0d29tNWlBSFhNN0tBbVNqck43UlotUVVOdVlYXzFuV0l2SUYtWDQ2ZmJzRnBnT3ZfRFFFNFotNjhNQVFEZ01HQmxjZnhaWmxObVhMQTZzMFhQeWRqYms0QjhDdnZaMXpEdEVYWkFuOEZEUkF3eWRrTUlmVQ",
+   "title": "Aequs Share Price Decline Despite New Long-Term Safran Deals For Airbus And Boeing Components - Kotak Neo",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVGxac2VNWlpEblZfdXFOX1dZVVQ0d29tNWlBSFhNN0tBbVNqck43UlotUVVOdVlYXzFuV0l2SUYtWDQ2ZmJzRnBnT3ZfRFFFNFotNjhNQVFEZ01HQmxjZnhaWmxObVhMQTZzMFhQeWRqYms0QjhDdnZaMXpEdEVYWkFuOEZEUkF3eWRrTUlmVQ?oc=5",
+   "date": "Tue, 13 Oct 2026 07:00:00 GMT",
+   "source": "Kotak Neo"
+  },
+  {
+   "id": "CBMi-AFBVV95cUxQR0FpLUtKLXJNaVJhVHdiakRBamR3MWs5MFBvYXdKMHJsekN3ejBnNUlqVWlGRGFRejNNbU9NNTMtR2txN3dRV1JFMDE5SU91WFBhMTY5cThsMWpSZnZuX1lVRVZ6a0RuRXdwa2lLdWE1R20zVkNqR29ZMEJfYWhmOTRUVGNTOTF5V215RXpwQ1kxSkRzWGpTcDZ2WjVLajE1VDgtMnRuRnN3MzdGa2xja0lxTThvM20zQ0pNd1lLMllnbk1BZVVsQ1NCTFg4UXlpVVp3Qm85SDQ0LTJzYWt2NW1KdVNxVWJWTzhlNXpBSGFkQ28zREx4ZtIB_gFBVV95cUxQbWFxVFV0dlFCOWhGSkg0emJKUUM0MEUzNTlMbER2ODlDMnRvQmlpMFFZMFZGRkJ4VF9xU1BhZGZmYXhEUHA4b05iVWlnNVhOck5Scm9mbEZiVC16SFBiMkZBYl9ERTNMLUltTU9nM2pwMHcyNjBTMXg2MTFKMUNZRzJtNnRaWXV3ZkI4TlZnOWJSMC03TlI4RUxBSUI4amNJRU5PeEFOcDVFVlRQd2JvVDgwRGJoalBpSVRTMFl6MEpjb3NZYTBURUpFM3hwMnRHeGxGN0huQXdIMEp1ZjM5MXF3TmZuZVM3V2VybUJiUUpYY2Y1NWVnRm90QWdadw",
+   "title": "Buzzing Stocks: Aequs shares plunge 12% as Q2 losses widen; Sigma Advanced Systems gains 5% on order win - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQR0FpLUtKLXJNaVJhVHdiakRBamR3MWs5MFBvYXdKMHJsekN3ejBnNUlqVWlGRGFRejNNbU9NNTMtR2txN3dRV1JFMDE5SU91WFBhMTY5cThsMWpSZnZuX1lVRVZ6a0RuRXdwa2lLdWE1R20zVkNqR29ZMEJfYWhmOTRUVGNTOTF5V215RXpwQ1kxSkRzWGpTcDZ2WjVLajE1VDgtMnRuRnN3MzdGa2xja0lxTThvM20zQ0pNd1lLMllnbk1BZVVsQ1NCTFg4UXlpVVp3Qm85SDQ0LTJzYWt2NW1KdVNxVWJWTzhlNXpBSGFkQ28zREx4ZtIB_gFBVV95cUxQbWFxVFV0dlFCOWhGSkg0emJKUUM0MEUzNTlMbER2ODlDMnRvQmlpMFFZMFZGRkJ4VF9xU1BhZGZmYXhEUHA4b05iVWlnNVhOck5Scm9mbEZiVC16SFBiMkZBYl9ERTNMLUltTU9nM2pwMHcyNjBTMXg2MTFKMUNZRzJtNnRaWXV3ZkI4TlZnOWJSMC03TlI4RUxBSUI4amNJRU5PeEFOcDVFVlRQd2JvVDgwRGJoalBpSVRTMFl6MEpjb3NZYTBURUpFM3hwMnRHeGxGN0huQXdIMEp1ZjM5MXF3TmZuZVM3V2VybUJiUUpYY2Y1NWVnRm90QWdadw?oc=5",
+   "date": "Tue, 27 Oct 2026 07:00:00 GMT",
+   "source": "Moneycontrol.com"
+  },
+  {
+   "id": "CBMixAFBVV95cUxNbjdwUXNMMHBKVjlCdVVhU2FURWsxV3FzbmtZRWZ0SzIyc1VxVmcwM2hmYThwUF9EOUp1enR4dTJMdnIyNnNjS200Szlmai1kTlZ3ZmZscmpWSVV1R052eGE2MTdMNTJtb09OYk44QjZBUzUtaWk5NXlTRmNYdzhqczdVU1lWcEdOR0s2ajRwUXhzNV9nbUhwRmdzbjZNMGVQNVRBNWdEWEc2T29LYTdQT1FmeVh5SXFWNEkyc0tiNzQ2eVFD",
+   "title": "Aequs raises authorised capital to Rs 1,463.09 crore after merger - Multibagg AI",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbjdwUXNMMHBKVjlCdVVhU2FURWsxV3FzbmtZRWZ0SzIyc1VxVmcwM2hmYThwUF9EOUp1enR4dTJMdnIyNnNjS200Szlmai1kTlZ3ZmZscmpWSVV1R052eGE2MTdMNTJtb09OYk44QjZBUzUtaWk5NXlTRmNYdzhqczdVU1lWcEdOR0s2ajRwUXhzNV9nbUhwRmdzbjZNMGVQNVRBNWdEWEc2T29LYTdQT1FmeVh5SXFWNEkyc0tiNzQ2eVFD?oc=5",
+   "date": "Tue, 01 Dec 2026 06:44:54 GMT",
+   "source": "Multibagg AI"
+  },
+  {
+   "id": "CBMifkFVX3lxTFAzVERIdkFXWW1BUXpDZGNvUzZfRS1MQ0xUMHRJVHZwR3otT3BKYXhJODFhYWNENGpZNTNUMUV5Wnc1WFAzWHdwei1YNmZhSU9idVZjRktmcXF3NDI2TjdYQWlBZGdwa1QxZDN6UG52SjZnZVhCS3lGaG1FRWJPUQ",
+   "title": "Aequs Ltd Shareholding Pattern – Promoters, FIIs & DIIs - Value Research",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzVERIdkFXWW1BUXpDZGNvUzZfRS1MQ0xUMHRJVHZwR3otT3BKYXhJODFhYWNENGpZNTNUMUV5Wnc1WFAzWHdwei1YNmZhSU9idVZjRktmcXF3NDI2TjdYQWlBZGdwa1QxZDN6UG52SjZnZVhCS3lGaG1FRWJPUQ?oc=5",
+   "date": "Sun, 30 Aug 2026 13:51:29 GMT",
+   "source": "Value Research"
+  },
+  {
+   "id": "CBMizAFBVV95cUxPV3lKOHZSRXBSWWx6dGMwVWtqLUt6d29xME51NUdjN3ExOEY1R1VOamdTblRRbUNQTEVKRXVzbkhQVElpZG9idHhrTm5Kd2ZST0c0bVlRS19WaFg5dnNEZ3FqN3BFai0xbnhiQlZHZTZNbzhtSkg5REZYVVVVNU9zWGVDSmxJbTNRQ0RUeUZobENpUnRkUE5IOVBKNHRfTVlCZnpvNW94WEw0MFhqYmJIVU9rUEs4anVILU41dDM3LXlIV2QxNnloT2F3MFrSAdMBQVVfeXFMUEJycVN0eW12SUlQVkdEZDJFUS1EMkhxWmdPaGk1SlI2VnotREl3SVB4aXQzQ2d5c0JMa1c2a0NlNHZSVlMwNGhPN0JmNkV6N0x5RGNjUG1XVmM1UzRIMTdQc0hBMGxGejF2cUhNNDlRQ2dtTkFPY1pyZFVpbnNKRV9WRjF0TmREb2RzTC03cnBNMW5Qc0N2T0g3Nnh3eEJnclAzMm15SGU4UmRHUXZWYW1IYlhfTVJ3TkdaYkFpbk1TZ1hqUmZZNmpFMEZDWVpNbzlGcw",
+   "title": "Belagavi firm Aequs gets approval for ₹650-crore equity infusion - The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV3lKOHZSRXBSWWx6dGMwVWtqLUt6d29xME51NUdjN3ExOEY1R1VOamdTblRRbUNQTEVKRXVzbkhQVElpZG9idHhrTm5Kd2ZST0c0bVlRS19WaFg5dnNEZ3FqN3BFai0xbnhiQlZHZTZNbzhtSkg5REZYVVVVNU9zWGVDSmxJbTNRQ0RUeUZobENpUnRkUE5IOVBKNHRfTVlCZnpvNW94WEw0MFhqYmJIVU9rUEs4anVILU41dDM3LXlIV2QxNnloT2F3MFrSAdMBQVVfeXFMUEJycVN0eW12SUlQVkdEZDJFUS1EMkhxWmdPaGk1SlI2VnotREl3SVB4aXQzQ2d5c0JMa1c2a0NlNHZSVlMwNGhPN0JmNkV6N0x5RGNjUG1XVmM1UzRIMTdQc0hBMGxGejF2cUhNNDlRQ2dtTkFPY1pyZFVpbnNKRV9WRjF0TmREb2RzTC03cnBNMW5Qc0N2T0g3Nnh3eEJnclAzMm15SGU4UmRHUXZWYW1IYlhfTVJ3TkdaYkFpbk1TZ1hqUmZZNmpFMEZDWVpNbzlGcw?oc=5",
+   "date": "Sat, 26 Sep 2026 07:00:00 GMT",
+   "source": "The Hindu"
+  },
+  {
+   "id": "CBMickFVX3lxTE1qNkRNSENkSlNrc0kxWlpXaE1vWlNTMWxmUUxFMmdZR3ZTNW5EUlFJRUNMRjBuSjhUckQtQThWQWV5bXpXb1lZZ2xjTHFtRkl6ZmtCVUtMaERjbEdOa0dUMkdTQ1VLc0RCSGFTTE1IVW1RUQ",
+   "title": "Aequs Share Price Target 2027 to 2030: Rs 395 by 2030 - Univest",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qNkRNSENkSlNrc0kxWlpXaE1vWlNTMWxmUUxFMmdZR3ZTNW5EUlFJRUNMRjBuSjhUckQtQThWQWV5bXpXb1lZZ2xjTHFtRkl6ZmtCVUtMaERjbEdOa0dUMkdTQ1VLc0RCSGFTTE1IVW1RUQ?oc=5",
+   "date": "Thu, 10 Dec 2026 15:24:47 GMT",
+   "source": "Univest"
+  },
+  {
+   "id": "CBMiWkFVX3lxTE5wT25VQ1RIOU5UeTFoTURhUFNxQk9vSDRldnd6YU5nbkhRUDN5NWIyN2VfcXpodzUxa0R3cTJxRDlxSVl3WTVZZm4tSjl4ZGFMVUxyMWNNRE9Ddw",
+   "title": "AEQUS Stock Price and Chart — NSE:AEQUS - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wT25VQ1RIOU5UeTFoTURhUFNxQk9vSDRldnd6YU5nbkhRUDN5NWIyN2VfcXpodzUxa0R3cTJxRDlxSVl3WTVZZm4tSjl4ZGFMVUxyMWNNRE9Ddw?oc=5",
+   "date": "Sun, 19 Apr 2026 07:00:00 GMT",
+   "source": "TradingView"
+  }
+ ],
+ "announcements": [
+  {
+   "id": "106885053",
+   "date": "11-Dec-2026 17:20:26",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "text": "Aequs Limited has informed the Exchange regarding organizing of Plant visit for analysts / investors.",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_11122026172003_Intimation_Plant_Visit_16_Dec_2026.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106875230",
+   "date": "01-Dec-2026 12:12:11",
+   "subject": "Amendment to AOA/MOA",
+   "text": "Aequs Limited has informed the Exchange regarding the Amendment to AOA/MOA of the company.",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_01122026121053_Intimation_Alteration_of_MOA.pdf",
+   "investor_doc": false,
+   "red_flags": []
+  },
+  {
+   "id": "106875222",
+   "date": "01-Dec-2026 12:05:29",
+   "subject": "Amalgamation/Merger",
+   "text": "Intimation regarding filing of order of sanctioning the Scheme of Amalgamation between Aequs Limited (\"Transferee Company ) and AeroStructures Manufacturing India Private Limited, Aequs Engineered Plastics Private Limited and Aequs Force Consumer Products Private Limited ( Transferor Companies ) and their respective members and creditors under Section 233 of the Companies Act, 2013, with Registrar of Companies, Bengaluru.",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_01122026120452_Intimation_Filing_of_Order_with_ROC.pdf",
+   "investor_doc": false,
+   "red_flags": []
+  },
+  {
+   "id": "106871937",
+   "date": "26-Nov-2026 18:24:39",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "text": "Aequs Limited has informed the Exchange about organizing Plant visit for analysts / investors.",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_26112026182408_Intimation_Plant_Visit_01_Dec_2026.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106855165",
+   "date": "11-Nov-2026 15:43:22",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "text": "Aequs Limited has informed the Exchange about Schedule of meet",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_11112026154254_Intimation_-_Investor_Meet_17.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106855162",
+   "date": "11-Nov-2026 15:41:03",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "text": "Aequs Limited has informed the Exchange about Schedule of meet",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_11112026153502_Intimation_-_Investor_Meet_16.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106855125",
+   "date": "11-Nov-2026 15:19:18",
+   "subject": "Updates",
+   "text": "Aequs Limited has informed the Exchange regarding, submission of financial results for the quarter and half year ended September 30, 2026, in Machine Readable Form/Searchable Form.",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_11112026151827_Intimation_Update.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106851385",
+   "date": "06-Nov-2026 18:41:06",
+   "subject": "Amalgamation/Merger",
+   "text": "Aequs Limited has informed the Exchange about sanction of Scheme of Amalgamation between Aequs Limited (\"Transferee Company) and AeroStructures Manufacturing India Private Limited, Aequs Engineered Plastics Private Limited and Aequs Force Consumer Products Private Limited ( Transferor Companies ) and their respective members and creditors under Section 233 of the Companies Act, 2013",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_06112026184033_SE_Intimation_Sanction_of_Order.pdf",
+   "investor_doc": false,
+   "red_flags": []
+  },
+  {
+   "id": "106848075",
+   "date": "05-Nov-2026 18:05:42",
+   "subject": "Allotment of Securities",
+   "text": "Aequs Limited has informed the Exchange that, the Board of Directors of the Company vide circular resolution passed today i.e., November 05, 2026 has approved the allotment of 28,071,690 (Twenty-Eight Million Seventy-One Thousand Six Hundred Ninety) Warrants convertible into Equity Shares",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_05112026180509_Allotment.pdf",
+   "investor_doc": false,
+   "red_flags": []
+  },
+  {
+   "id": "106841281",
+   "date": "03-Nov-2026 11:29:49",
+   "subject": "Updates",
+   "text": "Aequs Limited has informed the Exchange regarding 'shifting of Corporate Office of Registrar and Share Transfer Agent of the Company w.e.f. December 01, 2026'.",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_03112026112857_Intimation_update_of_RTA_Corp_Office.pdf",
+   "investor_doc": false,
+   "red_flags": []
+  },
+  {
+   "id": "106834843",
+   "date": "29-Oct-2026 17:55:25",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "text": "Aequs Limited has informed the Exchange about Transcript of Earnings Conference Call pertaining to the Un-audited Financial Results of the Company for the quarter and half year ended September 30, 2026",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_29102026175502_Transcript_Q2FY27.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106832532",
+   "date": "28-Oct-2026 17:24:17",
+   "subject": "Monitoring Agency Report",
+   "text": "Monitoring Agency Report for the quarter ended September 30, 2026, in respect of utilisation of proceeds of the Pre-Initial Public Offer Placement and Initial Public Offer of Aequs Limited",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_28102026172347_MA_Report_Q2FY27.pdf",
+   "investor_doc": false,
+   "red_flags": []
+  },
+  {
+   "id": "106830150",
+   "date": "27-Oct-2026 15:09:42",
+   "subject": "Copy of Newspaper Publication",
+   "text": "Submission of copies of newspaper publications regarding the statement of Un-audited Financial Results (Standalone and Consolidated) of the Company for the quarter and half year ended September 30, 2026",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_27102026150906_Newspaper.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106829156",
+   "date": "26-Oct-2026 19:53:50",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "text": "Audio recording link of Earnings Conference Call pertaining to the Un-audited Financial Results of the Company for the quarter and half year ended September 30, 2026",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_26102026195223_Investor_Meet_Recording.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106828946",
+   "date": "26-Oct-2026 18:32:45",
+   "subject": "Options to purchase securities",
+   "text": "The Nomination and Remuneration Committee ('NRC') of the Board of Directors of Aequs Limited ('Company') at its meeting held on October 26, 2026 has approved the grant of 2,00,000 (Two Lakh) Employee Stock Options ( Stock Options ) under the Aequs Employee Stock Option Plan 2025",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_26102026183222_Intimation_ESOP_Grant.pdf",
+   "investor_doc": false,
+   "red_flags": []
+  }
+ ],
+ "reports": [],
+ "data_flags": [
+  "Average FCF negative — DCF not meaningful",
+  "EV/FCF n/a (free cash flow negative, near zero or missing)",
+  "Historical P/E not computable",
+  "Only 4 years of statements available (Yahoo gives ~4); 5-year view not verifiable",
+  "Only 4 years of statements available; 5-year view not verifiable",
+  "Promoter pledge not verified",
+  "Yahoo 'insiders' ≈ promoter + directors; check NSE shareholding pattern for exact promoter %"
+ ]
+}

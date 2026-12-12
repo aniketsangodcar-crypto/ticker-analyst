@@ -1,6 +1,8 @@
 {
  "sent": {
-  "added:MOLBIO": "2026-12-12T21:23:38.146784+05:30"
+  "added:MOLBIO": "2026-12-12T21:23:38.146784+05:30",
+  "added:AEQUS": "2026-12-12T21:40:16.937354+05:30",
+  "added:MOTILALOFS": "2026-12-12T21:41:09.051985+05:30"
  },
  "seen_news": [],
  "seen_docs": [],
@@ -9,7 +11,17 @@
    "darvas": "in box",
    "close": 1473.6,
    "setup": "wait"
+  },
+  "AEQUS": {
+   "darvas": "forming",
+   "close": 225.25,
+   "setup": "wait"
+  },
+  "MOTILALOFS": {
+   "darvas": "fresh breakout",
+   "close": 1295.4,
+   "setup": "ready"
   }
  },
- "tg_offset": 165208200
+ "tg_offset": 165208202
 }

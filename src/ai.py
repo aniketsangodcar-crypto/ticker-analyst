@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import re
+import time
 
 import requests
 
@@ -44,26 +45,49 @@ def pick_model() -> str:
     return _MODEL
 
 
+def _alt_models():
+    """Backup models to try when the main one is overloaded (503/429)."""
+    try:
+        r = requests.get(f"{BASE}/models", params={"key": config.GEMINI_KEY, "pageSize": 200}, timeout=30)
+        names = [m["name"].split("/")[-1] for m in r.json().get("models", [])
+                 if "generateContent" in m.get("supportedGenerationMethods", [])]
+    except Exception:  # noqa: BLE001
+        names = []
+    pref = [n for n in names if "flash" in n and not any(w in n for w in ("tts", "image", "live", "audio"))]
+    return [n for n in pref if n != pick_model()][:3]
+
+
 def gemini(prompt: str, as_json=True, temperature=0.2) -> dict | str | None:
     global LAST_ERROR
     if not config.GEMINI_KEY:
         return None
-    url = f"{BASE}/models/{pick_model()}:generateContent"
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": temperature,
                                  **({"responseMimeType": "application/json"} if as_json else {})}}
-    try:
-        r = requests.post(url, params={"key": config.GEMINI_KEY}, json=body, timeout=120)
-        r.raise_for_status()
-        txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-        if not as_json:
-            return txt
-        txt = re.sub(r"^```(json)?|```$", "", txt.strip())
-        return json.loads(txt)
-    except Exception as e:  # noqa: BLE001
-        LAST_ERROR = str(e).split("?key=")[0][:160]
-        print(f"[gemini] failed: {LAST_ERROR}")
-        return None
+    models, tried_alts = [pick_model()], False
+    while models:
+        model = models.pop(0)
+        for wait in (0, 6, 20):
+            time.sleep(wait)
+            try:
+                r = requests.post(f"{BASE}/models/{model}:generateContent", params={"key": config.GEMINI_KEY},
+                                  json=body, timeout=150)
+                if r.status_code in (429, 500, 503):
+                    LAST_ERROR = f"{r.status_code} from {model} (busy)"
+                    continue
+                r.raise_for_status()
+                txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+                if not as_json:
+                    return txt
+                txt = re.sub(r"^```(json)?|```$", "", txt.strip())
+                return json.loads(txt)
+            except Exception as e:  # noqa: BLE001
+                LAST_ERROR = str(e).split("?key=")[0][:160]
+                break
+        print(f"[gemini] {model} failed: {LAST_ERROR}")
+        if not models and not tried_alts:
+            models, tried_alts = _alt_models(), True
+    return None
 
 
 def _unit_hint(info):

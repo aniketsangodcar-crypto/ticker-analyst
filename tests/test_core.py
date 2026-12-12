@@ -115,3 +115,30 @@ def test_ev_fcf_near_zero_fcf_is_dropped():
     fin["capex"] = [-99.9e7] * 5
     n = metrics.q10_valuation(INFO, fin)
     assert n["ev_fcf"] is None
+
+
+def test_gemini_retries_then_falls_back(monkeypatch):
+    from src import ai, config
+    calls = []
+
+    class Resp:
+        def __init__(self, code, body=None):
+            self.status_code, self._b = code, body
+        def raise_for_status(self):
+            pass
+        def json(self):
+            return self._b
+
+    def post(url, **k):
+        calls.append(url)
+        if "main-flash" in url:
+            return Resp(503)
+        return Resp(200, {"candidates": [{"content": {"parts": [{"text": '{"q1": "ok"}'}]}}]})
+    monkeypatch.setattr(ai.requests, "post", post)
+    monkeypatch.setattr(ai.time, "sleep", lambda s: None)
+    monkeypatch.setattr(ai, "_alt_models", lambda: ["backup-flash"])
+    monkeypatch.setattr(config, "GEMINI_KEY", "x")
+    ai._MODEL = "main-flash"
+    assert ai.gemini("hi") == {"q1": "ok"}
+    assert sum("main-flash" in c for c in calls) == 3 and "backup-flash" in calls[-1]
+    ai._MODEL = None

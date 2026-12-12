@@ -1,0 +1,30 @@
+name: Intraday scan (breakouts, news, reports, red flags)
+on:
+  schedule:
+    - cron: "15 4 * * 1-5"    # 09:45 IST
+    - cron: "0 6 * * 1-5"     # 11:30 IST
+    - cron: "0 8 * * 1-5"     # 13:30 IST
+    - cron: "40 9 * * 1-5"    # 15:10 IST
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: ticker-analyst, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python -m src.run scan
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PAGES_URL: ${{ vars.PAGES_URL }}
+      - name: Commit data
+        run: |
+          git config user.name "ticker-bot"; git config user.email "bot@users.noreply.github.com"
+          git add docs/data state.json
+          git diff --cached --quiet || git commit -m "data: scan" && git pull --rebase -X ours && git push

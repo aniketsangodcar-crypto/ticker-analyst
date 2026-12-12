@@ -1,0 +1,30 @@
+{
+ "updated": "2026-12-12T20:42+05:30",
+ "stocks": [
+  {
+   "symbol": "DEMO",
+   "name": "Demo Cement Ltd",
+   "sector": "Industrials",
+   "added": "2026-12-12",
+   "price": 751.75,
+   "pct_from_52w_high": -0.5,
+   "darvas": "in box",
+   "setup": "ready",
+   "trigger": 759.29,
+   "snowflake": {
+    "value": 2,
+    "future": 5,
+    "past": 6,
+    "health": 6,
+    "dividend": 2
+   },
+   "verdict": "DEMO: Quality business at a fair-to-full price — buy only on a box breakout. BUY-WATCH",
+   "pe": 25.7,
+   "fair_value": 439.0,
+   "upside": -41.5,
+   "red_flags": 2,
+   "results": "2027-01-20",
+   "updated": "2026-12-12T20:42+05:30"
+  }
+ ]
+}

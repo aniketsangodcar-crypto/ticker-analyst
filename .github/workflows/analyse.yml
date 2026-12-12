@@ -1,0 +1,29 @@
+name: Daily deep analysis
+on:
+  schedule:
+    - cron: "40 13 * * 1-5"   # 19:10 IST, after close
+  workflow_dispatch:
+  push:
+    paths: ["watchlist.json"]
+permissions: { contents: write }
+concurrency: { group: ticker-analyst, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python -m src.run analyse
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PAGES_URL: ${{ vars.PAGES_URL }}
+      - name: Commit data
+        run: |
+          git config user.name "ticker-bot"; git config user.email "bot@users.noreply.github.com"
+          git add docs/data state.json watchlist.json
+          git diff --cached --quiet || git commit -m "data: daily analysis" && git pull --rebase -X ours && git push

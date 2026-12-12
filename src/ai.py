@@ -14,10 +14,41 @@ SKEPTIC = ("You are a skeptical institutional investor analysing an NSE-listed I
            "given and you are not sure of it, write it with the prefix 'UNVERIFIED:'. Never invent precise figures.")
 
 
+LAST_ERROR = ""
+_MODEL = None
+BASE = "https://generativelanguage.googleapis.com/v1beta"
+
+
+def pick_model() -> str:
+    """Use GEMINI_MODEL if set and alive, else the newest 'flash' model the key can use (names change often)."""
+    global _MODEL
+    if _MODEL:
+        return _MODEL
+    names = []
+    try:
+        r = requests.get(f"{BASE}/models", params={"key": config.GEMINI_KEY, "pageSize": 200}, timeout=30)
+        names = [m["name"].split("/")[-1] for m in r.json().get("models", [])
+                 if "generateContent" in m.get("supportedGenerationMethods", [])]
+    except Exception as e:  # noqa: BLE001
+        print(f"[gemini] list models failed: {e}")
+    if config.GEMINI_MODEL in names or not names:
+        _MODEL = config.GEMINI_MODEL
+    else:
+        def rank(n):
+            nums = [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)", n)[:1]] or [0]
+            bad = any(w in n for w in ("preview", "exp", "tts", "image", "live", "audio", "embedding", "thinking"))
+            return (not bad, "lite" not in n, nums[0])
+        flash = [n for n in names if "flash" in n] or names
+        _MODEL = sorted(flash, key=rank)[-1]
+    print(f"[gemini] using model {_MODEL}")
+    return _MODEL
+
+
 def gemini(prompt: str, as_json=True, temperature=0.2) -> dict | str | None:
+    global LAST_ERROR
     if not config.GEMINI_KEY:
         return None
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{config.GEMINI_MODEL}:generateContent"
+    url = f"{BASE}/models/{pick_model()}:generateContent"
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": temperature,
                                  **({"responseMimeType": "application/json"} if as_json else {})}}
@@ -30,7 +61,8 @@ def gemini(prompt: str, as_json=True, temperature=0.2) -> dict | str | None:
         txt = re.sub(r"^```(json)?|```$", "", txt.strip())
         return json.loads(txt)
     except Exception as e:  # noqa: BLE001
-        print(f"[gemini] failed: {e}")
+        LAST_ERROR = str(e).split("?key=")[0][:160]
+        print(f"[gemini] failed: {LAST_ERROR}")
         return None
 
 
@@ -75,7 +107,13 @@ Return JSON with exactly these keys:
 "flags": list of data you could not verify.
 """
     out = gemini(prompt)
-    return out if isinstance(out, dict) and "q1" in out else fallback(info, nums)
+    if isinstance(out, dict) and "q1" in out:
+        return out
+    fb = fallback(info, nums)
+    if config.GEMINI_KEY:
+        fb["flags"] = [f"AI call failed: {LAST_ERROR or 'bad response'} — questions 1-3, unit costs and verdict missing"]
+        fb["verdict"] = "Numbers only — AI call failed this run."
+    return fb
 
 
 def debrief(symbol, name, doc_subject, text, nums) -> dict | None:

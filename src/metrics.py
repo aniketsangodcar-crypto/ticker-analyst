@@ -182,12 +182,14 @@ def q10_valuation(info, fin):
     nd = (_last(fin["total_debt"]) or 0) - (_last(fin["cash"]) or 0)
     fcf = fcf_series(fin)
     ev_fcf = (mcap + nd) / fcf[-1][1] if (mcap and fcf and fcf[-1][1] > 0) else None
+    if ev_fcf is not None and ev_fcf > 300:   # FCF near zero -> ratio is meaningless
+        ev_fcf = None
     hist_evfcf = []
     for (y, f) in fcf:
         i = fin["years"].index(y)
         px, sh = fin["year_end_price"][i], fin["shares"][i]
         d, c = fin["total_debt"][i] or 0, fin["cash"][i] or 0
-        if px and sh and f > 0:
+        if px and sh and f > 0 and (px * sh + d - c) / f <= 300:
             hist_evfcf.append((y, round((px * sh + d - c) / f, 1)))
     med_ev = median([v for _, v in hist_evfcf]) if hist_evfcf else None
     verdict = None
@@ -197,7 +199,7 @@ def q10_valuation(info, fin):
             "ev_fcf": None if ev_fcf is None else round(ev_fcf, 1), "ev_fcf_hist_median": med_ev,
             "ev_fcf_history": hist_evfcf, "verdict": verdict,
             "flags": ([] if hist_pe else ["Historical P/E not computable"]) +
-                     ([] if ev_fcf else ["EV/FCF n/a (negative or missing FCF)"])}
+                     ([] if ev_fcf else ["EV/FCF n/a (free cash flow negative, near zero or missing)"])}
 
 
 # ---------- "Of every ₹100 of sales" ----------

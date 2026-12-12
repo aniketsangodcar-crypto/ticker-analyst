@@ -11,7 +11,7 @@ STOCK_DIR = DOCS_DATA / "stocks"
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
 GEMINI_KEY = os.getenv("GEMINI_API_KEY", "")
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-flash-latest"  # auto-falls back to newest flash model
 PAGES_URL = os.getenv("PAGES_URL", "")  # e.g. https://<user>.github.io/ticker-analyst
 
 # Cost-of-capital assumptions for India (edit if rates change)

@@ -93,3 +93,25 @@ def test_in_box_before_breakout():
 def test_snowflake_dividend_scale():
     n = metrics.analyse_numbers(INFO, fake_fin())
     assert n["snowflake"]["dividend"] == 2
+
+
+def test_model_picker(monkeypatch):
+    from src import ai, config
+    class R:
+        def json(self):
+            return {"models": [{"name": f"models/{n}", "supportedGenerationMethods": ["generateContent"]}
+                               for n in ["gemini-3.0-flash", "gemini-3.0-flash-lite", "gemini-3.1-flash-preview", "gemini-3.0-pro"]]}
+    monkeypatch.setattr(ai.requests, "get", lambda *a, **k: R())
+    monkeypatch.setattr(config, "GEMINI_KEY", "x")
+    monkeypatch.setattr(config, "GEMINI_MODEL", "gemini-2.5-flash")
+    ai._MODEL = None
+    assert ai.pick_model() == "gemini-3.0-flash"
+    ai._MODEL = None
+
+
+def test_ev_fcf_near_zero_fcf_is_dropped():
+    fin = fake_fin()
+    fin["cfo"] = [100e7, 100e7, 100e7, 100e7, 100.1e7]
+    fin["capex"] = [-99.9e7] * 5
+    n = metrics.q10_valuation(INFO, fin)
+    assert n["ev_fcf"] is None

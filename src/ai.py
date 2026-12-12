@@ -65,13 +65,17 @@ def gemini(prompt: str, as_json=True, temperature=0.2) -> dict | str | None:
             "generationConfig": {"temperature": temperature,
                                  **({"responseMimeType": "application/json"} if as_json else {})}}
     models, tried_alts = [pick_model()], False
+    deadline = time.time() + 150          # hard cap per AI call so a busy Gemini can't stall the run
     while models:
         model = models.pop(0)
-        for wait in (0, 6, 20):
+        for wait in (0, 5, 15):
+            if time.time() + wait > deadline:
+                break
             time.sleep(wait)
             try:
+                left = max(20, min(75, deadline - time.time()))
                 r = requests.post(f"{BASE}/models/{model}:generateContent", params={"key": config.GEMINI_KEY},
-                                  json=body, timeout=150)
+                                  json=body, timeout=left)
                 if r.status_code in (429, 500, 503):
                     LAST_ERROR = f"{r.status_code} from {model} (busy)"
                     continue
@@ -85,6 +89,9 @@ def gemini(prompt: str, as_json=True, temperature=0.2) -> dict | str | None:
                 LAST_ERROR = str(e).split("?key=")[0][:160]
                 break
         print(f"[gemini] {model} failed: {LAST_ERROR}")
+        if time.time() > deadline:
+            LAST_ERROR = LAST_ERROR or "timed out"
+            break
         if not models and not tried_alts:
             models, tried_alts = _alt_models(), True
     return None

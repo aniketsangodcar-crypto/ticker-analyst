@@ -1,3 +1,9 @@
 {
- "tickers": []
+ "tickers": [
+  {
+   "symbol": "MOLBIO",
+   "added": "2026-12-12",
+   "peers": []
+  }
+ ]
 }

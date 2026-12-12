@@ -1,4 +1,30 @@
 {
- "updated": "2026-12-12T20:48+05:30",
- "stocks": []
+ "updated": "2026-12-12T21:14+05:30",
+ "stocks": [
+  {
+   "symbol": "MOLBIO",
+   "name": "Molbio Diagnostics Limited",
+   "sector": "Healthcare",
+   "added": "2026-12-12",
+   "price": 1473.6,
+   "pct_from_52w_high": -12.6,
+   "darvas": "in box",
+   "setup": "wait",
+   "trigger": 1682.07,
+   "snowflake": {
+    "value": 2,
+    "future": 4,
+    "past": 5,
+    "health": 5,
+    "dividend": 0
+   },
+   "verdict": "Numbers only — add GEMINI_API_KEY for a verdict.",
+   "pe": 109.6,
+   "fair_value": 176.0,
+   "upside": -88.1,
+   "red_flags": 0,
+   "results": "[]",
+   "updated": "2026-12-12T21:14+05:30"
+  }
+ ]
 }

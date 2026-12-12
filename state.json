@@ -1,7 +1,15 @@
 {
- "sent": {},
+ "sent": {
+  "added:MOLBIO": "2026-12-12T21:14:45.286742+05:30"
+ },
  "seen_news": [],
  "seen_docs": [],
- "status": {},
- "tg_offset": 0
+ "status": {
+  "MOLBIO": {
+   "darvas": "in box",
+   "close": 1473.6,
+   "setup": "wait"
+  }
+ },
+ "tg_offset": 165208200
 }

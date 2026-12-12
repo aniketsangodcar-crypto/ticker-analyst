@@ -14,7 +14,7 @@ function miniFlake(sf,size){const r=size/2-2,c=size/2,col=flakeColor(sf);
 function bigFlake(sf){const S=260,c=S/2,r=92,col=flakeColor(sf);let g="";
  for(let k=1;k<=3;k++){const rr=r*k/3;g+=`<polygon points="${AXES.map((_,i)=>{const a=-Math.PI/2+i*2*Math.PI/5;return(c+rr*Math.cos(a))+","+(c+rr*Math.sin(a))}).join(" ")}" fill="none" stroke="${C.grid}"/>`}
  const lab=AXES.map((k,i)=>{const a=-Math.PI/2+i*2*Math.PI/5,x=c+(r+24)*Math.cos(a),y=c+(r+24)*Math.sin(a);return `<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="middle" font-size="12" fill="${C.ink2}">${LABELS[i]} <tspan font-weight="700" fill="#191919">${sf[k]??0}</tspan></text>`}).join("");
- return `<svg viewBox="0 0 ${S} ${S}" width="${S}">${g}<polygon points="${flakePts(sf,r,c,c).map(p=>p.join(",")).join(" ")}" fill="${col}" fill-opacity=".45" stroke="${col}" stroke-width="2" stroke-linejoin="round"/>${lab}</svg>`}
+ return `<svg viewBox="-45 0 ${S+90} ${S}" width="${S+90}" style="max-width:100%">${g}<polygon points="${flakePts(sf,r,c,c).map(p=>p.join(",")).join(" ")}" fill="${col}" fill-opacity=".45" stroke="${col}" stroke-width="2" stroke-linejoin="round"/>${lab}</svg>`}
 
 // ---- tooltip
 function attachTip(el){const tip=document.createElement("div");tip.className="tip";el.appendChild(tip);

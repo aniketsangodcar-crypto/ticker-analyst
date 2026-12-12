@@ -50,7 +50,7 @@ h3{font-size:15px;margin:0 0 8px}
 .tabs a.on{color:var(--ink);border-color:var(--ink);font-weight:600}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 section{margin:0 0 36px;scroll-margin-top:110px}
-.verdict{display:grid;grid-template-columns:280px 1fr;gap:20px;align-items:center}
+.verdict{display:grid;grid-template-columns:350px 1fr;gap:20px;align-items:center}
 .bb{display:grid;gap:10px}.bb div{padding:12px 14px;border-radius:10px;font-size:14px}
 .bull{background:var(--good-soft)}.bear{background:var(--bad-soft)}.final{background:var(--accent-soft);font-weight:600}
 .q{display:grid;grid-template-columns:34px 1fr auto;gap:12px;padding:14px 0;border-top:1px solid var(--line);align-items:start}

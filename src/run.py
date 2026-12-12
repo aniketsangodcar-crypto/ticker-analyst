@@ -180,7 +180,13 @@ def digest(r):
     return "\n".join(lines) + link(r["symbol"])
 
 
-def write_index(rows):
+def write_index(rows=None):
+    """Always rebuild the page list from the watchlist + saved stock files, so nothing can drop off."""
+    rows = []
+    for e in watchlist()["tickers"]:
+        rec = load(config.STOCK_DIR / f"{e['symbol']}.json", None)
+        if rec:
+            rows.append(summary(rec))
     save(config.DOCS_DATA / "watchlist.json", {"updated": now().isoformat(timespec="minutes"), "stocks": rows})
 
 

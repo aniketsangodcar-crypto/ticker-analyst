@@ -33,7 +33,6 @@ Telegram bot: use a **new** bot from @BotFather, so this doesn't clash with your
 - Yahoo gives ~4 years of annual statements, so "5-year" growth is flagged when only 4 exist.
 - NSE sometimes blocks GitHub's servers. When that happens the run says so and filings/pledge/insider data are marked unverified for that run.
 - Banks/NBFCs: ROIC and cost-per-₹100 don't fit; the AI uses cost of funds / credit cost instead.
-- The demo stock (`DEMO`) is fake data to show the layout; it disappears after the first real run.
 - Not investment advice.
 
 ## Local run

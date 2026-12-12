@@ -1,6 +1,6 @@
 {
  "symbol": "MOLBIO",
- "updated": "2026-12-12T21:14+05:30",
+ "updated": "2026-12-12T21:19+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Molbio Diagnostics Limited",
@@ -159,12 +159,13 @@
    "pe": 109.6,
    "pe_hist_median": null,
    "pe_history": [],
-   "ev_fcf": 47172.1,
+   "ev_fcf": null,
    "ev_fcf_hist_median": null,
    "ev_fcf_history": [],
    "verdict": null,
    "flags": [
-    "Historical P/E not computable"
+    "Historical P/E not computable",
+    "EV/FCF n/a (free cash flow negative, near zero or missing)"
    ]
   },
   "cost_per_100": {
@@ -585,18 +586,52 @@
   "q7": "67.0% of net income became free cash over 4 years. Verdict: ok.",
   "q8": "Insiders/promoters hold 80.8%, institutions 11.1%. Pledge: n/a.",
   "q9": "Of ₹411.2 cr operating cash, biggest use was capex (33.0%).",
-  "q10": "P/E 109.6 vs n/a median; EV/FCF 47172.1. . Bear risk: UNVERIFIED.",
+  "q10": "P/E 109.6 vs n/a median; EV/FCF n/a. . Bear risk: UNVERIFIED.",
   "unit_economics": [],
   "industry_metric": "the KPI this industry uses to measure cost per unit produced/sold",
   "bull": "Needs AI layer.",
   "bear": "Needs AI layer.",
-  "verdict": "Numbers only — add GEMINI_API_KEY for a verdict.",
+  "verdict": "Numbers only — AI call failed this run.",
   "peer_note": "",
   "flags": [
-   "AI layer off: questions 1-3, unit costs and verdict not generated"
+   "AI call failed: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent — questions 1-3, unit costs and verdict missing"
   ]
  },
- "peers": [],
+ "peers": [
+  {
+   "symbol": "POLYMED",
+   "name": "Poly Medicure Limited",
+   "revenue_cr": 1859.5,
+   "ebitda_margin": 27.7,
+   "direct_cost_per_100": 40.7,
+   "revenue_cagr": 18.8,
+   "roic": 12.8,
+   "net_debt_ebitda": -0.99,
+   "pe": 49.5
+  },
+  {
+   "symbol": "TARSONS",
+   "name": "Tarsons Products Limited",
+   "revenue_cr": 420.6,
+   "ebitda_margin": 34.0,
+   "direct_cost_per_100": 38.0,
+   "revenue_cagr": 14.3,
+   "roic": 2.9,
+   "net_debt_ebitda": 2.57,
+   "pe": 199.5
+  },
+  {
+   "symbol": "LALPATHLAB",
+   "name": "Dr. Lal PathLabs Limited",
+   "revenue_cr": 2762.8,
+   "ebitda_margin": 31.0,
+   "direct_cost_per_100": 19.4,
+   "revenue_cagr": 11.1,
+   "roic": 38.3,
+   "net_debt_ebitda": -1.32,
+   "pe": 57.4
+  }
+ ],
  "red_flags": [],
  "results_date": {
   "date": "[]",
@@ -624,13 +659,6 @@
    "source": "Univest"
   },
   {
-   "id": "CBMiugFBVV95cUxPM2NBNEJVbVEyMk5ucVFzRElXUlN4UGhqUXlJeFlTMVBfdDZLeDNBN2NvYUJLZXJtWVlxLWVsekJwXzJxQjQwRnVPYjhzd3BwNDFHbmxibGtJcFZlV3phaldxUDBZbWF2NnNtT1RGQUFzdXZicktIY1hKcmQxamwwR0NYWlBJZmJ3VllEMzZGd1B4TnpWMkRONVRVRUdQRl9ZQWRDLU43NVJrRWhwU3N1RGZubTI5LXJCVGc",
-   "title": "Kotak Mahindra Mutual Fund crosses 5% stake in Molbio Diagnostics - scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM2NBNEJVbVEyMk5ucVFzRElXUlN4UGhqUXlJeFlTMVBfdDZLeDNBN2NvYUJLZXJtWVlxLWVsekJwXzJxQjQwRnVPYjhzd3BwNDFHbmxibGtJcFZlV3phaldxUDBZbWF2NnNtT1RGQUFzdXZicktIY1hKcmQxamwwR0NYWlBJZmJ3VllEMzZGd1B4TnpWMkRONVRVRUdQRl9ZQWRDLU43NVJrRWhwU3N1RGZubTI5LXJCVGc?oc=5",
-   "date": "Tue, 13 Oct 2026 05:00:56 GMT",
-   "source": "scanx.trade"
-  },
-  {
    "id": "CBMizwFBVV95cUxPc2Zaa3JiSWtoajdxdm1VRGxGS0lxUk4tNGhjaFp4TnUxMEU5aTJtU09odk9qb0xLeDVsdEltWGdPT25nQ3FfSVpuTXR4TnFyWG9XVl9UazQ5empjcFZUMXZlcTZza19lM1dkQlZxa3NUVTJrV0c4ck9qSFpYenBZSk9zQ2lPS0lmSWZYNVJOeFpLQW11cmRtdmJqQmhNcXJJWHVqelhUejZlUUJ0b21GenVaVTBRY29NM3N4WFpPZi1CV2RoYk1XZW5lUDU4VzjSAdQBQVVfeXFMTUVEVXBXdk5zQjhPVmpjRk9OUFNvZjQ3dUNaZ1lrOE40bm92aFgwcXppazBwRUFvSW5WT2hvdzVEQmU1dDRHb1dIN0hPcGtWeTNHbzNmUTVsWG92VG1JRE9IMGtDUzRZN0h0ZHdWTC1IaDFRMDgwUjY4WUlDTF9DZDVOb0tub1VrR3p0U3ZnX0QxN0Z3UTBUWmdmRXU2TWs1Qmh2UGZpNWxPd1IyeGFfSU8xLWV5ZkktWXl3QjE4eTRXSGVIazRxRDdoVXp1eFlNbURZYks",
    "title": "Molbio gains 9% as Jefferies assigns 'Buy' tag on innovation-led model - Business Standard",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc2Zaa3JiSWtoajdxdm1VRGxGS0lxUk4tNGhjaFp4TnUxMEU5aTJtU09odk9qb0xLeDVsdEltWGdPT25nQ3FfSVpuTXR4TnFyWG9XVl9UazQ5empjcFZUMXZlcTZza19lM1dkQlZxa3NUVTJrV0c4ck9qSFpYenBZSk9zQ2lPS0lmSWZYNVJOeFpLQW11cmRtdmJqQmhNcXJJWHVqelhUejZlUUJ0b21GenVaVTBRY29NM3N4WFpPZi1CV2RoYk1XZW5lUDU4VzjSAdQBQVVfeXFMTUVEVXBXdk5zQjhPVmpjRk9OUFNvZjQ3dUNaZ1lrOE40bm92aFgwcXppazBwRUFvSW5WT2hvdzVEQmU1dDRHb1dIN0hPcGtWeTNHbzNmUTVsWG92VG1JRE9IMGtDUzRZN0h0ZHdWTC1IaDFRMDgwUjY4WUlDTF9DZDVOb0tub1VrR3p0U3ZnX0QxN0Z3UTBUWmdmRXU2TWs1Qmh2UGZpNWxPd1IyeGFfSU8xLWV5ZkktWXl3QjE4eTRXSGVIazRxRDdoVXp1eFlNbURZYks?oc=5",
@@ -638,18 +666,25 @@
    "source": "Business Standard"
   },
   {
-   "id": "CBMikwFBVV95cUxPX21LazVKbjY3TU9tcWw2MnJ5MjYwZmZ2MmhDU1RoRU10QkFicXN5c0ktd3YxR1JlQXlSV01nY1NBLUZZdWVsZjExeUk2aUlTSnBvLWxSbEFPM3RsdDlFZ19oUEpFdTBtV2NmMDg4aHhOSF9WTlM5dm9nZUJIWWMwRVBPUFhyWWx6SUotdTEyXzhCZzQ",
-   "title": "Molbio Diagnostics Share Price Over 8% After Strong Post-IPO Rally - Kotak Neo",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX21LazVKbjY3TU9tcWw2MnJ5MjYwZmZ2MmhDU1RoRU10QkFicXN5c0ktd3YxR1JlQXlSV01nY1NBLUZZdWVsZjExeUk2aUlTSnBvLWxSbEFPM3RsdDlFZ19oUEpFdTBtV2NmMDg4aHhOSF9WTlM5dm9nZUJIWWMwRVBPUFhyWWx6SUotdTEyXzhCZzQ?oc=5",
-   "date": "Wed, 16 Sep 2026 07:00:00 GMT",
-   "source": "Kotak Neo"
+   "id": "CBMikAJBVV95cUxQTjFxVlVqajBiQWpDaWFEYmJlNkMxQkd4OVIxRDdBTUg5RTZVMGZtOTMzM3g4M2xvTTdCX0poc2Z0V3dlTUViQWVmYnBoVGw5bXVoTkhVWkItbVlMTXktd0RUczRWNHFUT0laT1ZfMUZmWTRzbFBoSDNiWm5GcE9ucG11Rkdxd3dkRWJvdkFYbmxtYkltSk8ycTZRNGw4RnZDRXZzX3owcWc5S0VFd1FBbFl5cHFLOUZsLWRUVElqWUtGd0pObmdzVFZTMUZraEJ2enpkLTRWOEtGa3Z2dFZCdWNvc3EwM3RYbDVfbkcxLU5qSG45dkI4Ql94TmxXaTN2Rjh1WDJoejhOVFJ5cW5xNtIBlgJBVV95cUxON2E0OXdCVGd3RU1zRDNVd0tYOXFhYmNQTkU3OG9XV1ZHeVRSWkRKQ3J2YV9ZU1drNENFYnVmcWp6cnhVWXBtdjcwVTlFS3FxSjZ3cXV1by1aVWxsck5mYm10VElZU1hydWtxTmY4eV9tUm9zTjFCYTBkUmpoU3pBbzJKVkR4WnlPTE1SZ2xoS0J5M0ZIdXN1RVdVTDVUWTlvLVhRZnR2WlQxSUJiUk5sTlJ2YUgxVEg1cmJ4Uk15UVBqeUxCVDlSUENHeTR5YXU2WlpTRDRkcUUtNWNKRWVGVzdKWFZSYjZEY25tbUhUYVlOVGV3eDhHUzRWSTc0TXo4REItdzBkYnNYNWdKOUdtUk92aGRQdw",
+   "title": "Molbio Diagnostics shares jump 5% as HDFC MF buys 1.99% stake via bulk deal | Newly listed stock up 71% from IPO price - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTjFxVlVqajBiQWpDaWFEYmJlNkMxQkd4OVIxRDdBTUg5RTZVMGZtOTMzM3g4M2xvTTdCX0poc2Z0V3dlTUViQWVmYnBoVGw5bXVoTkhVWkItbVlMTXktd0RUczRWNHFUT0laT1ZfMUZmWTRzbFBoSDNiWm5GcE9ucG11Rkdxd3dkRWJvdkFYbmxtYkltSk8ycTZRNGw4RnZDRXZzX3owcWc5S0VFd1FBbFl5cHFLOUZsLWRUVElqWUtGd0pObmdzVFZTMUZraEJ2enpkLTRWOEtGa3Z2dFZCdWNvc3EwM3RYbDVfbkcxLU5qSG45dkI4Ql94TmxXaTN2Rjh1WDJoejhOVFJ5cW5xNtIBlgJBVV95cUxON2E0OXdCVGd3RU1zRDNVd0tYOXFhYmNQTkU3OG9XV1ZHeVRSWkRKQ3J2YV9ZU1drNENFYnVmcWp6cnhVWXBtdjcwVTlFS3FxSjZ3cXV1by1aVWxsck5mYm10VElZU1hydWtxTmY4eV9tUm9zTjFCYTBkUmpoU3pBbzJKVkR4WnlPTE1SZ2xoS0J5M0ZIdXN1RVdVTDVUWTlvLVhRZnR2WlQxSUJiUk5sTlJ2YUgxVEg1cmJ4Uk15UVBqeUxCVDlSUENHeTR5YXU2WlpTRDRkcUUtNWNKRWVGVzdKWFZSYjZEY25tbUhUYVlOVGV3eDhHUzRWSTc0TXo4REItdzBkYnNYNWdKOUdtUk92aGRQdw?oc=5",
+   "date": "Thu, 01 Oct 2026 07:00:00 GMT",
+   "source": "Livemint"
   },
   {
-   "id": "CBMijwFBVV95cUxOMWF1bmdMWHViQUs4YjVlX2ZieG1VWTlwdGd3OVROdDFWMjhOWVNxZFVQdEZJaUdaMVgwMFFBbEI3eFJ0eXlJU1dZYVlGMmhfVkdVOTJYam14OU9OY3ByMkxSYjhHU3pkZC1GMl9TU2ZuZU5KcFNMcEZNR1Q3djhhTzFFM0txeWhNUE9VWTNRbw",
-   "title": "Molbio Diagnostics Ltd Shareholding Pattern – Promoters, FIIs & DIIs - Value Research",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMWF1bmdMWHViQUs4YjVlX2ZieG1VWTlwdGd3OVROdDFWMjhOWVNxZFVQdEZJaUdaMVgwMFFBbEI3eFJ0eXlJU1dZYVlGMmhfVkdVOTJYam14OU9OY3ByMkxSYjhHU3pkZC1GMl9TU2ZuZU5KcFNMcEZNR1Q3djhhTzFFM0txeWhNUE9VWTNRbw?oc=5",
-   "date": "Sun, 30 Aug 2026 12:38:22 GMT",
-   "source": "Value Research"
+   "id": "CBMiugFBVV95cUxPM2NBNEJVbVEyMk5ucVFzRElXUlN4UGhqUXlJeFlTMVBfdDZLeDNBN2NvYUJLZXJtWVlxLWVsekJwXzJxQjQwRnVPYjhzd3BwNDFHbmxibGtJcFZlV3phaldxUDBZbWF2NnNtT1RGQUFzdXZicktIY1hKcmQxamwwR0NYWlBJZmJ3VllEMzZGd1B4TnpWMkRONVRVRUdQRl9ZQWRDLU43NVJrRWhwU3N1RGZubTI5LXJCVGc",
+   "title": "Kotak Mahindra Mutual Fund crosses 5% stake in Molbio Diagnostics - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM2NBNEJVbVEyMk5ucVFzRElXUlN4UGhqUXlJeFlTMVBfdDZLeDNBN2NvYUJLZXJtWVlxLWVsekJwXzJxQjQwRnVPYjhzd3BwNDFHbmxibGtJcFZlV3phaldxUDBZbWF2NnNtT1RGQUFzdXZicktIY1hKcmQxamwwR0NYWlBJZmJ3VllEMzZGd1B4TnpWMkRONVRVRUdQRl9ZQWRDLU43NVJrRWhwU3N1RGZubTI5LXJCVGc?oc=5",
+   "date": "Tue, 13 Oct 2026 05:00:56 GMT",
+   "source": "scanx.trade"
+  },
+  {
+   "id": "CBMi_AFBVV95cUxOMGpLcEZobDUtS3ZNd2pqZzhkQU1TZ1ltTUhZbklCVVJDVVJ4cDNKeDlYdFR5bzdYNDlpaVB0ajNRWk1kTVFoQnoyeUhyMmV0dEJHZzRQZ01lcTdILUZzYmxRNUtWVDk1cHpqUjUtMTV1NFRtWlFzSTJ3dmJTa3RNckJCNWNzMDBVakhlTTZZaGpYWjFtSFA2OGlNZjVnYUE1ZzZBMGtTWUVzQ3pPbTVvLW5nVDhLeTFNbEhSSFNNaXFLLXlFVFFZSUtWYkQ3SlVHaUxYbkJheHBmd3FFMVB0Vk5peXhKbzVHZHZHdTBaZG5ib3pWSGppc1RtQXrSAYICQVVfeXFMT2hROE5zbkNnNC1PWkRLVV9YVnpjTm9LUFNGYTRKSEpnbWhGSkxyTzdhdGVWY25nTVc5UElJNlJVU0NJRnhXZmRaM2stZ0tjVHJ0ZTJObG9ISUU0QTZOdkZIRlNxSUpYbENYQkl6RlkyRFJsaTgxQS1kVFFVS0JRbW1IU2lucjRYRFZTOTJrOHVZVThUS19aQUtkVVNxQXdsY3NVSnYyMHhteXRYTFdDUkQ5NGo0T3oxMFkwb2I1Q05BTGxJQjR6NHh0NENPc0pCSFlGMVpuN0RUeVNLVXdkZE9qTFJJTHZDV2RLSmlidlhHNzhvcUtYR1VvMFo4VmsyWnl3",
+   "title": "Motilal Oswal initiates coverage on Molbio Diagnostics stock with Buy, sees 21% upside. Here's why - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMGpLcEZobDUtS3ZNd2pqZzhkQU1TZ1ltTUhZbklCVVJDVVJ4cDNKeDlYdFR5bzdYNDlpaVB0ajNRWk1kTVFoQnoyeUhyMmV0dEJHZzRQZ01lcTdILUZzYmxRNUtWVDk1cHpqUjUtMTV1NFRtWlFzSTJ3dmJTa3RNckJCNWNzMDBVakhlTTZZaGpYWjFtSFA2OGlNZjVnYUE1ZzZBMGtTWUVzQ3pPbTVvLW5nVDhLeTFNbEhSSFNNaXFLLXlFVFFZSUtWYkQ3SlVHaUxYbkJheHBmd3FFMVB0Vk5peXhKbzVHZHZHdTBaZG5ib3pWSGppc1RtQXrSAYICQVVfeXFMT2hROE5zbkNnNC1PWkRLVV9YVnpjTm9LUFNGYTRKSEpnbWhGSkxyTzdhdGVWY25nTVc5UElJNlJVU0NJRnhXZmRaM2stZ0tjVHJ0ZTJObG9ISUU0QTZOdkZIRlNxSUpYbENYQkl6RlkyRFJsaTgxQS1kVFFVS0JRbW1IU2lucjRYRFZTOTJrOHVZVThUS19aQUtkVVNxQXdsY3NVSnYyMHhteXRYTFdDUkQ5NGo0T3oxMFkwb2I1Q05BTGxJQjR6NHh0NENPc0pCSFlGMVpuN0RUeVNLVXdkZE9qTFJJTHZDV2RLSmlidlhHNzhvcUtYR1VvMFo4VmsyWnl3?oc=5",
+   "date": "Tue, 06 Oct 2026 07:00:00 GMT",
+   "source": "The Economic Times"
   },
   {
    "id": "CBMizwFBVV95cUxNQXhKZG52dnRsMnVDTXllR0ZfaHN2VHc2QjZncTJsbE5lVXhWVlp3cEdRWnFlbEJsb0pDRXZNckVoY29JRm1BYWhDZnc5UWdBMUtvQUJ2aUs2ZW1mRFczUDdOTFhKWjdoSWlBN1gtZE02Q0lyVlhwaVI3UkJIaEhDRC1pbDdjOWlhdU9kSkFZMkJVRW56UFJMQ2g0bV9jVnVYZFRJc0xlMm9Id1RBMXJaZkZTVV9NeGRCY1doa21FRFk0YkVxdy1rWmtETXF0Yk3SAdQBQVVfeXFMT1lCbnV6bk14R0VTenhMeFplWkNNajFZejRRN3NJNEVKNHVQdHFlV01WWnFxRjVwMVdfcURYdjRwYkZ6OVVHTmM0X2paMkl0eHI2UlVpeUxxTWs4aFdvclFhcnUyMG55SU9EaHVwYmsxTGltekdFUjR1ajF3aGxJLWZKQnJiM0o1d193MzBxZnpKT3Vtd0ZzQUFueE01VEZnRGNDXzJUX3gydWxrZGtOM0pJVWtjcVdCV2t4S09ZVkNSUFNRaTZBZDhCa242R0k2UlVfREI",
@@ -659,11 +694,11 @@
    "source": "ET HealthWorld"
   },
   {
-   "id": "CBMiXkFVX3lxTE1TSFI4aDdKVmh3YjIxbFJqbkxUUlBPSlAwNkJCYTdzeEozdk9GU2JKVFpVeUhGMWtiNzFIdEtUYUlQWWpTR1FGVWFhV3QyTWx5bF9hRDRaQVpaN3MwbFE",
-   "title": "Share Price Today - Molbio Diagnostics Ltd. Stock Price Live NSE/BSE - HDFC Sky",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TSFI4aDdKVmh3YjIxbFJqbkxUUlBPSlAwNkJCYTdzeEozdk9GU2JKVFpVeUhGMWtiNzFIdEtUYUlQWWpTR1FGVWFhV3QyTWx5bF9hRDRaQVpaN3MwbFE?oc=5",
-   "date": "Tue, 18 Aug 2026 12:38:37 GMT",
-   "source": "HDFC Sky"
+   "id": "CBMie0FVX3lxTFBlOVZnbk1Qc21qMWNIMzRoeGd2a1ZpZ0pvem83T3FNbHVSVW1WZTFxN1ZlLW5uNncxd090c0c4Tk8ya3hFUU5oZU5ZcU9Jc1dGRnJoRGtUQW9ubm8tRDRQbF9RWlRhN2NQbllxRG95REM3aDRnRXZPeEIzaw",
+   "title": "Molbio Diagnostics Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlOVZnbk1Qc21qMWNIMzRoeGd2a1ZpZ0pvem83T3FNbHVSVW1WZTFxN1ZlLW5uNncxd090c0c4Tk8ya3hFUU5oZU5ZcU9Jc1dGRnJoRGtUQW9ubm8tRDRQbF9RWlRhN2NQbllxRG95REM3aDRnRXZPeEIzaw?oc=5",
+   "date": "Mon, 17 Aug 2026 02:34:53 GMT",
+   "source": "NDTV Profit"
   }
  ],
  "announcements": [
@@ -787,7 +822,8 @@
  ],
  "reports": [],
  "data_flags": [
-  "AI layer off: questions 1-3, unit costs and verdict not generated",
+  "AI call failed: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent — questions 1-3, unit costs and verdict missing",
+  "EV/FCF n/a (free cash flow negative, near zero or missing)",
   "Historical P/E not computable",
   "Only 4 years of statements available (Yahoo gives ~4); 5-year view not verifiable",
   "Promoter pledge not verified",

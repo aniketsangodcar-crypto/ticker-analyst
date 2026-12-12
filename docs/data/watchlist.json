@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-12T21:17+05:30",
+ "updated": "2026-12-12T21:19+05:30",
  "stocks": [
   {
-   "symbol": "DEMO",
-   "name": "Demo Cement Ltd",
-   "sector": "Industrials",
+   "symbol": "MOLBIO",
+   "name": "Molbio Diagnostics Limited",
+   "sector": "Healthcare",
    "added": "2026-12-12",
-   "price": 751.75,
-   "pct_from_52w_high": -0.5,
+   "price": 1473.6,
+   "pct_from_52w_high": -12.6,
    "darvas": "in box",
-   "setup": "ready",
-   "trigger": 759.29,
+   "setup": "wait",
+   "trigger": 1682.07,
    "snowflake": {
     "value": 2,
-    "future": 5,
-    "past": 6,
-    "health": 6,
-    "dividend": 2
+    "future": 4,
+    "past": 5,
+    "health": 5,
+    "dividend": 0
    },
-   "verdict": "DEMO: Quality business at a fair-to-full price — buy only on a box breakout. BUY-WATCH",
-   "pe": 25.7,
-   "fair_value": 439.0,
-   "upside": -41.5,
-   "red_flags": 2,
-   "results": "2027-01-20",
-   "updated": "2026-12-12T21:17+05:30"
+   "verdict": "Numbers only — AI call failed this run.",
+   "pe": 109.6,
+   "fair_value": 176.0,
+   "upside": -88.1,
+   "red_flags": 0,
+   "results": "[]",
+   "updated": "2026-12-12T21:19+05:30"
   }
  ]
 }

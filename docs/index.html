@@ -60,7 +60,7 @@ let requestedSymbol="",pollTimer=null,pollCount=0;
 const addForm=document.getElementById("add-form"),symbolInput=document.getElementById("stock-symbol"),statusEl=document.getElementById("add-status"),trackBtn=document.getElementById("track-stock");
 addForm.addEventListener("submit",e=>{
  e.preventDefault();
- const symbol=symbolInput.value.trim().toUpperCase().replace(/\\.NS$/,"");
+ const symbol=symbolInput.value.trim().toUpperCase().replace(/\.NS$/,"");
  if(!/^[A-Z0-9&-]{1,24}$/.test(symbol)){statusEl.textContent="Enter a valid NSE symbol using letters or numbers.";return}
  requestedSymbol=symbol;
  const title="Add stock: "+symbol;

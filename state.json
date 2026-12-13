@@ -3,7 +3,8 @@
   "added:MOLBIO": "2026-12-12T21:23:38.146784+05:30",
   "added:AEQUS": "2026-12-12T21:40:16.937354+05:30",
   "added:MOTILALOFS": "2026-12-12T21:41:09.051985+05:30",
-  "added:HDFCBANK": "2026-12-13T10:04:40.854833+05:30"
+  "added:HDFCBANK": "2026-12-13T10:04:40.854833+05:30",
+  "added:RBA": "2026-12-14T01:05:26.601704+05:30"
  },
  "seen_news": [],
  "seen_docs": [],
@@ -27,7 +28,12 @@
    "darvas": "forming",
    "close": 867.65,
    "setup": "wait"
+  },
+  "RBA": {
+   "darvas": "in box",
+   "close": 95.45,
+   "setup": "wait"
   }
  },
- "tg_offset": 165208203
+ "tg_offset": 165208205
 }

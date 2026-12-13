@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:04+05:30",
+ "updated": "2026-12-14T01:05+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
@@ -100,6 +100,31 @@
    "red_flags": 0,
    "results": null,
    "updated": "2026-12-13T10:04+05:30"
+  },
+  {
+   "symbol": "RBA",
+   "name": "Restaurant Brands Asia Limited",
+   "sector": "Consumer Cyclical",
+   "added": "2026-12-14",
+   "price": 95.45,
+   "pct_from_52w_high": -14.1,
+   "darvas": "in box",
+   "setup": "wait",
+   "trigger": 101.5,
+   "snowflake": {
+    "value": 2,
+    "future": 3,
+    "past": 4,
+    "health": 0,
+    "dividend": 0
+   },
+   "verdict": "Given negative returns on capital, excessive debt, and ongoing net losses, the stock is an AVOID.",
+   "pe": null,
+   "fair_value": -14.0,
+   "upside": -114.7,
+   "red_flags": 2,
+   "results": null,
+   "updated": "2026-12-14T01:05+05:30"
   }
  ]
 }

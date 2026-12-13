@@ -1,0 +1,1566 @@
+{
+ "symbol": "RBA",
+ "updated": "2026-12-14T01:05+05:30",
+ "added": "2026-12-14",
+ "info": {
+  "name": "Restaurant Brands Asia Limited",
+  "sector": "Consumer Cyclical",
+  "industry": "Restaurants",
+  "summary": "Restaurant Brands Asia Limited, together with its subsidiaries, operates quick service restaurant chains in India and Indonesia. It develops, establishes, operates, and franchises restaurants under the Burger King brand in India, as well as Burger King and POPEYES brands in Indonesia. The company was formerly known as Burger King India Limited and changed its name to Restaurant Brands Asia Limited in February 2022. Restaurant Brands Asia Limited was incorporated in 2013 and is based in Mumbai, India.",
+  "price": 95.4,
+  "market_cap": 67946512384.0,
+  "beta": 0.419,
+  "pe": null,
+  "forward_pe": 143.18735,
+  "yahoo_insiders_pct": 0.47597,
+  "promoter_pct": null,
+  "institutions_pct": 0.28338,
+  "dividend_yield": 0.0,
+  "shares_out": 712227588.0,
+  "employees": 10620,
+  "website": "https://www.burgerking.in"
+ },
+ "numbers": {
+  "q4": {
+   "revenue_cagr": 11.0,
+   "eps_cagr": null,
+   "revenue_up_years": "3/3",
+   "eps_up_years": "0/0",
+   "consistent": true,
+   "flags": [
+    "Only 4 years of statements available (Yahoo gives ~4); 5-year view not verifiable"
+   ],
+   "revenue_series_cr": [
+    [
+     2023,
+     2048.9
+    ],
+    [
+     2024,
+     2412.2
+    ],
+    [
+     2025,
+     2532.6
+    ],
+    [
+     2026,
+     2800.6
+    ]
+   ],
+   "eps_series": []
+  },
+  "q5": {
+   "roic": -0.4,
+   "wacc": 9.0,
+   "spread": -9.4,
+   "beats": false,
+   "roe": null,
+   "roic_series": [
+    [
+     2023,
+     -6.1
+    ],
+    [
+     2024,
+     -3.7
+    ],
+    [
+     2025,
+     -2.5
+    ],
+    [
+     2026,
+     -0.4
+    ]
+   ],
+   "assumption": "WACC = CAPM (Rf 6.8%, ERP 6.5%, beta 0.419)",
+   "flags": []
+  },
+  "q6": {
+   "net_debt_cr": 1773.5,
+   "cash_cr": 193.5,
+   "debt_cr": 1967.0,
+   "net_debt_ebitda": 4.94,
+   "interest_cover": -0.1,
+   "verdict": "stretched",
+   "flags": []
+  },
+  "q7": {
+   "fcf_conversion": null,
+   "years": 4,
+   "fcf_cr": [
+    [
+     2023,
+     -228.1
+    ],
+    [
+     2024,
+     63.9
+    ],
+    [
+     2025,
+     73.4
+    ],
+    [
+     2026,
+     -69.5
+    ]
+   ],
+   "net_income_cr": [
+    [
+     2023,
+     -221.2
+    ],
+    [
+     2024,
+     -217.9
+    ],
+    [
+     2025,
+     -216.2
+    ],
+    [
+     2026,
+     -187.1
+    ]
+   ],
+   "verdict": null,
+   "flags": []
+  },
+  "q8": {
+   "insider_pct": null,
+   "institution_pct": 28.3,
+   "pledge_pct": null,
+   "aligned": null,
+   "flags": [
+    "Promoter shareholding not verified from an NSE shareholding-pattern source",
+    "Yahoo insider ownership is not a substitute for Indian promoter shareholding",
+    "Promoter pledge not verified"
+   ]
+  },
+  "q9": {
+   "cfo_total_cr": 1123.5,
+   "uses_cr": {
+    "capex": 1283.8,
+    "dividends": 0.0,
+    "buybacks": 0.0,
+    "acquisitions": 775.9,
+    "debt_repaid": 264.7
+   },
+   "uses_pct_of_cfo": {
+    "capex": 114.0,
+    "dividends": 0.0,
+    "buybacks": 0.0,
+    "acquisitions": 69.0,
+    "debt_repaid": 24.0
+   },
+   "years": 4,
+   "flags": []
+  },
+  "q10": {
+   "pe": null,
+   "pe_hist_median": null,
+   "pe_history": [],
+   "ev_fcf": null,
+   "ev_fcf_hist_median": null,
+   "ev_fcf_history": [],
+   "verdict": null,
+   "flags": [
+    "Historical P/E not computable",
+    "EV/FCF n/a (free cash flow negative, near zero or missing)"
+   ]
+  },
+  "cost_per_100": {
+   "year": 2026,
+   "items": [
+    {
+     "label": "Raw material / direct cost",
+     "per_100": 54.5
+    },
+    {
+     "label": "Staff + other running costs",
+     "per_100": 32.1
+    },
+    {
+     "label": "Wear & tear (depreciation)",
+     "per_100": 13.9
+    },
+    {
+     "label": "Interest to lenders",
+     "per_100": 6.8
+    },
+    {
+     "label": "Tax",
+     "per_100": 0.0
+    },
+    {
+     "label": "Profit kept for owners",
+     "per_100": -6.7
+    }
+   ],
+   "flags": []
+  },
+  "dcf": {
+   "bear": -18.0,
+   "base": -14.0,
+   "bull": -11.0,
+   "growth_used": 11.0,
+   "growth_source": "historical revenue CAGR, capped to 3%-25%",
+   "discount_rate": 9.0,
+   "price": 95.4,
+   "upside_base": -114.7,
+   "flags": [
+    "DCF is a range, not a target; sensitive to growth & discount rate"
+   ]
+  },
+  "dividend_yield": 0.0,
+  "snowflake": {
+   "value": 2,
+   "future": 3,
+   "past": 4,
+   "health": 0,
+   "dividend": 0
+  }
+ },
+ "technicals": {
+  "close": 95.45,
+  "rsi14": 58.5,
+  "macd": 1.31,
+  "macd_signal": 0.43,
+  "macd_histogram": 0.88,
+  "atr": 2.97,
+  "dma50": 91.13,
+  "dma200": 78.74,
+  "high_52w": 111.15,
+  "pct_from_52w_high": -14.1,
+  "volume_vs_avg": 0.48,
+  "trend": "up",
+  "darvas": {
+   "status": "in box",
+   "top": 101.0,
+   "bottom": 85.5,
+   "days_in_box": 23,
+   "last_break": {
+    "date": "2026-09-18",
+    "type": "breakdown",
+    "level": 95.17,
+    "bars_ago": 56
+   }
+  },
+  "breakout_zones": [
+   97.0,
+   101.0,
+   111.15
+  ],
+  "support_zones": [
+   91.13,
+   89.5,
+   85.5
+  ],
+  "swing": {
+   "setup": "wait",
+   "note": "Trigger 5.8% away",
+   "entry": 101.5,
+   "stop": 95.57,
+   "target": 113.36,
+   "risk_pct": 5.8,
+   "next_resistance": 101.0
+  },
+  "chart": [
+   {
+    "d": "2025-12-08",
+    "c": 60.8
+   },
+   {
+    "d": "2025-12-09",
+    "c": 63.67
+   },
+   {
+    "d": "2025-12-10",
+    "c": 62.22
+   },
+   {
+    "d": "2025-12-11",
+    "c": 64.89
+   },
+   {
+    "d": "2025-12-12",
+    "c": 67.91
+   },
+   {
+    "d": "2025-12-15",
+    "c": 65.81
+   },
+   {
+    "d": "2025-12-16",
+    "c": 63.98
+   },
+   {
+    "d": "2025-12-17",
+    "c": 63.5
+   },
+   {
+    "d": "2025-12-18",
+    "c": 62.83
+   },
+   {
+    "d": "2025-12-19",
+    "c": 66.47
+   },
+   {
+    "d": "2025-12-22",
+    "c": 64.74
+   },
+   {
+    "d": "2025-12-23",
+    "c": 66.23
+   },
+   {
+    "d": "2025-12-24",
+    "c": 63.42
+   },
+   {
+    "d": "2025-12-26",
+    "c": 61.39
+   },
+   {
+    "d": "2025-12-29",
+    "c": 64.0
+   },
+   {
+    "d": "2025-12-30",
+    "c": 64.27
+   },
+   {
+    "d": "2025-12-31",
+    "c": 63.1
+   },
+   {
+    "d": "2026-01-01",
+    "c": 63.54
+   },
+   {
+    "d": "2026-01-02",
+    "c": 65.04
+   },
+   {
+    "d": "2026-01-05",
+    "c": 65.0
+   },
+   {
+    "d": "2026-01-06",
+    "c": 67.26
+   },
+   {
+    "d": "2026-01-07",
+    "c": 67.83
+   },
+   {
+    "d": "2026-01-08",
+    "c": 66.12
+   },
+   {
+    "d": "2026-01-09",
+    "c": 65.87
+   },
+   {
+    "d": "2026-01-12",
+    "c": 66.43
+   },
+   {
+    "d": "2026-01-13",
+    "c": 67.66
+   },
+   {
+    "d": "2026-01-14",
+    "c": 69.08
+   },
+   {
+    "d": "2026-01-15",
+    "c": 69.08
+   },
+   {
+    "d": "2026-01-16",
+    "c": 67.77
+   },
+   {
+    "d": "2026-01-19",
+    "c": 66.84
+   },
+   {
+    "d": "2026-01-20",
+    "c": 63.68
+   },
+   {
+    "d": "2026-01-21",
+    "c": 64.37
+   },
+   {
+    "d": "2026-01-22",
+    "c": 64.49
+   },
+   {
+    "d": "2026-01-23",
+    "c": 64.04
+   },
+   {
+    "d": "2026-01-27",
+    "c": 64.3
+   },
+   {
+    "d": "2026-01-28",
+    "c": 64.11
+   },
+   {
+    "d": "2026-01-29",
+    "c": 63.78
+   },
+   {
+    "d": "2026-01-30",
+    "c": 63.42
+   },
+   {
+    "d": "2026-02-02",
+    "c": 63.36
+   },
+   {
+    "d": "2026-02-03",
+    "c": 63.32
+   },
+   {
+    "d": "2026-02-04",
+    "c": 63.32
+   },
+   {
+    "d": "2026-02-05",
+    "c": 64.3
+   },
+   {
+    "d": "2026-02-06",
+    "c": 64.28
+   },
+   {
+    "d": "2026-02-09",
+    "c": 65.11
+   },
+   {
+    "d": "2026-02-10",
+    "c": 64.63
+   },
+   {
+    "d": "2026-02-11",
+    "c": 64.63
+   },
+   {
+    "d": "2026-02-12",
+    "c": 64.11
+   },
+   {
+    "d": "2026-02-13",
+    "c": 64.11
+   },
+   {
+    "d": "2026-02-16",
+    "c": 63.81
+   },
+   {
+    "d": "2026-02-17",
+    "c": 63.81
+   },
+   {
+    "d": "2026-02-18",
+    "c": 63.83
+   },
+   {
+    "d": "2026-02-19",
+    "c": 63.96
+   },
+   {
+    "d": "2026-02-20",
+    "c": 63.83
+   },
+   {
+    "d": "2026-02-23",
+    "c": 64.27
+   },
+   {
+    "d": "2026-02-24",
+    "c": 63.6
+   },
+   {
+    "d": "2026-02-25",
+    "c": 63.7
+   },
+   {
+    "d": "2026-02-26",
+    "c": 63.63
+   },
+   {
+    "d": "2026-02-27",
+    "c": 63.55
+   },
+   {
+    "d": "2026-03-02",
+    "c": 63.28
+   },
+   {
+    "d": "2026-03-04",
+    "c": 62.96
+   },
+   {
+    "d": "2026-03-05",
+    "c": 62.95
+   },
+   {
+    "d": "2026-03-06",
+    "c": 63.25
+   },
+   {
+    "d": "2026-03-09",
+    "c": 62.91
+   },
+   {
+    "d": "2026-03-10",
+    "c": 62.49
+   },
+   {
+    "d": "2026-03-11",
+    "c": 62.04
+   },
+   {
+    "d": "2026-03-12",
+    "c": 61.18
+   },
+   {
+    "d": "2026-03-13",
+    "c": 61.07
+   },
+   {
+    "d": "2026-03-16",
+    "c": 61.12
+   },
+   {
+    "d": "2026-03-17",
+    "c": 61.35
+   },
+   {
+    "d": "2026-03-18",
+    "c": 61.68
+   },
+   {
+    "d": "2026-03-19",
+    "c": 61.14
+   },
+   {
+    "d": "2026-03-20",
+    "c": 61.13
+   },
+   {
+    "d": "2026-03-23",
+    "c": 59.55
+   },
+   {
+    "d": "2026-03-24",
+    "c": 59.56
+   },
+   {
+    "d": "2026-03-25",
+    "c": 59.5
+   },
+   {
+    "d": "2026-03-27",
+    "c": 58.13
+   },
+   {
+    "d": "2026-03-30",
+    "c": 57.26
+   },
+   {
+    "d": "2026-04-01",
+    "c": 59.1
+   },
+   {
+    "d": "2026-04-02",
+    "c": 61.05
+   },
+   {
+    "d": "2026-04-06",
+    "c": 60.77
+   },
+   {
+    "d": "2026-04-07",
+    "c": 60.94
+   },
+   {
+    "d": "2026-04-08",
+    "c": 62.02
+   },
+   {
+    "d": "2026-04-09",
+    "c": 62.05
+   },
+   {
+    "d": "2026-04-10",
+    "c": 62.7
+   },
+   {
+    "d": "2026-04-13",
+    "c": 62.57
+   },
+   {
+    "d": "2026-04-15",
+    "c": 62.91
+   },
+   {
+    "d": "2026-04-16",
+    "c": 62.91
+   },
+   {
+    "d": "2026-04-17",
+    "c": 63.27
+   },
+   {
+    "d": "2026-04-20",
+    "c": 62.91
+   },
+   {
+    "d": "2026-04-21",
+    "c": 63.48
+   },
+   {
+    "d": "2026-04-22",
+    "c": 63.82
+   },
+   {
+    "d": "2026-04-23",
+    "c": 63.5
+   },
+   {
+    "d": "2026-04-24",
+    "c": 63.43
+   },
+   {
+    "d": "2026-04-27",
+    "c": 64.14
+   },
+   {
+    "d": "2026-04-28",
+    "c": 64.09
+   },
+   {
+    "d": "2026-04-29",
+    "c": 65.89
+   },
+   {
+    "d": "2026-04-30",
+    "c": 65.36
+   },
+   {
+    "d": "2026-05-04",
+    "c": 66.48
+   },
+   {
+    "d": "2026-05-05",
+    "c": 67.23
+   },
+   {
+    "d": "2026-05-06",
+    "c": 67.48
+   },
+   {
+    "d": "2026-05-07",
+    "c": 67.66
+   },
+   {
+    "d": "2026-05-08",
+    "c": 68.09
+   },
+   {
+    "d": "2026-05-11",
+    "c": 67.07
+   },
+   {
+    "d": "2026-05-12",
+    "c": 66.38
+   },
+   {
+    "d": "2026-05-13",
+    "c": 66.67
+   },
+   {
+    "d": "2026-05-14",
+    "c": 67.0
+   },
+   {
+    "d": "2026-05-15",
+    "c": 67.74
+   },
+   {
+    "d": "2026-05-18",
+    "c": 67.91
+   },
+   {
+    "d": "2026-05-19",
+    "c": 68.28
+   },
+   {
+    "d": "2026-05-20",
+    "c": 68.43
+   },
+   {
+    "d": "2026-05-21",
+    "c": 67.94
+   },
+   {
+    "d": "2026-05-22",
+    "c": 67.7
+   },
+   {
+    "d": "2026-05-25",
+    "c": 68.06
+   },
+   {
+    "d": "2026-05-26",
+    "c": 67.95
+   },
+   {
+    "d": "2026-05-27",
+    "c": 69.07
+   },
+   {
+    "d": "2026-05-29",
+    "c": 68.66
+   },
+   {
+    "d": "2026-06-01",
+    "c": 67.95
+   },
+   {
+    "d": "2026-06-02",
+    "c": 68.74
+   },
+   {
+    "d": "2026-06-03",
+    "c": 68.01
+   },
+   {
+    "d": "2026-06-04",
+    "c": 68.52
+   },
+   {
+    "d": "2026-06-05",
+    "c": 68.71
+   },
+   {
+    "d": "2026-06-08",
+    "c": 68.69
+   },
+   {
+    "d": "2026-06-09",
+    "c": 68.71
+   },
+   {
+    "d": "2026-06-10",
+    "c": 68.2
+   },
+   {
+    "d": "2026-06-11",
+    "c": 68.05
+   },
+   {
+    "d": "2026-06-12",
+    "c": 68.85
+   },
+   {
+    "d": "2026-06-15",
+    "c": 69.07
+   },
+   {
+    "d": "2026-06-16",
+    "c": 68.83
+   },
+   {
+    "d": "2026-06-17",
+    "c": 69.04
+   },
+   {
+    "d": "2026-06-18",
+    "c": 69.69
+   },
+   {
+    "d": "2026-06-19",
+    "c": 73.67
+   },
+   {
+    "d": "2026-06-22",
+    "c": 79.68
+   },
+   {
+    "d": "2026-06-23",
+    "c": 78.84
+   },
+   {
+    "d": "2026-06-24",
+    "c": 80.45
+   },
+   {
+    "d": "2026-06-25",
+    "c": 79.38
+   },
+   {
+    "d": "2026-06-29",
+    "c": 79.79
+   },
+   {
+    "d": "2026-06-30",
+    "c": 79.18
+   },
+   {
+    "d": "2026-07-01",
+    "c": 77.09
+   },
+   {
+    "d": "2026-07-02",
+    "c": 77.56
+   },
+   {
+    "d": "2026-07-03",
+    "c": 75.72
+   },
+   {
+    "d": "2026-07-06",
+    "c": 74.58
+   },
+   {
+    "d": "2026-07-07",
+    "c": 72.76
+   },
+   {
+    "d": "2026-07-08",
+    "c": 72.39
+   },
+   {
+    "d": "2026-07-09",
+    "c": 74.47
+   },
+   {
+    "d": "2026-07-10",
+    "c": 73.52
+   },
+   {
+    "d": "2026-07-13",
+    "c": 72.57
+   },
+   {
+    "d": "2026-07-14",
+    "c": 70.63
+   },
+   {
+    "d": "2026-07-15",
+    "c": 70.19
+   },
+   {
+    "d": "2026-07-16",
+    "c": 68.66
+   },
+   {
+    "d": "2026-07-17",
+    "c": 66.48
+   },
+   {
+    "d": "2026-07-20",
+    "c": 66.75
+   },
+   {
+    "d": "2026-07-21",
+    "c": 65.88
+   },
+   {
+    "d": "2026-07-22",
+    "c": 65.93
+   },
+   {
+    "d": "2026-07-23",
+    "c": 64.9
+   },
+   {
+    "d": "2026-07-24",
+    "c": 65.16
+   },
+   {
+    "d": "2026-07-27",
+    "c": 67.57
+   },
+   {
+    "d": "2026-07-28",
+    "c": 66.67
+   },
+   {
+    "d": "2026-07-29",
+    "c": 67.07
+   },
+   {
+    "d": "2026-07-30",
+    "c": 67.01
+   },
+   {
+    "d": "2026-07-31",
+    "c": 66.64
+   },
+   {
+    "d": "2026-08-03",
+    "c": 70.76
+   },
+   {
+    "d": "2026-08-04",
+    "c": 84.91
+   },
+   {
+    "d": "2026-08-05",
+    "c": 87.74
+   },
+   {
+    "d": "2026-08-06",
+    "c": 90.25
+   },
+   {
+    "d": "2026-08-07",
+    "c": 94.92
+   },
+   {
+    "d": "2026-08-10",
+    "c": 90.23
+   },
+   {
+    "d": "2026-08-11",
+    "c": 92.65
+   },
+   {
+    "d": "2026-08-12",
+    "c": 93.82
+   },
+   {
+    "d": "2026-08-13",
+    "c": 98.35
+   },
+   {
+    "d": "2026-08-14",
+    "c": 99.08
+   },
+   {
+    "d": "2026-08-17",
+    "c": 99.59
+   },
+   {
+    "d": "2026-08-18",
+    "c": 106.34
+   },
+   {
+    "d": "2026-08-19",
+    "c": 101.06
+   },
+   {
+    "d": "2026-08-20",
+    "c": 105.21
+   },
+   {
+    "d": "2026-08-21",
+    "c": 104.24
+   },
+   {
+    "d": "2026-08-24",
+    "c": 106.45
+   },
+   {
+    "d": "2026-08-25",
+    "c": 106.31
+   },
+   {
+    "d": "2026-08-26",
+    "c": 102.36
+   },
+   {
+    "d": "2026-08-27",
+    "c": 100.62
+   },
+   {
+    "d": "2026-08-28",
+    "c": 100.97
+   },
+   {
+    "d": "2026-08-31",
+    "c": 98.1
+   },
+   {
+    "d": "2026-09-01",
+    "c": 99.96
+   },
+   {
+    "d": "2026-09-02",
+    "c": 97.75
+   },
+   {
+    "d": "2026-09-03",
+    "c": 97.89
+   },
+   {
+    "d": "2026-09-04",
+    "c": 97.15
+   },
+   {
+    "d": "2026-09-07",
+    "c": 96.41
+   },
+   {
+    "d": "2026-09-08",
+    "c": 95.54
+   },
+   {
+    "d": "2026-09-09",
+    "c": 100.5
+   },
+   {
+    "d": "2026-09-10",
+    "c": 96.82
+   },
+   {
+    "d": "2026-09-11",
+    "c": 98.05
+   },
+   {
+    "d": "2026-09-15",
+    "c": 95.23
+   },
+   {
+    "d": "2026-09-16",
+    "c": 95.83
+   },
+   {
+    "d": "2026-09-17",
+    "c": 96.12
+   },
+   {
+    "d": "2026-09-18",
+    "c": 95.12
+   },
+   {
+    "d": "2026-09-21",
+    "c": 95.22
+   },
+   {
+    "d": "2026-09-22",
+    "c": 93.64
+   },
+   {
+    "d": "2026-09-23",
+    "c": 94.86
+   },
+   {
+    "d": "2026-09-24",
+    "c": 90.65
+   },
+   {
+    "d": "2026-09-25",
+    "c": 92.51
+   },
+   {
+    "d": "2026-09-28",
+    "c": 91.61
+   },
+   {
+    "d": "2026-09-29",
+    "c": 91.98
+   },
+   {
+    "d": "2026-09-30",
+    "c": 91.58
+   },
+   {
+    "d": "2026-10-01",
+    "c": 92.22
+   },
+   {
+    "d": "2026-10-05",
+    "c": 93.99
+   },
+   {
+    "d": "2026-10-06",
+    "c": 95.1
+   },
+   {
+    "d": "2026-10-07",
+    "c": 96.08
+   },
+   {
+    "d": "2026-10-08",
+    "c": 92.61
+   },
+   {
+    "d": "2026-10-09",
+    "c": 91.1
+   },
+   {
+    "d": "2026-10-12",
+    "c": 91.43
+   },
+   {
+    "d": "2026-10-13",
+    "c": 89.91
+   },
+   {
+    "d": "2026-10-14",
+    "c": 93.95
+   },
+   {
+    "d": "2026-10-15",
+    "c": 91.64
+   },
+   {
+    "d": "2026-10-16",
+    "c": 92.32
+   },
+   {
+    "d": "2026-10-19",
+    "c": 90.58
+   },
+   {
+    "d": "2026-10-21",
+    "c": 87.55
+   },
+   {
+    "d": "2026-10-22",
+    "c": 86.34
+   },
+   {
+    "d": "2026-10-23",
+    "c": 88.25
+   },
+   {
+    "d": "2026-10-26",
+    "c": 91.9
+   },
+   {
+    "d": "2026-10-27",
+    "c": 95.92
+   },
+   {
+    "d": "2026-10-28",
+    "c": 94.95
+   },
+   {
+    "d": "2026-10-29",
+    "c": 92.23
+   },
+   {
+    "d": "2026-10-30",
+    "c": 87.74
+   },
+   {
+    "d": "2026-11-02",
+    "c": 86.89
+   },
+   {
+    "d": "2026-11-03",
+    "c": 88.73
+   },
+   {
+    "d": "2026-11-04",
+    "c": 89.63
+   },
+   {
+    "d": "2026-11-05",
+    "c": 94.27
+   },
+   {
+    "d": "2026-11-06",
+    "c": 88.62
+   },
+   {
+    "d": "2026-11-09",
+    "c": 88.73
+   },
+   {
+    "d": "2026-11-11",
+    "c": 88.09
+   },
+   {
+    "d": "2026-11-12",
+    "c": 89.94
+   },
+   {
+    "d": "2026-11-13",
+    "c": 90.19
+   },
+   {
+    "d": "2026-11-16",
+    "c": 90.88
+   },
+   {
+    "d": "2026-11-17",
+    "c": 91.93
+   },
+   {
+    "d": "2026-11-18",
+    "c": 91.23
+   },
+   {
+    "d": "2026-11-19",
+    "c": 89.38
+   },
+   {
+    "d": "2026-11-20",
+    "c": 89.84
+   },
+   {
+    "d": "2026-11-23",
+    "c": 87.02
+   },
+   {
+    "d": "2026-11-25",
+    "c": 88.12
+   },
+   {
+    "d": "2026-11-26",
+    "c": 87.82
+   },
+   {
+    "d": "2026-11-27",
+    "c": 88.29
+   },
+   {
+    "d": "2026-11-30",
+    "c": 87.65
+   },
+   {
+    "d": "2026-12-01",
+    "c": 89.1
+   },
+   {
+    "d": "2026-12-02",
+    "c": 91.07
+   },
+   {
+    "d": "2026-12-03",
+    "c": 89.8
+   },
+   {
+    "d": "2026-12-04",
+    "c": 90.36
+   },
+   {
+    "d": "2026-12-07",
+    "c": 96.12
+   },
+   {
+    "d": "2026-12-08",
+    "c": 94.56
+   },
+   {
+    "d": "2026-12-09",
+    "c": 97.32
+   },
+   {
+    "d": "2026-12-10",
+    "c": 95.89
+   },
+   {
+    "d": "2026-12-11",
+    "c": 95.45
+   }
+  ]
+ },
+ "answers": {
+  "q1": "It earns revenue by selling fast food through Burger King outlets in India and Burger King and Popeyes outlets in Indonesia. Precise country splits are UNVERIFIED: roughly 75% India and 25% Indonesia.",
+  "q2": "It has brand exclusivity for Burger King, but intense fast-food competition leaves it with negligible pricing power. Operating margins remain weak as it cannot easily pass inflation onto price-conscious consumers.",
+  "q3": "The Indian quick-service restaurant industry is projected to grow at an UNVERIFIED: 12% to 15% annual rate over the next 5 years. Growth is propelled by rapid urbanisation, delivery apps, and a youthful population.",
+  "q4": "Revenue grew at an 11.0% CAGR over three years to ₹2,800.6 crore in 2026. However, EPS has not grown because the company lost money every year, posting a ₹187.1 crore loss in 2026.",
+  "q5": "No, ROIC was -0.4% in 2026 against a 9.0% cost of capital, resulting in a negative spread of -9.4%. The company is actively destroying economic capital.",
+  "q6": "The balance sheet is stretched, carrying ₹1,773.5 crore in net debt against just ₹193.5 crore in cash. Net debt to EBITDA is dangerously high at 4.94x with negative interest coverage.",
+  "q7": "No, the business consistently reports net losses alongside negative free cash flow, including ₹-69.5 crore FCF in 2026. Cash conversion cannot be calculated due to recurring deficits.",
+  "q8": "Institutions hold 28.3% of the company, but promoter shareholding and pledging percentages are UNVERIFIED. Alignment between founders and minority shareholders cannot be confirmed.",
+  "q9": "Over four years, operating cash flow of ₹1,123.5 crore was completely overwhelmed by ₹1,283.8 crore in store capex and ₹775.9 crore in acquisitions. Capital allocation has been overly aggressive and funded by debt.",
+  "q10": "Valuation metrics like P/E and EV/FCF cannot be computed due to persistent losses and negative cash flows. The top bear risk is that heavy debt obligations overwhelm the company before store economics turn profitable.",
+  "unit_economics": [
+   {
+    "metric": "Cost per ₹100 of revenue",
+    "value": "₹106.7",
+    "plain": "For every ₹100 of food sold, it spends ₹54.5 on ingredients and ₹52.2 on operating costs and interest, losing ₹6.7.",
+    "source": "computed"
+   }
+  ],
+  "industry_metric": "Average Daily Sales (ADS) per store",
+  "bull": "Aggressive store network expansion and potential margin recovery in Indonesia could eventually turn operating scale into net profits.",
+  "bear": "Heavy debt of ₹1,967.0 crore combined with recurring net losses creates significant solvency and shareholder dilution risks.",
+  "verdict": "Given negative returns on capital, excessive debt, and ongoing net losses, the stock is an AVOID.",
+  "peer_note": "RBA spends ₹54.5 per ₹100 of revenue on direct costs, which is higher than peers like Westlife (₹50.9) and Jubilant (₹51.9), keeping its bottom line deeply negative.",
+  "flags": [
+   "Promoter shareholding percentage unverified",
+   "Promoter pledge percentage unverified",
+   "India vs Indonesia revenue breakdown percentages unverified",
+   "Industry 5-year growth rate unverified"
+  ]
+ },
+ "peers": [
+  {
+   "symbol": "JUBLFOOD",
+   "name": "Jubilant FoodWorks Limited",
+   "revenue_cr": 8924.4,
+   "ebitda_margin": 22.3,
+   "direct_cost_per_100": 51.9,
+   "revenue_cagr": 20.2,
+   "roic": 10.2,
+   "net_debt_ebitda": 2.29,
+   "pe": 75.3
+  },
+  {
+   "symbol": "DEVYANI",
+   "name": "Devyani International Limited",
+   "revenue_cr": 5571.4,
+   "ebitda_margin": 16.0,
+   "direct_cost_per_100": 52.6,
+   "revenue_cagr": 23.3,
+   "roic": 3.4,
+   "net_debt_ebitda": 3.69,
+   "pe": null
+  },
+  {
+   "symbol": "WESTLIFE",
+   "name": "Westlife Foodworld Limited",
+   "revenue_cr": 2600.4,
+   "ebitda_margin": 14.0,
+   "direct_cost_per_100": 50.9,
+   "revenue_cagr": 4.8,
+   "roic": 6.5,
+   "net_debt_ebitda": 4.64,
+   "pe": 4807.7
+  }
+ ],
+ "red_flags": [
+  {
+   "type": "High leverage",
+   "severity": "medium",
+   "detail": "Net debt/EBITDA 4.94x"
+  },
+  {
+   "type": "Weak interest cover",
+   "severity": "high",
+   "detail": "EBIT covers interest only -0.1x"
+  }
+ ],
+ "results_date": null,
+ "insiders": {
+  "buy_cr": 0.0,
+  "sell_cr": 0.0,
+  "days": 90
+ },
+ "news": [
+  {
+   "id": "CBMiugFBVV95cUxOeUtMSVgycXItVldCek5hNktGbS1MOXBrRzZzb2syNG5JU3VHT1ZqandWdkNFLThRZW41WHdNcHRUUkVWNmZEaTJ0LXZaZmI5dm5IUEg1UUFLUVIyTTZrRk9Eb3lDZUxROTRpUDlrTERoa2pEaTFIdFhwQjk3RzZCT1FUdjRPMVNjZjRJS3dscUJkZXYzcV80b280OVo3NldQZTR4cXpCdnhkRXpPZExFRTJLU2lCSGZMNmc",
+   "title": "Australia shares gain ahead of RBA rate decision - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeUtMSVgycXItVldCek5hNktGbS1MOXBrRzZzb2syNG5JU3VHT1ZqandWdkNFLThRZW41WHdNcHRUUkVWNmZEaTJ0LXZaZmI5dm5IUEg1UUFLUVIyTTZrRk9Eb3lDZUxROTRpUDlrTERoa2pEaTFIdFhwQjk3RzZCT1FUdjRPMVNjZjRJS3dscUJkZXYzcV80b280OVo3NldQZTR4cXpCdnhkRXpPZExFRTJLU2lCSGZMNmc?oc=5",
+   "date": "Tue, 08 Dec 2026 00:24:00 GMT",
+   "source": "TradingView"
+  },
+  {
+   "id": "CBMinwFBVV95cUxNeDlvSm9IYkZZcmZkendwcmo0aDJYWXdLNlFGbEtrZ3h0OWVlckZ3a1dKcTBjdDFoN18yakpoRVd2MExVV1hMRE1vNDdXRUlJZ1dVNFVsYkc4bzlyeWx1TjdhM0Joc2t4MENTSF9RRTNLNG9MbVpaVXpBLXg3aFdGLWtqXzhid1IxZGVfZ2ZIbTRxbXhLRk8xbVQ1SzQtUFk",
+   "title": "Australian Stock Market Today: ASX Futures Stall As Traders Focus On RBA And Fed - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDlvSm9IYkZZcmZkendwcmo0aDJYWXdLNlFGbEtrZ3h0OWVlckZ3a1dKcTBjdDFoN18yakpoRVd2MExVV1hMRE1vNDdXRUlJZ1dVNFVsYkc4bzlyeWx1TjdhM0Joc2t4MENTSF9RRTNLNG9MbVpaVXpBLXg3aFdGLWtqXzhid1IxZGVfZ2ZIbTRxbXhLRk8xbVQ1SzQtUFk?oc=5",
+   "date": "Tue, 08 Dec 2026 21:11:01 GMT",
+   "source": "Yahoo Finance"
+  },
+  {
+   "id": "CBMixwFBVV95cUxNczFVckpRaFlONzJWeF9nZFdtMXZIQW1IMjFuLS1jdXlQdHVxX1NrSDFTMG5XNG5BX3lsNF9Ta3JETi1uQ01lMUxEZ3ZKdUVOVy1JZDZmZXB3VUVLQVBOVEZNdmhoTXdiSHlfMGRwLVZBMDY0NzZEZXpfMW84X0FvUGh4MVRxd24zWndiXzlXLWJidUN6dWcxeTVIS0RIUzVFeE5ka0RrSWdXb1BqaUFqUXNfdmU4Q2Z5TTZidEhmaGYxZXR0U0Zr",
+   "title": "Australian shares pare losses after RBA holds rates at near two-decade high - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNczFVckpRaFlONzJWeF9nZFdtMXZIQW1IMjFuLS1jdXlQdHVxX1NrSDFTMG5XNG5BX3lsNF9Ta3JETi1uQ01lMUxEZ3ZKdUVOVy1JZDZmZXB3VUVLQVBOVEZNdmhoTXdiSHlfMGRwLVZBMDY0NzZEZXpfMW84X0FvUGh4MVRxd24zWndiXzlXLWJidUN6dWcxeTVIS0RIUzVFeE5ka0RrSWdXb1BqaUFqUXNfdmU4Q2Z5TTZidEhmaGYxZXR0U0Zr?oc=5",
+   "date": "Tue, 08 Dec 2026 04:06:13 GMT",
+   "source": "marketscreener.com"
+  },
+  {
+   "id": "CBMipgFBVV95cUxOY2lrejBKY1M2R2pWeUFzR0IwU3J1QTdoSFVNV2FsUENmSDBaSG1HNlFLU2E2TUpXREZaSk9PS0N5dV9BbktYSkRvOTJoU2dyWTg0ZF80OHRjbGRGOUtnNjJzYlV6VW5wR01qZEhEclVJWGJuakJrNUg0Z2Z6RGo2MmJPUkZFaDNkWENRWG12T08wczlYMnMtMFNCanUwUnQyTlRxeGF3",
+   "title": "Aussie shares inch lower after RBA's cautious rate hold - CommBank",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY2lrejBKY1M2R2pWeUFzR0IwU3J1QTdoSFVNV2FsUENmSDBaSG1HNlFLU2E2TUpXREZaSk9PS0N5dV9BbktYSkRvOTJoU2dyWTg0ZF80OHRjbGRGOUtnNjJzYlV6VW5wR01qZEhEclVJWGJuakJrNUg0Z2Z6RGo2MmJPUkZFaDNkWENRWG12T08wczlYMnMtMFNCanUwUnQyTlRxeGF3?oc=5",
+   "date": "Tue, 08 Dec 2026 07:53:27 GMT",
+   "source": "CommBank"
+  },
+  {
+   "id": "CBMi2gFBVV95cUxOY1U2MGo2bU94el9OMy0wOFFCaXh1d21ONTFjX2pFeDNkTUkyVENXLTI2UnJURGdETEc2N1lmTEZVU0NRbUlPZ1B5VWFJRGFuWF80cTJkeVpIRnV1RHBrMDAxRkgxdllkT1pWX0VEYmZ4ZUJSTkd6Vm9FNU5HT05SOVlNOWs2T0RfTG90S19MYlRkMXR0eWVSXzhkNXRkWEhPQW02VXJWbzlGRl9oWjFwODVOMGRkVXZub3hCNFFxdUNWUHlHVFJjUTZiaUVFSzVnMGdQQTdKdUU3Zw",
+   "title": "Tuesday's RBA Call, Then Penrith: Two December Dates Framing the Westpac Share Price for Westpac (ASX:WBC) - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY1U2MGo2bU94el9OMy0wOFFCaXh1d21ONTFjX2pFeDNkTUkyVENXLTI2UnJURGdETEc2N1lmTEZVU0NRbUlPZ1B5VWFJRGFuWF80cTJkeVpIRnV1RHBrMDAxRkgxdllkT1pWX0VEYmZ4ZUJSTkd6Vm9FNU5HT05SOVlNOWs2T0RfTG90S19MYlRkMXR0eWVSXzhkNXRkWEhPQW02VXJWbzlGRl9oWjFwODVOMGRkVXZub3hCNFFxdUNWUHlHVFJjUTZiaUVFSzVnMGdQQTdKdUU3Zw?oc=5",
+   "date": "Mon, 07 Dec 2026 11:19:00 GMT",
+   "source": "Kalkine"
+  },
+  {
+   "id": "CBMitwFBVV95cUxPNEVJcnpuQmszRVNvQjl0cWV1MkxwTFRJMXlIa1BjRGFPZDZnekE5YnpmQmE5a0pVQ2JsZWQ1M1g4WXZiS0h6c2J3MkFUdlRJaHJmcjZ2UFFVWkJxY2tPSDkwTEwzMEtwbkZmUV9rVmRmaDFiTGJNWDZia2JGb1ByeTNYTXVTZzBLN25BRGtiYzd0RTBvZkIwWVMxeFRJbUdOMVZ4QXJPUEtWRFVNUGV4dFQtSVBqNmc",
+   "title": "Understanding Momentum Shifts in (RBA) - Stock Traders Daily",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNEVJcnpuQmszRVNvQjl0cWV1MkxwTFRJMXlIa1BjRGFPZDZnekE5YnpmQmE5a0pVQ2JsZWQ1M1g4WXZiS0h6c2J3MkFUdlRJaHJmcjZ2UFFVWkJxY2tPSDkwTEwzMEtwbkZmUV9rVmRmaDFiTGJNWDZia2JGb1ByeTNYTXVTZzBLN25BRGtiYzd0RTBvZkIwWVMxeFRJbUdOMVZ4QXJPUEtWRFVNUGV4dFQtSVBqNmc?oc=5",
+   "date": "Sat, 12 Dec 2026 21:46:02 GMT",
+   "source": "Stock Traders Daily"
+  },
+  {
+   "id": "CBMi-gFBVV95cUxQWkJsY2FLU2pCd25FYkVYRjZLZ0VrMmV4R3BuSzY2YW9mM0tDLVdDMlpkaFZoZlZLVUdOWjdHYm5xalp0SkkxS1lJR1MxUXZlVXMzS25NSFdSRHBHbFBJTWJJaFF5WmliaGFDYW9MdGRENjdNR2otamd2bXpMT3l1TmhSXzJDTnB0S3ZyYTI0Zl9UcDRrbUpBR0NEY2Z6bFl6ZHMwQ082UFM1VDJuWFVwVmZYTUZpcncyMzRJdkpKdGNVeHdWRkFNajd5UndacWNFQmNBNmcwWE55SnZsdkF0c3o2bU13R0dsaVVNMEYxWDhBal8yTEJwYlN30gH_AUFVX3lxTFBJNVJYN2p5TFZVdVpJY2hyb29DQWxDMm04NzNRSjBGTTFmRXlyZmlqWEEwR1NOU2YtQV92WlhPMWI3Vy13NktKdUlWMFhFNTF6Y083U2h4X3BzMFhOaVA5SmJlb0M2S19mQTh3VTBJbDRJdldsMmtpUTEtX2xLRlh2QWFJU3ZCTlZzVjZDM0JFY1lXMDBFUk4xa1Q1Ry13V09YX0MzNHdvTFo0VGh3YkNXTk0yb2VoTWpLSlNtMDdvQlY2aENNS3RXdXRjLWtmeGJVNGdwOHpZZHprS2JJb0xiVzVaOUg1VVdTSDhFTUYyd3NIUTB3ZEo3VlNMaFVZdw",
+   "title": "Analysis: Australian share market set to fall following latest RBA cash rate decision - News24",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWkJsY2FLU2pCd25FYkVYRjZLZ0VrMmV4R3BuSzY2YW9mM0tDLVdDMlpkaFZoZlZLVUdOWjdHYm5xalp0SkkxS1lJR1MxUXZlVXMzS25NSFdSRHBHbFBJTWJJaFF5WmliaGFDYW9MdGRENjdNR2otamd2bXpMT3l1TmhSXzJDTnB0S3ZyYTI0Zl9UcDRrbUpBR0NEY2Z6bFl6ZHMwQ082UFM1VDJuWFVwVmZYTUZpcncyMzRJdkpKdGNVeHdWRkFNajd5UndacWNFQmNBNmcwWE55SnZsdkF0c3o2bU13R0dsaVVNMEYxWDhBal8yTEJwYlN30gH_AUFVX3lxTFBJNVJYN2p5TFZVdVpJY2hyb29DQWxDMm04NzNRSjBGTTFmRXlyZmlqWEEwR1NOU2YtQV92WlhPMWI3Vy13NktKdUlWMFhFNTF6Y083U2h4X3BzMFhOaVA5SmJlb0M2S19mQTh3VTBJbDRJdldsMmtpUTEtX2xLRlh2QWFJU3ZCTlZzVjZDM0JFY1lXMDBFUk4xa1Q1Ry13V09YX0MzNHdvTFo0VGh3YkNXTk0yb2VoTWpLSlNtMDdvQlY2aENNS3RXdXRjLWtmeGJVNGdwOHpZZHprS2JJb0xiVzVaOUg1VVdTSDhFTUYyd3NIUTB3ZEo3VlNMaFVZdw?oc=5",
+   "date": "Tue, 08 Dec 2026 22:15:52 GMT",
+   "source": "News24"
+  },
+  {
+   "id": "CBMizgFBVV95cUxPeE0tX1NubTdTLWRFdWpqRGU5NkZoNlhyenN4UkRYejYwWEV6OVAwUkpvMHhkaW1oRjNfdlBnSVdkdWpEVFF6Q2Zub0doUGZoZ3k4cnl1aHVqeDVCWmVmOV9FdUNfbkI2RUJCUGh2TU5fQkpSa2V0ZEdGdHlQOG1sOFF3NFlrSEpFNmpaM3JFMG9ETWNxM29BdXI5MVlQaHZFWXRlMzRVR2hEX0lkYUNYYl9ieHpjekJ0em9Ja1RNRTBZVDNhdnRraGJfQ2dKZw",
+   "title": "RB Global, Inc. (TSX:RBA): Large Cap Growth Stock in Focus as Canadian Markets Navigate Sector Rotation - kalkine.ca",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeE0tX1NubTdTLWRFdWpqRGU5NkZoNlhyenN4UkRYejYwWEV6OVAwUkpvMHhkaW1oRjNfdlBnSVdkdWpEVFF6Q2Zub0doUGZoZ3k4cnl1aHVqeDVCWmVmOV9FdUNfbkI2RUJCUGh2TU5fQkpSa2V0ZEdGdHlQOG1sOFF3NFlrSEpFNmpaM3JFMG9ETWNxM29BdXI5MVlQaHZFWXRlMzRVR2hEX0lkYUNYYl9ieHpjekJ0em9Ja1RNRTBZVDNhdnRraGJfQ2dKZw?oc=5",
+   "date": "Mon, 07 Dec 2026 17:49:00 GMT",
+   "source": "kalkine.ca"
+  }
+ ],
+ "announcements": [
+  {
+   "id": "106871665",
+   "date": "26-Nov-2026 15:36:32",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "text": "Restaurant Brands Asia Limited has informed the Exchange about scheduled investor conference.",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_26112026153602_Finalupload.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106871664",
+   "date": "26-Nov-2026 15:36:32",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "text": "Restaurant Brands Asia Limited has informed the Exchange about Schedule of meet",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_26112026153551_Finalupload.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106858716",
+   "date": "13-Nov-2026 15:12:44",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "text": "Restaurant Brands Asia Limited has informed the Exchange about Schedule of meet",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_13112026151156_Finalupload.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106857329",
+   "date": "12-Nov-2026 18:41:35",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "text": "Restaurant Brands Asia Limited has informed the Exchange about Schedule of Investor Conference",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_12112026183900_Finalupload1811.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106852238",
+   "date": "07-Nov-2026 13:38:55",
+   "subject": "General Updates",
+   "text": "Restaurant Brands Asia Limited has been allotted equity shares of Navitas Anant Renewables Two Private Limited.",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_07112026133839_Finalupload.pdf",
+   "investor_doc": false,
+   "red_flags": []
+  },
+  {
+   "id": "106848289",
+   "date": "05-Nov-2026 18:36:07",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "text": "Restaurant Brands Asia Limited has informed the Exchange about Schedule of meet",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_05112026183553_Finalupload1611.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106843672",
+   "date": "04-Nov-2026 11:54:18",
+   "subject": "Press Release",
+   "text": "Restaurant Brands Asia Limited has informed the Exchange regarding a press release dated November 03, 2026, titled \"Burger King® India Powers Up the Fandom with The Bold New Doomsday Whopper Inspired by Avengers: Doomsday Ahead of the Anticipated Theatrical Release\".",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_04112026115405_FinalUpload.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106842376",
+   "date": "03-Nov-2026 18:05:33",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "text": "Restaurant Brands Asia Limited has informed the Exchange about Transcript",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_03112026180520_Finalupload.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106836949",
+   "date": "30-Oct-2026 17:48:24",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "text": "Restaurant Brands Asia Limited has informed the Exchange about Link of Recording",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_30102026174811_Finalupload.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106836656",
+   "date": "30-Oct-2026 16:47:45",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "text": "Restaurant Brands Asia Limited has informed the Exchange about Schedule of Investor Conference",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_30102026164730_Finalupload5Nov.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106835308",
+   "date": "29-Oct-2026 20:25:25",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "text": "Restaurant Brands Asia Limited has informed the Exchange about Link of Recording",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_29102026202446_FinalUpload.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
+  {
+   "id": "106835250",
+   "date": "29-Oct-2026 20:00:30",
+   "subject": "Monitoring Agency Report",
+   "text": "Monitoring Agency Report w.r.t. utilisation of proceeds from Qualified Institutions Placement and Preferential issue on private placement basis.",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_29102026200022_Finalupload.pdf",
+   "investor_doc": false,
+   "red_flags": []
+  },
+  {
+   "id": "106834745",
+   "date": "29-Oct-2026 17:35:28",
+   "subject": "Acquisition",
+   "text": "Restaurant Brands Asia Limited has informed the Exchange about Acquisition of OCPS, Conversion of Loan into OCPS and change in terms of NCPS of PT Sari Burger Indonesia (Subsidiary).",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_29102026173242_FinalUpload.pdf",
+   "investor_doc": false,
+   "red_flags": []
+  },
+  {
+   "id": "106834719",
+   "date": "29-Oct-2026 17:27:32",
+   "subject": "Change in Management",
+   "text": "Restaurant Brands Asia Limited has informed the Exchange about designating the officials of the Company as Senior Management Personnel.",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_29102026172656_FinalUpload.pdf",
+   "investor_doc": false,
+   "red_flags": []
+  },
+  {
+   "id": "106834702",
+   "date": "29-Oct-2026 17:23:50",
+   "subject": "Change in Management",
+   "text": "Restaurant Brands Asia Limited has informed the Exchange about appointment of Chief Executive Officer - India Business.",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_29102026172143_FinalUpload.pdf",
+   "investor_doc": false,
+   "red_flags": []
+  }
+ ],
+ "reports": [],
+ "data_flags": [
+  "DCF is a range, not a target; sensitive to growth & discount rate",
+  "EV/FCF n/a (free cash flow negative, near zero or missing)",
+  "Historical P/E not computable",
+  "India vs Indonesia revenue breakdown percentages unverified",
+  "Industry 5-year growth rate unverified",
+  "Only 4 years of statements available (Yahoo gives ~4); 5-year view not verifiable",
+  "Promoter pledge not verified",
+  "Promoter pledge percentage unverified",
+  "Promoter shareholding not verified from an NSE shareholding-pattern source",
+  "Promoter shareholding percentage unverified",
+  "Yahoo insider ownership is not a substitute for Indian promoter shareholding"
+ ]
+}

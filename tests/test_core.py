@@ -37,6 +37,17 @@ INFO = {"name": "Test Co", "sector": "Industrials", "industry": "Cement", "price
         "shares_out": 10e7, "summary": "Makes cement."}
 
 
+def test_financial_sector_does_not_score_roic():
+    q = metrics.q5_roic(dict(INFO, sector="Financial Services", industry="Capital Markets"), fake_fin())
+    assert q["roic"] is None and q["wacc"] is None and q["beats"] is None and q["roe"] is not None
+
+
+def test_promoter_holding_is_not_inferred_from_yahoo_insiders():
+    q = metrics.q8_insiders(dict(INFO, yahoo_insiders_pct=0.6), {})
+    assert q["insider_pct"] is None
+    assert any("not a substitute" in f for f in q["flags"])
+
+
 def test_growth_and_roic():
     n = metrics.analyse_numbers(INFO, fake_fin())
     assert n["q4"]["consistent"] and 13 < n["q4"]["revenue_cagr"] < 15
@@ -73,6 +84,12 @@ def make_box_series():
     df = pd.DataFrame({"Open": close, "High": close * 1.005, "Low": close * 0.995, "Close": close,
                        "Volume": np.r_[np.full(len(close) - 3, 1e5), [3e5, 2e5, 2e5]]}, index=idx)
     return df
+
+
+def test_darvas_risk_and_target_use_final_entry():
+    sw = technicals.analyse(make_box_series())["swing"]
+    assert round((sw["entry"] - sw["stop"]) / sw["entry"] * 100, 1) == sw["risk_pct"]
+    assert sw["target"] == round(sw["entry"] + 2 * (sw["entry"] - sw["stop"]), 2)
 
 
 def test_darvas_breakout_detected():

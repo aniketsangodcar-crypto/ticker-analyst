@@ -29,9 +29,6 @@ jobs:
         run: python -u -m src.run portal-add
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          AI_PROVIDER: ${{ vars.AI_PROVIDER }}
-          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
           PAGES_URL: ${{ vars.PAGES_URL }}
       - name: Commit stock data
         run: |

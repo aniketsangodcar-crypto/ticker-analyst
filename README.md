@@ -10,14 +10,13 @@ A white, clean GitHub Pages watchlist. Every stock gets grilled with 10 skeptica
 - **New investor reports**: NSE filings are checked 4× a day; presentations, results and transcripts get a Gemini debrief sent to Telegram.
 - **Red flags**: auditor/CFO resignations, pledges, insider selling, regulatory action, weak cash conversion, high leverage. Missing sources are marked unverified.
 - **Portal stock intake**: enter an NSE symbol on the portal; a GitHub issue securely queues background analysis, and the stock appears when processing completes.
-- **AI provider adapter**: Gemini primary by default, optional Groq fallback and configurable model selection. Python remains the source of truth for metrics and scores.
+- **AI layer**: Gemini only, with automatic fallback across available Gemini Flash models when the selected model is busy or unavailable. Python remains the source of truth for metrics and scores.
 - **Results-date alert** 2 days before the board meeting. **News** with a one-line impact note.
 
 ## Setup (about 10 minutes)
 1. Create a new **public** GitHub repo (GitHub Pages is free on public repos) and upload these files.
 2. **Settings → Secrets and variables → Actions**
-   - Secrets: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `GEMINI_API_KEY` (optional; Google AI Studio)
-   - Optional AI fallback: `GROQ_API_KEY`; variables: `AI_PROVIDER=gemini` or `groq`, `GROQ_MODEL=openai/gpt-oss-120b`
+   - Secrets: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `GEMINI_API_KEY` (Google AI Studio)
    - Variable: `PAGES_URL` = `https://<your-username>.github.io/<repo-name>`
 3. **Settings → Pages** → Deploy from branch → `main` / `/docs`.
 4. **Settings → Actions → General** → Workflow permissions → *Read and write*.

@@ -12,9 +12,6 @@ TELEGRAM_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
 GEMINI_KEY = os.getenv("GEMINI_API_KEY", "")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-flash-latest"
-AI_PROVIDER = os.getenv("AI_PROVIDER", "gemini").lower()
-GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
-GROQ_MODEL = os.getenv("GROQ_MODEL") or "openai/gpt-oss-120b"
 PAGES_URL = os.getenv("PAGES_URL", "")  # e.g. https://<user>.github.io/ticker-analyst
 
 # Cost-of-capital assumptions for India (edit if rates change)

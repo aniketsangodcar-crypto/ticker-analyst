@@ -57,40 +57,16 @@ def _alt_models():
     return [n for n in pref if n != pick_model()][:3]
 
 
-def _groq(prompt: str, as_json=True, temperature=0.2):
-    if not config.GROQ_API_KEY:
-        return None
-    try:
-        body = {"model": config.GROQ_MODEL, "messages": [{"role": "system", "content": SKEPTIC},
-                {"role": "user", "content": prompt}], "temperature": temperature}
-        if as_json:
-            body["response_format"] = {"type": "json_object"}
-        r = requests.post("https://api.groq.com/openai/v1/chat/completions",
-                          headers={"Authorization": f"Bearer {config.GROQ_API_KEY}"},
-                          json=body, timeout=90)
-        r.raise_for_status()
-        txt = r.json()["choices"][0]["message"]["content"]
-        return json.loads(txt) if as_json else txt
-    except Exception as e:
-        global LAST_ERROR
-        LAST_ERROR = f"Groq: {str(e)[:140]}"
-        print(f"[groq] failed: {LAST_ERROR}")
-        return None
-
-
 def gemini(prompt: str, as_json=True, temperature=0.2) -> dict | str | None:
     global LAST_ERROR
-    if config.AI_PROVIDER == "groq":
-        result = _groq(prompt, as_json, temperature)
-        if result is not None:
-            return result
     if not config.GEMINI_KEY:
-        return _groq(prompt, as_json, temperature)
+        LAST_ERROR = "GEMINI_API_KEY is not configured"
+        return None
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": temperature,
                                  **({"responseMimeType": "application/json"} if as_json else {})}}
     models, tried_alts = [pick_model()], False
-    deadline = time.time() + 150          # hard cap per AI call so a busy Gemini can't stall the run
+    deadline = time.time() + 150
     while models:
         model = models.pop(0)
         for wait in (0, 5, 15):
@@ -119,11 +95,6 @@ def gemini(prompt: str, as_json=True, temperature=0.2) -> dict | str | None:
             break
         if not models and not tried_alts:
             models, tried_alts = _alt_models(), True
-    if config.GROQ_API_KEY and config.AI_PROVIDER != "groq":
-        backup = _groq(prompt, as_json, temperature)
-        if backup is not None:
-            print("[ai] Gemini unavailable; used Groq fallback")
-            return backup
     return None
 
 

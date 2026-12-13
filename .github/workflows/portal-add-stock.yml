@@ -1,0 +1,55 @@
+name: Portal stock intake
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: ticker-analyst
+  cancel-in-progress: false
+jobs:
+  add-stock:
+    if: github.event.issue.user.login == 'aniketsangodcar-crypto' && startsWith(github.event.issue.title, 'Add stock:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Mark request as queued
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.createComment({owner: context.repo.owner, repo: context.repo.repo, issue_number: context.issue.number, body: "⏳ Stock request accepted. Fetching data and running the analysis; this can take a few minutes."});
+      - name: Analyse requested stock
+        run: python -u -m src.run portal-add
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          AI_PROVIDER: ${{ vars.AI_PROVIDER }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+          PAGES_URL: ${{ vars.PAGES_URL }}
+      - name: Commit stock data
+        run: |
+          git config user.name "ticker-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs/data state.json watchlist.json
+          git diff --cached --quiet || git commit -m "portal: add requested stock [skip ci]"
+          git pull --rebase -X ours
+          git push
+      - name: Confirm completion
+        if: success()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.createComment({owner: context.repo.owner, repo: context.repo.repo, issue_number: context.issue.number, body: "✅ Analysis completed and the stock has been published to the Ticker Analyst portal."});
+      - name: Report failure
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.createComment({owner: context.repo.owner, repo: context.repo.repo, issue_number: context.issue.number, body: "❌ The stock could not be processed. Check the workflow run for the error."});

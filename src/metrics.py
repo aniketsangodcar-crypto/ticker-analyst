@@ -96,17 +96,22 @@ def roic_series(fin):
 
 
 def q5_roic(info, fin):
-    s = roic_series(fin)
-    w = wacc(info, fin)
+    sector = f"{info.get('sector') or ''} {info.get('industry') or ''}".lower()
+    financial = any(k in sector for k in ("financial", "bank", "nbfc", "insurance", "capital markets"))
+    if financial:
+        equity, net_income = _last(fin["equity"]), _last(fin["net_income"])
+        roe = net_income / equity if (net_income is not None and equity and equity > 0) else None
+        return {"roic": None, "wacc": None, "spread": None, "beats": None, "roe": pct(roe),
+                "roic_series": [], "assumption": "ROIC/WACC is not comparable for banks, NBFCs, insurers or capital-market firms.",
+                "flags": ["Use ROE as context; separately assess asset quality, capital adequacy, NIM, credit cost and leverage."] +
+                         ([] if roe is not None else ["ROE not computable from available statements"])}
+    s, w = roic_series(fin), wacc(info, fin)
     r = s[-1][1] if s else None
-    flags = [] if s else ["ROIC not computable (missing EBIT/equity) — banks/NBFCs: use ROE instead"]
-    if (info.get("sector") or "").lower().startswith("financial"):
-        flags.append("Financial company: ROIC is not meaningful; read ROE")
     return {"roic": pct(r), "wacc": pct(w), "spread": pct(r - w) if (r is not None and w) else None,
-            "beats": (r is not None and w is not None and r > w),
+            "beats": (r is not None and w is not None and r > w), "roe": None,
             "roic_series": [(y, pct(v)) for y, v in s],
             "assumption": f"WACC = CAPM (Rf {config.RISK_FREE:.1%}, ERP {config.EQUITY_RISK_PREMIUM:.1%}, beta {info.get('beta') or 1.0})",
-            "flags": flags}
+            "flags": [] if s else ["ROIC not computable (missing EBIT/equity)"]}
 
 
 # ---------- Q6 balance sheet ----------
@@ -150,13 +155,16 @@ def q7_cash(fin):
 
 # ---------- Q8 insiders ----------
 def q8_insiders(info, red_flags=None):
-    ins = info.get("insiders_pct")
-    flags = ["Yahoo 'insiders' ≈ promoter + directors; check NSE shareholding pattern for exact promoter %"]
+    promoter = info.get("promoter_pct")
+    yahoo_insiders = info.get("yahoo_insiders_pct")
+    flags = ["Promoter shareholding not verified from an NSE shareholding-pattern source"]
+    if yahoo_insiders is not None:
+        flags.append("Yahoo insider ownership is not a substitute for Indian promoter shareholding")
     pledge = (red_flags or {}).get("pledge_pct")
     if pledge is None:
         flags.append("Promoter pledge not verified")
-    return {"insider_pct": pct(ins), "institution_pct": pct(info.get("institutions_pct")),
-            "pledge_pct": pledge, "aligned": ins is not None and ins >= 0.3, "flags": flags}
+    return {"insider_pct": pct(promoter), "institution_pct": pct(info.get("institutions_pct")),
+            "pledge_pct": pledge, "aligned": None, "flags": flags}
 
 
 # ---------- Q9 capital allocation ----------
@@ -244,9 +252,16 @@ def dcf(info, fin, growth=None):
     base_fcf = sum(fcf[-3:]) / len(fcf[-3:])  # smooth lumpy capex
     if base_fcf <= 0:
         return {"flags": ["Average FCF negative — DCF not meaningful"]}
+    growth_source, growth_assumption = "historical revenue CAGR, capped to 3%-25%", None
     if growth is None:
-        g = growth_record(fin["years"], fin["revenue"])["cagr"] or 0.08
-        growth = min(max(g, 0.03), 0.25)
+        historical = growth_record(fin["years"], fin["revenue"])["cagr"]
+        if historical is None:
+            growth, growth_source = 0.08, "fallback assumption"
+            growth_assumption = "Historical revenue CAGR unavailable; 8% growth is a model assumption."
+        else:
+            growth = min(max(historical, 0.03), 0.25)
+            if growth != historical:
+                growth_assumption = "Historical CAGR capped to the model's 3%-25% range."
     nd = (_last(fin["total_debt"]) or 0) - (_last(fin["cash"]) or 0)
     disc = max(w, config.TERMINAL_GROWTH + 0.03)
 
@@ -264,9 +279,10 @@ def dcf(info, fin, growth=None):
            "bull": value(growth * 1.3, disc - 0.005)}
     out = {k: round(v, 0) for k, v in out.items()}
     px = info.get("price")
-    out.update({"growth_used": pct(growth), "discount_rate": pct(disc), "price": px,
+    out.update({"growth_used": pct(growth), "growth_source": growth_source, "discount_rate": pct(disc), "price": px,
                 "upside_base": pct(out["base"] / px - 1) if px else None,
-                "flags": ["DCF is a range, not a target; sensitive to growth & discount rate"]})
+                "flags": ["DCF is a range, not a target; sensitive to growth & discount rate"] +
+                         ([growth_assumption] if growth_assumption else [])})
     return out
 
 

@@ -105,7 +105,8 @@ def fetch(symbol: str) -> dict:
             "beta": _clean(info.get("beta")),
             "pe": _clean(info.get("trailingPE")),
             "forward_pe": _clean(info.get("forwardPE")),
-            "insiders_pct": _clean(info.get("heldPercentInsiders")),
+            "yahoo_insiders_pct": _clean(info.get("heldPercentInsiders")),
+            "promoter_pct": None,  # never infer promoter holding from Yahoo insider ownership
             "institutions_pct": _clean(info.get("heldPercentInstitutions")),
             "dividend_yield": _clean(info.get("trailingAnnualDividendYield")),  # fraction, 0.008 = 0.8%
             "shares_out": _clean(info.get("sharesOutstanding")),

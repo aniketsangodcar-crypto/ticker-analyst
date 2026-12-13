@@ -121,7 +121,7 @@ def analyse_one(entry, st, notify=True):
     data_flags = []
     for k in ("q4", "q5", "q6", "q7", "q8", "q9", "q10", "cost_per_100"):
         data_flags += nums[k].get("flags", [])
-    data_flags += nums["dcf"].get("flags", [])[:1] if "base" not in nums["dcf"] else []
+    data_flags += nums["dcf"].get("flags", [])
     data_flags += answers.get("flags", [])
     if anns is None:
         data_flags.append("NSE filings unreachable this run (cloud IP blocked) — reports/red flags may be incomplete")

@@ -47,7 +47,7 @@ function draw(r){
  <section id="past"><h2>Past performance</h2><div class="grid2">
   <div class="card"><h3>Revenue (₹ cr) — CAGR ${n.q4.revenue_cagr??"–"}%</h3><div id="rev" class="chart"></div></div>
   <div class="card"><h3>EPS (₹) — CAGR ${n.q4.eps_cagr??"–"}%</h3><div id="eps" class="chart"></div></div>
-  <div class="card"><h3>ROIC % vs cost of capital ${n.q5.wacc??"–"}%</h3><div id="roic" class="chart"></div><p class="muted">${esc(n.q5.assumption)}</p></div>
+  <div class="card"><h3>${n.q5.roe!=null?"Return on equity (ROE)":"ROIC % vs cost of capital "+(n.q5.wacc??"–")+"%"}</h3><div id="roic" class="chart"></div><p class="muted">${n.q5.roe!=null?"ROE "+n.q5.roe+"% · financial-sector comparison; ROIC/WACC is not applied.":esc(n.q5.assumption)}</p></div>
   <div class="card"><h3>Free cash flow (₹ cr) — ${n.q7.fcf_conversion??"–"}% of profit</h3><div id="fcf" class="chart"></div></div></div></section>
 
  <section id="health"><h2>Financial health & capital use</h2><div class="grid3">

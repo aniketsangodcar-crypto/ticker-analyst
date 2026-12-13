@@ -16,9 +16,13 @@ def send(text: str) -> bool:
         return False
     for chunk in [text[i:i + 3900] for i in range(0, len(text), 3900)]:
         try:
-            requests.post(API.format(config.TELEGRAM_TOKEN, "sendMessage"),
-                          json={"chat_id": config.TELEGRAM_CHAT_ID, "text": chunk, "parse_mode": "HTML",
-                                "disable_web_page_preview": True}, timeout=20)
+            response = requests.post(API.format(config.TELEGRAM_TOKEN, "sendMessage"),
+                                     json={"chat_id": config.TELEGRAM_CHAT_ID, "text": chunk, "parse_mode": "HTML",
+                                           "disable_web_page_preview": True}, timeout=20)
+            response.raise_for_status()
+            if not response.json().get("ok"):
+                print("[telegram] API rejected sendMessage")
+                return False
         except requests.RequestException as e:
             print(f"[telegram] {e}")
             return False

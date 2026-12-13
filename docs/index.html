@@ -14,8 +14,11 @@
  <div class="card engine"><div class="n">03</div><b>Timing <span class="ar">▲▲</span></b><span class="muted">Darvas box, breakout zones, swing entry / stop / target.</span></div>
 </div>
 <div id="groups"></div>
-<div class="howto" id="how"><b>Add a stock:</b> send <code>/add TICKER</code> (optionally <code>/add TICKER PEER1 PEER2 PEER3</code>) to your Telegram bot. Also <code>/remove</code>, <code>/list</code>, <code>/refresh</code>.<br>
-Data: Yahoo Finance (financials, prices), NSE filings, Google News; plain-English answers by Gemini. Anything marked <span class="unv">UNVERIFIED</span> could not be checked against data. Not investment advice.</div>
+<section class="card add-stock" id="add-stock"><form id="add-form"><label for="stock-symbol">Add an NSE stock</label>
+<div class="add-controls"><input id="stock-symbol" maxlength="20" placeholder="e.g. TCS, RELIANCE, MOTILALOFS" required><button type="submit">Add stock</button></div>
+<p class="muted">Analysis runs in the background. It may take a few minutes; the stock appears when its data is ready.</p><div id="add-status" class="add-status" aria-live="polite"></div></form></section>
+<div class="howto" id="how"><b>Other controls:</b> Telegram <code>/add</code>, <code>/remove</code>, <code>/list</code>, <code>/refresh</code> remain available.<br>
+Data: Yahoo Finance, NSE filings and Google News. AI summaries use the configured provider. Anything marked <span class="unv">UNVERIFIED</span> could not be checked. Not investment advice.</div>
 </main>
 <script src="app.js"></script>
 <script>
@@ -45,6 +48,15 @@ function render(){
   return `<div class="group"><div class="ghead"><h2>${t}</h2><span class="count">${xs.length}</span>
   <div class="sorts">${Object.keys(SORTS).map(n=>`<button class="${n===sb?"on":""}" onclick="sortBy['${k}']='${n}';render()">${n}</button>`).join("")}</div></div>
   <div class="list"><div class="row h"><div>Company</div><div>Price</div><div>Box</div><div>Trigger</div><div class="hide">Fair value</div><div class="hide">P/E</div><div>Score</div></div>${xs.map(row).join("")}</div></div>`}).join("")}
-fetch("data/watchlist.json?"+Date.now()).then(r=>r.json()).then(d=>{DATA=d.stocks||[];document.getElementById("upd").textContent="Updated "+(d.updated||"").replace("T"," ");render()});
+async function refreshWatchlist(){try{const r=await fetch("data/watchlist.json?"+Date.now());const d=await r.json();DATA=d.stocks||[];document.getElementById("upd").textContent="Updated "+(d.updated||"").replace("T"," ");render();return d}catch(e){return null}}
+refreshWatchlist();
+const addForm=document.getElementById("add-form"),addStatus=document.getElementById("add-status");let queuedSymbol=null,pollTimer=null;
+addForm.addEventListener("submit",e=>{e.preventDefault();const sym=document.getElementById("stock-symbol").value.trim().toUpperCase();
+if(!/^[A-Z0-9&-]{1,20}$/.test(sym)){addStatus.textContent="Enter a valid NSE trading symbol.";return}
+if(DATA.some(x=>x.symbol===sym)){addStatus.textContent=sym+" is already on the portal.";return}
+queuedSymbol=sym;addStatus.textContent="A secure GitHub request is opening for "+sym+". Submit it to start background analysis.";
+const title=encodeURIComponent("Add stock: "+sym),body=encodeURIComponent("Please add NSE-listed symbol "+sym+" to Ticker Analyst.");
+window.open("https://github.com/aniketsangodcar-crypto/ticker-analyst/issues/new?title="+title+"&body="+body,"_blank","noopener");
+if(pollTimer)clearInterval(pollTimer);pollTimer=setInterval(async()=>{const d=await refreshWatchlist();if(d&&(d.stocks||[]).some(x=>x.symbol===queuedSymbol)){addStatus.textContent=queuedSymbol+" is loaded. Select it from the watchlist.";clearInterval(pollTimer)}},12000)});
 </script>
 </body></html>

@@ -105,20 +105,34 @@ def analyse(df: pd.DataFrame) -> dict:
     elif trigger and a:
         entry = round(trigger * 1.005, 2)
         stop_box = box["bottom"] if box["bottom"] and entry / box["bottom"] - 1 < 0.10 else None
-        stop = round(stop_box if stop_box else entry - 2 * a, 2)
-        risk = entry - stop
-        target = round(entry + config.SWING_RR * risk, 2)
         dist = (trigger / close - 1) * 100
-        if box["status"] == "fresh breakout" and close <= entry * 1.03:
+        if box["status"] == "fresh breakout" and close <= trigger * 1.03:
             plan.update(setup="ready", note="Fresh Darvas breakout — buy near box top, not chasing >3% above")
-            entry = round(max(close, entry), 2)
+            entry = round(max(close, trigger * 1.005), 2)
         elif box["status"] == "in box" and dist <= 3:
             plan.update(setup="ready", note=f"In box, {dist:.1f}% below top — buy only on close above trigger")
+            entry = round(trigger * 1.005, 2)
         else:
             plan.update(setup="wait", note=f"Trigger {dist:.1f}% away")
+            entry = round(trigger * 1.005, 2)
+        stop_box = box["bottom"] if box["bottom"] and entry / box["bottom"] - 1 < 0.10 else None
+        stop = round(stop_box if stop_box else entry - 2 * a, 2)
+        risk = max(entry - stop, 0)
+        target = round(entry + config.SWING_RR * risk, 2)
         plan.update(entry=entry, stop=stop, target=target, risk_pct=round(risk / entry * 100, 1),
                     next_resistance=res[1] if len(res) > 1 else None)
-    return {"close": round(close, 2), "atr": round(a, 2) if a else None, "dma50": round(dma50, 2),
+    delta = df["Close"].diff()
+    gain = delta.clip(lower=0).ewm(alpha=1/14, adjust=False, min_periods=14).mean()
+    loss = (-delta.clip(upper=0)).ewm(alpha=1/14, adjust=False, min_periods=14).mean()
+    rs = gain / loss.replace(0, float("nan"))
+    rsi = 100 - (100 / (1 + rs))
+    ema12, ema26 = df["Close"].ewm(span=12, adjust=False).mean(), df["Close"].ewm(span=26, adjust=False).mean()
+    macd_line = ema12 - ema26
+    signal_line = macd_line.ewm(span=9, adjust=False).mean()
+    return {"close": round(close, 2), "rsi14": round(float(rsi.iloc[-1]), 1) if pd.notna(rsi.iloc[-1]) else None,
+            "macd": round(float(macd_line.iloc[-1]), 2), "macd_signal": round(float(signal_line.iloc[-1]), 2),
+            "macd_histogram": round(float((macd_line-signal_line).iloc[-1]), 2),
+            "atr": round(a, 2) if a else None, "dma50": round(dma50, 2),
             "dma200": round(dma200, 2) if dma200 else None, "high_52w": round(hi52, 2),
             "pct_from_52w_high": round((close / hi52 - 1) * 100, 1), "volume_vs_avg": round(vol_ratio, 2) if vol_ratio else None,
             "trend": trend, "darvas": box, "breakout_zones": [round(x, 2) for x in res],

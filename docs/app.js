@@ -19,7 +19,7 @@ function bigFlake(sf){const S=260,c=S/2,r=92,col=flakeColor(sf);let g="";
 // ---- tooltip
 function attachTip(el){const tip=document.createElement("div");tip.className="tip";el.appendChild(tip);
  el.addEventListener("mousemove",e=>{const t=e.target.closest("[data-tip]");if(!t){tip.style.display="none";return}
-  const b=el.getBoundingClientRect();tip.innerHTML=t.dataset.tip;tip.style.display="block";
+  const b=el.getBoundingClientRect();tip.textContent=t.dataset.tip.replace(/<[^>]*>/g," ");tip.style.display="block";
   tip.style.left=Math.min(e.clientX-b.left+12,b.width-tip.offsetWidth)+"px";tip.style.top=(e.clientY-b.top-36)+"px"});
  el.addEventListener("mouseleave",()=>tip.style.display="none")}
 

@@ -57,10 +57,35 @@ def _alt_models():
     return [n for n in pref if n != pick_model()][:3]
 
 
+def _groq(prompt: str, as_json=True, temperature=0.2):
+    if not config.GROQ_API_KEY:
+        return None
+    try:
+        body = {"model": config.GROQ_MODEL, "messages": [{"role": "system", "content": SKEPTIC},
+                {"role": "user", "content": prompt}], "temperature": temperature}
+        if as_json:
+            body["response_format"] = {"type": "json_object"}
+        r = requests.post("https://api.groq.com/openai/v1/chat/completions",
+                          headers={"Authorization": f"Bearer {config.GROQ_API_KEY}"},
+                          json=body, timeout=90)
+        r.raise_for_status()
+        txt = r.json()["choices"][0]["message"]["content"]
+        return json.loads(txt) if as_json else txt
+    except Exception as e:
+        global LAST_ERROR
+        LAST_ERROR = f"Groq: {str(e)[:140]}"
+        print(f"[groq] failed: {LAST_ERROR}")
+        return None
+
+
 def gemini(prompt: str, as_json=True, temperature=0.2) -> dict | str | None:
     global LAST_ERROR
+    if config.AI_PROVIDER == "groq":
+        result = _groq(prompt, as_json, temperature)
+        if result is not None:
+            return result
     if not config.GEMINI_KEY:
-        return None
+        return _groq(prompt, as_json, temperature)
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": temperature,
                                  **({"responseMimeType": "application/json"} if as_json else {})}}
@@ -94,6 +119,11 @@ def gemini(prompt: str, as_json=True, temperature=0.2) -> dict | str | None:
             break
         if not models and not tried_alts:
             models, tried_alts = _alt_models(), True
+    if config.GROQ_API_KEY and config.AI_PROVIDER != "groq":
+        backup = _groq(prompt, as_json, temperature)
+        if backup is not None:
+            print("[ai] Gemini unavailable; used Groq fallback")
+            return backup
     return None
 
 
@@ -141,7 +171,7 @@ Return JSON with exactly these keys:
     if isinstance(out, dict) and "q1" in out:
         return out
     fb = fallback(info, nums)
-    if config.GEMINI_KEY:
+    if config.GEMINI_KEY or config.GROQ_API_KEY:
         fb["flags"] = [f"AI call failed: {LAST_ERROR or 'bad response'} — questions 1-3, unit costs and verdict missing"]
         fb["verdict"] = "Numbers only — AI call failed this run."
     return fb
@@ -184,8 +214,10 @@ def fallback(info, n) -> dict:
         "q3": "UNVERIFIED: needs AI layer (add GEMINI_API_KEY).",
         "q4": f"Revenue CAGR {_f(q4['revenue_cagr'], '%')}, up {q4['revenue_up_years']} years; EPS CAGR {_f(q4['eps_cagr'], '%')}, up {q4['eps_up_years']}. "
               f"{'Consistent.' if q4['consistent'] else 'Not consistent.'}",
-        "q5": f"ROIC {_f(q5['roic'], '%')} vs cost of capital {_f(q5['wacc'], '%')}. "
-              f"{'Creates value.' if q5['beats'] else 'Does not clearly beat it.'}",
+        "q5": (f"ROE {_f(q5.get('roe'), '%')} for this financial-sector company; ROIC/WACC is not comparable."
+               if q5.get("beats") is None else
+               f"ROIC {_f(q5['roic'], '%')} vs cost of capital {_f(q5['wacc'], '%')}. "
+               f"{'Creates value.' if q5['beats'] else 'Does not clearly beat it.'}"),
         "q6": f"Net debt ₹{_f(q6['net_debt_cr'])} cr = {_f(q6['net_debt_ebitda'])}x EBITDA; cash ₹{_f(q6['cash_cr'])} cr. Verdict: {_f(q6['verdict'])}.",
         "q7": f"{_f(q7['fcf_conversion'], '%')} of net income became free cash over {q7['years']} years. Verdict: {_f(q7['verdict'])}.",
         "q8": f"Insiders/promoters hold {_f(q8['insider_pct'], '%')}, institutions {_f(q8['institution_pct'], '%')}. Pledge: {_f(q8['pledge_pct'], '%')}.",

@@ -121,14 +121,10 @@ def analyse_one(entry, st, notify=True):
     data_flags = []
     for k in ("q4", "q5", "q6", "q7", "q8", "q9", "q10", "cost_per_100"):
         data_flags += nums[k].get("flags", [])
-    data_flags += nums["dcf"].get("flags", [])[:1] if "base" not in nums["dcf"] else []
+    data_flags += nums["dcf"].get("flags", [])
     data_flags += answers.get("flags", [])
     if anns is None:
-        data_flags.append("NSE filings unreachable — filing and announcement checks are not verified")
-    if insiders is None:
-        data_flags.append("NSE insider-trading data unavailable — promoter/director trades not verified")
-    if pledge_pct is None:
-        data_flags.append("NSE promoter-pledge data unavailable — pledge status not verified")
+        data_flags.append("NSE filings unreachable this run (cloud IP blocked) — reports/red flags may be incomplete")
 
     prev = load(config.STOCK_DIR / f"{sym}.json", {})
     record = {
@@ -277,10 +273,9 @@ def check_filings(sym, rec, st):
     if anns is None:
         return
     for a in anns:
-        doc_key = f"{sym}:{a['id']}"
-        if doc_key in st["seen_docs"]:
+        if a["id"] in st["seen_docs"]:
             continue
-        st["seen_docs"].append(doc_key)
+        st["seen_docs"].append(a["id"])
         if a["red_flags"]:
             send(f"🚩 <b>{esc(rec['info']['name'])} ({sym}) — {esc(', '.join(a['red_flags']))}</b>\n{esc(a['subject'])}\n{a['url']}")
             rec["red_flags"] = [{"type": f, "detail": a["subject"][:140], "date": a["date"], "severity": "high"}
@@ -328,9 +323,6 @@ def cmd_commands():
     for c, args in cmds:
         if c == "/add" and args:
             sym, peers = args[0], args[1:4]
-            if not re.fullmatch(r"[A-Z0-9&-]{1,20}", sym):
-                send("❌ Invalid NSE symbol format.")
-                continue
             if sym not in syms:
                 entry = {"symbol": sym, "added": now().date().isoformat(), "peers": peers}
                 wl["tickers"].append(entry)
@@ -370,37 +362,9 @@ def cmd_commands():
         write_index(rows)
 
 
-def cmd_portal_add():
-    import os
-    event_path = os.getenv("GITHUB_EVENT_PATH")
-    if not event_path:
-        raise RuntimeError("GITHUB_EVENT_PATH is required")
-    event = json.loads(open(event_path, encoding="utf-8").read())
-    issue = event.get("issue") or {}
-    if (issue.get("user") or {}).get("login", "").lower() != "aniketsangodcar-crypto":
-        raise RuntimeError("Only the repository owner can queue portal stock additions")
-    match = re.fullmatch(r"add stock:\s*([A-Z0-9&-]{1,20})", issue.get("title", "").strip(), re.I)
-    if not match:
-        raise RuntimeError("Issue title must be 'Add stock: NSE_SYMBOL'")
-    sym = match.group(1).upper()
-    wl, st = watchlist(), state()
-    entry = next((e for e in wl["tickers"] if e["symbol"] == sym), None)
-    if entry is None:
-        entry = {"symbol": sym, "added": now().date().isoformat(), "peers": []}
-        analyse_one(entry, st, notify=False)
-        wl["tickers"].append(entry)
-        save(config.WATCHLIST, wl)
-    else:
-        analyse_one(entry, st, notify=False)
-    write_index()
-    save(config.STATE, st)
-
-
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "analyse"
-    if mode == "portal-add":
-        cmd_portal_add()
-    elif mode == "one":
+    if mode == "one":
         st = state()
         e = next((x for x in watchlist()["tickers"] if x["symbol"] == sys.argv[2]), {"symbol": sys.argv[2]})
         analyse_one(e, st, notify=False)

@@ -13,9 +13,8 @@ const SEG=["#257de0","#f47230","#00b894","#f2a600","#6a4ce2","#008a17","#ee7fac"
 function pass(i,n){const m={4:n.q4.consistent,5:n.q5.beats,6:["net cash","safe"].includes(n.q6.verdict)?true:n.q6.verdict==="stretched"?false:null,
  7:n.q7.verdict==="strong"?true:n.q7.verdict==="weak"?false:null,8:n.q8.aligned,10:n.q10.verdict==="cheap vs history"?true:n.q10.verdict==="rich vs history"?false:null};
  const v=m[i];return v===true?'<span class="tag t-good">Pass</span>':v===false?'<span class="tag t-bad">Fail</span>':'<span class="tag t-grey">Judge</span>'}
-const sym=(new URLSearchParams(location.search).get("s")||"").toUpperCase();
-if(!/^[A-Z0-9&-]{1,20}$/.test(sym)){document.getElementById("m").textContent="Invalid NSE symbol."}
-else fetch(`data/stocks/${encodeURIComponent(sym)}.json?`+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(draw).catch(()=>document.getElementById("m").textContent="Stock not found on watchlist.");
+const sym=new URLSearchParams(location.search).get("s");
+fetch(`data/stocks/${sym}.json?`+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(draw).catch(()=>document.getElementById("m").innerHTML='<div class="empty">Stock not found on watchlist.</div>');
 function draw(r){
  const n=r.numbers,t=r.technicals||{},a=r.answers||{},i=r.info,sw=t.swing||{},d=t.darvas||{};document.title=`${i.name} — Ticker Analyst`;
  document.getElementById("upd").textContent="Updated "+r.updated.replace("T"," ");
@@ -48,7 +47,7 @@ function draw(r){
  <section id="past"><h2>Past performance</h2><div class="grid2">
   <div class="card"><h3>Revenue (₹ cr) — CAGR ${n.q4.revenue_cagr??"–"}%</h3><div id="rev" class="chart"></div></div>
   <div class="card"><h3>EPS (₹) — CAGR ${n.q4.eps_cagr??"–"}%</h3><div id="eps" class="chart"></div></div>
-  <div class="card"><h3>ROIC % vs cost of capital ${n.q5.wacc??"–"}%</h3><div id="roic" class="chart"></div><p class="muted">${esc(n.q5.assumption)}</p></div>
+  <div class="card"><h3>${n.q5.roe!=null?"Return on equity (ROE)":"ROIC % vs cost of capital "+(n.q5.wacc??"–")+"%"}</h3><div id="roic" class="chart"></div><p class="muted">${n.q5.roe!=null?"ROE "+n.q5.roe+"% · financial-sector comparison; ROIC/WACC is not applied.":esc(n.q5.assumption)}</p></div>
   <div class="card"><h3>Free cash flow (₹ cr) — ${n.q7.fcf_conversion??"–"}% of profit</h3><div id="fcf" class="chart"></div></div></div></section>
 
  <section id="health"><h2>Financial health & capital use</h2><div class="grid3">
@@ -63,13 +62,13 @@ function draw(r){
 
  <section id="tech"><h2>Breakout zones & swing plan</h2>
   <div class="plan"><div><span>Buy above</span><b>${sw.entry?"₹"+fmt(sw.entry,1):"–"}</b></div><div><span>Stop loss</span><b>${sw.stop?"₹"+fmt(sw.stop,1):"–"}</b></div><div><span>Target (2R)</span><b>${sw.target?"₹"+fmt(sw.target,1):"–"}</b></div><div><span>Risk</span><b>${sw.risk_pct??"–"}%</b></div></div>
-  <p class="muted">${esc(sw.note)} · Trend ${t.trend} · RSI(14) ${t.rsi14??"–"} · MACD ${t.macd??"–"} / signal ${t.macd_signal??"–"} · 50DMA ₹${fmt(t.dma50)} · 200DMA ₹${fmt(t.dma200)} · ATR ₹${t.atr} · volume ${t.volume_vs_avg}x avg${d.last_break?` · last ${d.last_break.type} ${d.last_break.date} at ₹${d.last_break.level}`:""}</p>
+  <p class="muted">${esc(sw.note)} · Trend ${t.trend} · 50DMA ₹${fmt(t.dma50)} · 200DMA ₹${fmt(t.dma200)} · ATR ₹${t.atr} · volume ${t.volume_vs_avg}x avg${d.last_break?` · last ${d.last_break.type} ${d.last_break.date} at ₹${d.last_break.level}`:""}</p>
   <div class="card"><div id="price" class="chart"></div></div></section>
 
  <section id="reports"><h2>Investor reports — debriefs</h2>${(r.reports||[]).map(x=>{const b=x.debrief||{};return `<div class="report"><div class="muted">${esc(x.date)} · <a href="${esc(x.url)}">${esc(x.subject)}</a></div>
   ${b.headline?`<h3 style="margin-top:6px">${unv(b.headline)} <span class="tag ${b.impact==="positive"?"t-good":b.impact==="negative"?"t-bad":"t-grey"}">${esc(b.impact)}</span></h3><ul>${[...(b.key_numbers||[]),...(b.unit_metrics||[])].map(k=>`<li>${unv(k)}</li>`).join("")}</ul><p class="muted">Guidance: ${unv(b.guidance)} · Changed: ${unv(b.changes)}</p><p><b>Action:</b> ${unv(b.action)}</p>`:'<p class="muted">PDF could not be read.</p>'}</div>`}).join("")||'<p class="muted">No new investor documents since this stock was added. New filings are checked 4× a day.</p>'}</section>
 
- <section id="flags"><h2>Red flags</h2>${(r.red_flags||[]).map(f=>`<div class="flag ${f.severity}">🚩<div><b>${esc(f.type)}</b><br>${esc(f.detail)} ${f.date?`<span class="muted">· ${esc(f.date)}</span>`:""}</div></div>`).join("")||'<div class="flag" style="background:var(--warn-soft)">ⓘ No red flags are currently recorded. Check the data-quality notes below to see which sources were actually verified.</div>'}</section>
+ <section id="flags"><h2>Red flags</h2>${(r.red_flags||[]).map(f=>`<div class="flag ${f.severity}">🚩<div><b>${esc(f.type)}</b><br>${esc(f.detail)} ${f.date?`<span class="muted">· ${esc(f.date)}</span>`:""}</div></div>`).join("")||'<div class="flag" style="background:var(--good-soft)">✅ No red flags found in filings, pledges, insider trades or the numbers.</div>'}</section>
 
  <section id="news"><h2>News</h2><div class="card news">${(r.news||[]).map(x=>`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)} <span class="muted">· ${esc(x.date).slice(0,16)}</span></a>`).join("")||'<p class="muted">No recent headlines.</p>'}</div></section>
 

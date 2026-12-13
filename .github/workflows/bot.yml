@@ -1,7 +1,7 @@
 name: Telegram commands
 on:
   schedule:
-    - cron: "*/15 * * * *"    # checks /add /remove /list every ~15 min
+    - cron: "4,19,34,49 * * * *"   # checks /add /remove /list every ~15 min (off-peak minutes)
   workflow_dispatch:
 permissions: { contents: write }
 concurrency: { group: ticker-analyst, cancel-in-progress: false }

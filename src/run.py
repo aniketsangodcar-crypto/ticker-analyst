@@ -191,6 +191,7 @@ def write_index(rows=None):
 
 
 def cmd_analyse():
+    cmd_commands()   # pick up any /add first, in case the bot schedule was skipped
     wl, st = watchlist(), state()
     rows = []
     for e in wl["tickers"]:
@@ -204,6 +205,7 @@ def cmd_analyse():
 
 # ---------- intraday scan: breakouts, news, filings, flags, results ----------
 def cmd_scan():
+    cmd_commands()   # pick up any /add first, in case the bot schedule was skipped
     wl, st = watchlist(), state()
     import yfinance as yf
     rows = []

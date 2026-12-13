@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:47+05:30",
+ "updated": "2026-12-13T10:04+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
@@ -75,6 +75,31 @@
    "red_flags": 1,
    "results": "[]",
    "updated": "2026-12-12T21:41+05:30"
+  },
+  {
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank Limited",
+   "sector": "Financial Services",
+   "added": "2026-12-13",
+   "price": 867.65,
+   "pct_from_52w_high": -13.8,
+   "darvas": "forming",
+   "setup": "wait",
+   "trigger": 998.97,
+   "snowflake": {
+    "value": 4,
+    "future": 4,
+    "past": 5,
+    "health": 3,
+    "dividend": 3
+   },
+   "verdict": "Solid balance sheet strength and a reasonable valuation are offset by depressed return on equity, warranting a HOLD-WATCH.",
+   "pe": 19.0,
+   "fair_value": 3021.0,
+   "upside": 248.2,
+   "red_flags": 0,
+   "results": null,
+   "updated": "2026-12-13T10:04+05:30"
   }
  ]
 }

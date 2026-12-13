@@ -142,7 +142,7 @@ Return JSON with exactly these keys:
     if isinstance(out, dict) and "q1" in out:
         return out
     fb = fallback(info, nums)
-    if config.GEMINI_KEY or config.GROQ_API_KEY:
+    if config.GEMINI_KEY:
         fb["flags"] = [f"AI call failed: {LAST_ERROR or 'bad response'} — questions 1-3, unit costs and verdict missing"]
         fb["verdict"] = "Numbers only — AI call failed this run."
     return fb

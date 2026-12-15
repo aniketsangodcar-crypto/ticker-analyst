@@ -4,7 +4,8 @@
   "added:AEQUS": "2026-12-12T21:40:16.937354+05:30",
   "added:MOTILALOFS": "2026-12-12T21:41:09.051985+05:30",
   "added:HDFCBANK": "2026-12-13T10:04:40.854833+05:30",
-  "added:RBA": "2026-12-14T01:05:26.601704+05:30"
+  "added:RBA": "2026-12-14T01:05:26.601704+05:30",
+  "added:ARK": "2026-12-15T16:29:31.835564+05:30"
  },
  "seen_news": [
   "CBMibkFVX3lxTFBNNXZWdWRSTEdkTFZlal93QXdseVI1bm5BT0R2WVhlRHl3cG53QTktUHRLejBhOVZjNjZJZ0hmV1pzQXQ1eFhMOWFENHZOVVppd192SGJwOUNHeTFvaGFRc1VubWpQNUc0VWVpY0N3",
@@ -53,29 +54,34 @@
  "status": {
   "MOLBIO": {
    "darvas": "in box",
-   "close": 1453.4,
+   "close": 1414.9,
    "setup": "wait"
   },
   "AEQUS": {
    "darvas": "forming",
-   "close": 222.93,
+   "close": 222.79,
    "setup": "wait"
   },
   "MOTILALOFS": {
    "darvas": "fresh breakout",
-   "close": 1304.2,
+   "close": 1304.8,
    "setup": "ready"
   },
   "HDFCBANK": {
    "darvas": "forming",
-   "close": 881.45,
+   "close": 874.2,
    "setup": "wait"
   },
   "RBA": {
    "darvas": "in box",
-   "close": 93.81,
+   "close": 95.96,
    "setup": "wait"
+  },
+  "ARK": {
+   "darvas": null,
+   "close": null,
+   "setup": null
   }
  },
- "tg_offset": 165208205
+ "tg_offset": 165208208
 }

@@ -24,6 +24,13 @@
    "symbol": "RBA",
    "added": "2026-12-14",
    "peers": []
+  },
+  {
+   "symbol": "ARK",
+   "added": "2026-12-15",
+   "peers": [
+    "FORGE"
+   ]
   }
  ]
 }

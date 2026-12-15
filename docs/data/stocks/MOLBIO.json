@@ -1,6 +1,6 @@
 {
  "symbol": "MOLBIO",
- "updated": "2026-12-12T21:23+05:30",
+ "updated": "2026-12-15T12:31+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Molbio Diagnostics Limited",
@@ -220,19 +220,23 @@
   }
  },
  "technicals": {
-  "close": 1473.6,
-  "atr": 66.44,
-  "dma50": 1415.75,
+  "close": 1453.4,
+  "rsi14": 52.9,
+  "macd": 14.63,
+  "macd_signal": 19.33,
+  "macd_histogram": -4.69,
+  "atr": 65.94,
+  "dma50": 1419.71,
   "dma200": null,
   "high_52w": 1686.8,
-  "pct_from_52w_high": -12.6,
-  "volume_vs_avg": 0.47,
+  "pct_from_52w_high": -13.8,
+  "volume_vs_avg": 0.06,
   "trend": "sideways",
   "darvas": {
    "status": "in box",
    "top": 1673.7,
    "bottom": 1228.5,
-   "days_in_box": 30,
+   "days_in_box": 31,
    "last_break": null
   },
   "breakout_zones": [
@@ -240,17 +244,17 @@
    1673.7
   ],
   "support_zones": [
-   1415.75,
+   1419.71,
    1386.7,
    1228.5
   ],
   "swing": {
    "setup": "wait",
-   "note": "Trigger 13.6% away",
+   "note": "Trigger 15.2% away",
    "entry": 1682.07,
-   "stop": 1549.2,
-   "target": 1947.81,
-   "risk_pct": 7.9,
+   "stop": 1550.2,
+   "target": 1945.81,
+   "risk_pct": 7.8,
    "next_resistance": 1673.699951171875
   },
   "chart": [
@@ -573,6 +577,10 @@
    {
     "d": "2026-12-11",
     "c": 1473.6
+   },
+   {
+    "d": "2026-12-15",
+    "c": 1453.4
    }
   ]
  },
@@ -662,6 +670,62 @@
    "source": "Upstox"
   },
   {
+   "id": "CBMikwFBVV95cUxPX21LazVKbjY3TU9tcWw2MnJ5MjYwZmZ2MmhDU1RoRU10QkFicXN5c0ktd3YxR1JlQXlSV01nY1NBLUZZdWVsZjExeUk2aUlTSnBvLWxSbEFPM3RsdDlFZ19oUEpFdTBtV2NmMDg4aHhOSF9WTlM5dm9nZUJIWWMwRVBPUFhyWWx6SUotdTEyXzhCZzQ",
+   "title": "Molbio Diagnostics Share Price Over 8% After Strong Post-IPO Rally - Kotak Neo",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX21LazVKbjY3TU9tcWw2MnJ5MjYwZmZ2MmhDU1RoRU10QkFicXN5c0ktd3YxR1JlQXlSV01nY1NBLUZZdWVsZjExeUk2aUlTSnBvLWxSbEFPM3RsdDlFZ19oUEpFdTBtV2NmMDg4aHhOSF9WTlM5dm9nZUJIWWMwRVBPUFhyWWx6SUotdTEyXzhCZzQ?oc=5",
+   "date": "Wed, 16 Sep 2026 07:00:00 GMT",
+   "source": "Kotak Neo"
+  },
+  {
+   "id": "CBMizwFBVV95cUxPc2Zaa3JiSWtoajdxdm1VRGxGS0lxUk4tNGhjaFp4TnUxMEU5aTJtU09odk9qb0xLeDVsdEltWGdPT25nQ3FfSVpuTXR4TnFyWG9XVl9UazQ5empjcFZUMXZlcTZza19lM1dkQlZxa3NUVTJrV0c4ck9qSFpYenBZSk9zQ2lPS0lmSWZYNVJOeFpLQW11cmRtdmJqQmhNcXJJWHVqelhUejZlUUJ0b21GenVaVTBRY29NM3N4WFpPZi1CV2RoYk1XZW5lUDU4VzjSAdQBQVVfeXFMTUVEVXBXdk5zQjhPVmpjRk9OUFNvZjQ3dUNaZ1lrOE40bm92aFgwcXppazBwRUFvSW5WT2hvdzVEQmU1dDRHb1dIN0hPcGtWeTNHbzNmUTVsWG92VG1JRE9IMGtDUzRZN0h0ZHdWTC1IaDFRMDgwUjY4WUlDTF9DZDVOb0tub1VrR3p0U3ZnX0QxN0Z3UTBUWmdmRXU2TWs1Qmh2UGZpNWxPd1IyeGFfSU8xLWV5ZkktWXl3QjE4eTRXSGVIazRxRDdoVXp1eFlNbURZYks",
+   "title": "Molbio gains 9% as Jefferies assigns 'Buy' tag on innovation-led model - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc2Zaa3JiSWtoajdxdm1VRGxGS0lxUk4tNGhjaFp4TnUxMEU5aTJtU09odk9qb0xLeDVsdEltWGdPT25nQ3FfSVpuTXR4TnFyWG9XVl9UazQ5empjcFZUMXZlcTZza19lM1dkQlZxa3NUVTJrV0c4ck9qSFpYenBZSk9zQ2lPS0lmSWZYNVJOeFpLQW11cmRtdmJqQmhNcXJJWHVqelhUejZlUUJ0b21GenVaVTBRY29NM3N4WFpPZi1CV2RoYk1XZW5lUDU4VzjSAdQBQVVfeXFMTUVEVXBXdk5zQjhPVmpjRk9OUFNvZjQ3dUNaZ1lrOE40bm92aFgwcXppazBwRUFvSW5WT2hvdzVEQmU1dDRHb1dIN0hPcGtWeTNHbzNmUTVsWG92VG1JRE9IMGtDUzRZN0h0ZHdWTC1IaDFRMDgwUjY4WUlDTF9DZDVOb0tub1VrR3p0U3ZnX0QxN0Z3UTBUWmdmRXU2TWs1Qmh2UGZpNWxPd1IyeGFfSU8xLWV5ZkktWXl3QjE4eTRXSGVIazRxRDdoVXp1eFlNbURZYks?oc=5",
+   "date": "Wed, 30 Sep 2026 07:00:00 GMT",
+   "source": "Business Standard"
+  },
+  {
+   "id": "CBMiugFBVV95cUxPM2NBNEJVbVEyMk5ucVFzRElXUlN4UGhqUXlJeFlTMVBfdDZLeDNBN2NvYUJLZXJtWVlxLWVsekJwXzJxQjQwRnVPYjhzd3BwNDFHbmxibGtJcFZlV3phaldxUDBZbWF2NnNtT1RGQUFzdXZicktIY1hKcmQxamwwR0NYWlBJZmJ3VllEMzZGd1B4TnpWMkRONVRVRUdQRl9ZQWRDLU43NVJrRWhwU3N1RGZubTI5LXJCVGc",
+   "title": "Kotak Mahindra Mutual Fund crosses 5% stake in Molbio Diagnostics - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM2NBNEJVbVEyMk5ucVFzRElXUlN4UGhqUXlJeFlTMVBfdDZLeDNBN2NvYUJLZXJtWVlxLWVsekJwXzJxQjQwRnVPYjhzd3BwNDFHbmxibGtJcFZlV3phaldxUDBZbWF2NnNtT1RGQUFzdXZicktIY1hKcmQxamwwR0NYWlBJZmJ3VllEMzZGd1B4TnpWMkRONVRVRUdQRl9ZQWRDLU43NVJrRWhwU3N1RGZubTI5LXJCVGc?oc=5",
+   "date": "Tue, 13 Oct 2026 05:00:56 GMT",
+   "source": "scanx.trade"
+  },
+  {
+   "id": "CBMifkFVX3lxTE5EWWFyemZWcEE0MHZabS1YeXN5R01KWG12azd1Sm9BV2MyX3hZaVV3T0lnV0hLTkRELWFmTDJfajJHSXFPX0RWZzhEVVhwRjIxY2tjMjFTVmZORGxxd2lCdmZqZXZqQWxLejFYNmY3dngwODdJZkF2UzJrbE5Cdw",
+   "title": "MOLBIO Share Price Today - MOLBIO DIAGNOSTICS LTD Stock Price Live NSE/BSE - Univest",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EWWFyemZWcEE0MHZabS1YeXN5R01KWG12azd1Sm9BV2MyX3hZaVV3T0lnV0hLTkRELWFmTDJfajJHSXFPX0RWZzhEVVhwRjIxY2tjMjFTVmZORGxxd2lCdmZqZXZqQWxLejFYNmY3dngwODdJZkF2UzJrbE5Cdw?oc=5",
+   "date": "Sun, 06 Dec 2026 11:34:15 GMT",
+   "source": "Univest"
+  },
+  {
+   "id": "CBMizwFBVV95cUxNQXhKZG52dnRsMnVDTXllR0ZfaHN2VHc2QjZncTJsbE5lVXhWVlp3cEdRWnFlbEJsb0pDRXZNckVoY29JRm1BYWhDZnc5UWdBMUtvQUJ2aUs2ZW1mRFczUDdOTFhKWjdoSWlBN1gtZE02Q0lyVlhwaVI3UkJIaEhDRC1pbDdjOWlhdU9kSkFZMkJVRW56UFJMQ2g0bV9jVnVYZFRJc0xlMm9Id1RBMXJaZkZTVV9NeGRCY1doa21FRFk0YkVxdy1rWmtETXF0Yk3SAdQBQVVfeXFMT1lCbnV6bk14R0VTenhMeFplWkNNajFZejRRN3NJNEVKNHVQdHFlV01WWnFxRjVwMVdfcURYdjRwYkZ6OVVHTmM0X2paMkl0eHI2UlVpeUxxTWs4aFdvclFhcnUyMG55SU9EaHVwYmsxTGltekdFUjR1ajF3aGxJLWZKQnJiM0o1d193MzBxZnpKT3Vtd0ZzQUFueE01VEZnRGNDXzJUX3gydWxrZGtOM0pJVWtjcVdCV2t4S09ZVkNSUFNRaTZBZDhCa242R0k2UlVfREI",
+   "title": "Molbio Diagnostics' shares jump over 21 pc in market debut trade - ET HealthWorld",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQXhKZG52dnRsMnVDTXllR0ZfaHN2VHc2QjZncTJsbE5lVXhWVlp3cEdRWnFlbEJsb0pDRXZNckVoY29JRm1BYWhDZnc5UWdBMUtvQUJ2aUs2ZW1mRFczUDdOTFhKWjdoSWlBN1gtZE02Q0lyVlhwaVI3UkJIaEhDRC1pbDdjOWlhdU9kSkFZMkJVRW56UFJMQ2g0bV9jVnVYZFRJc0xlMm9Id1RBMXJaZkZTVV9NeGRCY1doa21FRFk0YkVxdy1rWmtETXF0Yk3SAdQBQVVfeXFMT1lCbnV6bk14R0VTenhMeFplWkNNajFZejRRN3NJNEVKNHVQdHFlV01WWnFxRjVwMVdfcURYdjRwYkZ6OVVHTmM0X2paMkl0eHI2UlVpeUxxTWs4aFdvclFhcnUyMG55SU9EaHVwYmsxTGltekdFUjR1ajF3aGxJLWZKQnJiM0o1d193MzBxZnpKT3Vtd0ZzQUFueE01VEZnRGNDXzJUX3gydWxrZGtOM0pJVWtjcVdCV2t4S09ZVkNSUFNRaTZBZDhCa242R0k2UlVfREI?oc=5",
+   "date": "Mon, 17 Aug 2026 07:00:00 GMT",
+   "source": "ET HealthWorld"
+  },
+  {
+   "id": "CBMiW0FVX3lxTE96aWRYQUxpV280d2lnbGZmS0pxcS1LZ19JOVFPN245Z1dUYVplLWVIdlFNZW1uRVZVUXBuRjFLaEZjRElOaDhFUV9HbkhvdEpuY2t0d2lnV25sbVE",
+   "title": "MOLBIO Share Price Today - Molbio Diagnostics Stock Analysis - Equitypandit",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96aWRYQUxpV280d2lnbGZmS0pxcS1LZ19JOVFPN245Z1dUYVplLWVIdlFNZW1uRVZVUXBuRjFLaEZjRElOaDhFUV9HbkhvdEpuY2t0d2lnV25sbVE?oc=5",
+   "date": "Sat, 15 Aug 2026 23:52:28 GMT",
+   "source": "Equitypandit"
+  },
+  {
+   "id": "CBMijwFBVV95cUxOMWF1bmdMWHViQUs4YjVlX2ZieG1VWTlwdGd3OVROdDFWMjhOWVNxZFVQdEZJaUdaMVgwMFFBbEI3eFJ0eXlJU1dZYVlGMmhfVkdVOTJYam14OU9OY3ByMkxSYjhHU3pkZC1GMl9TU2ZuZU5KcFNMcEZNR1Q3djhhTzFFM0txeWhNUE9VWTNRbw",
+   "title": "Molbio Diagnostics Ltd Shareholding Pattern – Promoters, FIIs & DIIs - Value Research",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMWF1bmdMWHViQUs4YjVlX2ZieG1VWTlwdGd3OVROdDFWMjhOWVNxZFVQdEZJaUdaMVgwMFFBbEI3eFJ0eXlJU1dZYVlGMmhfVkdVOTJYam14OU9OY3ByMkxSYjhHU3pkZC1GMl9TU2ZuZU5KcFNMcEZNR1Q3djhhTzFFM0txeWhNUE9VWTNRbw?oc=5",
+   "date": "Sun, 30 Aug 2026 12:38:22 GMT",
+   "source": "Value Research"
+  },
+  {
+   "id": "CBMibkFVX3lxTFBNNXZWdWRSTEdkTFZlal93QXdseVI1bm5BT0R2WVhlRHl3cG53QTktUHRLejBhOVZjNjZJZ0hmV1pzQXQ1eFhMOWFENHZOVVppd192SGJwOUNHeTFvaGFRc1VubWpQNUc0VWVpY0N3",
+   "title": "MOLBIO DIAGNOSTICS LTD Share Price - Upstox",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNNXZWdWRSTEdkTFZlal93QXdseVI1bm5BT0R2WVhlRHl3cG53QTktUHRLejBhOVZjNjZJZ0hmV1pzQXQ1eFhMOWFENHZOVVppd192SGJwOUNHeTFvaGFRc1VubWpQNUc0VWVpY0N3?oc=5",
+   "date": "Fri, 11 Dec 2026 22:12:49 GMT",
+   "source": "Upstox"
+  },
+  {
    "id": "CBMifkFVX3lxTE5EWWFyemZWcEE0MHZabS1YeXN5R01KWG12azd1Sm9BV2MyX3hZaVV3T0lnV0hLTkRELWFmTDJfajJHSXFPX0RWZzhEVVhwRjIxY2tjMjFTVmZORGxxd2lCdmZqZXZqQWxLejFYNmY3dngwODdJZkF2UzJrbE5Cdw",
    "title": "MOLBIO Share Price Today - MOLBIO DIAGNOSTICS LTD Stock Price Live NSE/BSE - Univest",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EWWFyemZWcEE0MHZabS1YeXN5R01KWG12azd1Sm9BV2MyX3hZaVV3T0lnV0hLTkRELWFmTDJfajJHSXFPX0RWZzhEVVhwRjIxY2tjMjFTVmZORGxxd2lCdmZqZXZqQWxLejFYNmY3dngwODdJZkF2UzJrbE5Cdw?oc=5",
@@ -702,13 +766,6 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX21LazVKbjY3TU9tcWw2MnJ5MjYwZmZ2MmhDU1RoRU10QkFicXN5c0ktd3YxR1JlQXlSV01nY1NBLUZZdWVsZjExeUk2aUlTSnBvLWxSbEFPM3RsdDlFZ19oUEpFdTBtV2NmMDg4aHhOSF9WTlM5dm9nZUJIWWMwRVBPUFhyWWx6SUotdTEyXzhCZzQ?oc=5",
    "date": "Wed, 16 Sep 2026 07:00:00 GMT",
    "source": "Kotak Neo"
-  },
-  {
-   "id": "CBMizwFBVV95cUxNQXhKZG52dnRsMnVDTXllR0ZfaHN2VHc2QjZncTJsbE5lVXhWVlp3cEdRWnFlbEJsb0pDRXZNckVoY29JRm1BYWhDZnc5UWdBMUtvQUJ2aUs2ZW1mRFczUDdOTFhKWjdoSWlBN1gtZE02Q0lyVlhwaVI3UkJIaEhDRC1pbDdjOWlhdU9kSkFZMkJVRW56UFJMQ2g0bV9jVnVYZFRJc0xlMm9Id1RBMXJaZkZTVV9NeGRCY1doa21FRFk0YkVxdy1rWmtETXF0Yk3SAdQBQVVfeXFMT1lCbnV6bk14R0VTenhMeFplWkNNajFZejRRN3NJNEVKNHVQdHFlV01WWnFxRjVwMVdfcURYdjRwYkZ6OVVHTmM0X2paMkl0eHI2UlVpeUxxTWs4aFdvclFhcnUyMG55SU9EaHVwYmsxTGltekdFUjR1ajF3aGxJLWZKQnJiM0o1d193MzBxZnpKT3Vtd0ZzQUFueE01VEZnRGNDXzJUX3gydWxrZGtOM0pJVWtjcVdCV2t4S09ZVkNSUFNRaTZBZDhCa242R0k2UlVfREI",
-   "title": "Molbio Diagnostics' shares jump over 21 pc in market debut trade - ET HealthWorld",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQXhKZG52dnRsMnVDTXllR0ZfaHN2VHc2QjZncTJsbE5lVXhWVlp3cEdRWnFlbEJsb0pDRXZNckVoY29JRm1BYWhDZnc5UWdBMUtvQUJ2aUs2ZW1mRFczUDdOTFhKWjdoSWlBN1gtZE02Q0lyVlhwaVI3UkJIaEhDRC1pbDdjOWlhdU9kSkFZMkJVRW56UFJMQ2g0bV9jVnVYZFRJc0xlMm9Id1RBMXJaZkZTVV9NeGRCY1doa21FRFk0YkVxdy1rWmtETXF0Yk3SAdQBQVVfeXFMT1lCbnV6bk14R0VTenhMeFplWkNNajFZejRRN3NJNEVKNHVQdHFlV01WWnFxRjVwMVdfcURYdjRwYkZ6OVVHTmM0X2paMkl0eHI2UlVpeUxxTWs4aFdvclFhcnUyMG55SU9EaHVwYmsxTGltekdFUjR1ajF3aGxJLWZKQnJiM0o1d193MzBxZnpKT3Vtd0ZzQUFueE01VEZnRGNDXzJUX3gydWxrZGtOM0pJVWtjcVdCV2t4S09ZVkNSUFNRaTZBZDhCa242R0k2UlVfREI?oc=5",
-   "date": "Mon, 17 Aug 2026 07:00:00 GMT",
-   "source": "ET HealthWorld"
   }
  ],
  "announcements": [

@@ -1,6 +1,6 @@
 {
  "symbol": "AEQUS",
- "updated": "2026-12-12T21:40+05:30",
+ "updated": "2026-12-15T12:32+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
@@ -213,13 +213,17 @@
   }
  },
  "technicals": {
-  "close": 225.25,
-  "atr": 9.03,
-  "dma50": 240.95,
-  "dma200": 210.08,
+  "close": 222.93,
+  "rsi14": 42.7,
+  "macd": -1.53,
+  "macd_signal": -1.37,
+  "macd_histogram": -0.16,
+  "atr": 8.88,
+  "dma50": 239.98,
+  "dma200": 210.46,
   "high_52w": 294.7,
-  "pct_from_52w_high": -23.6,
-  "volume_vs_avg": 0.36,
+  "pct_from_52w_high": -24.4,
+  "volume_vs_avg": 0.35,
   "trend": "sideways",
   "darvas": {
    "status": "forming",
@@ -230,27 +234,27 @@
     "date": "2026-10-15",
     "type": "breakdown",
     "level": 260.6,
-    "bars_ago": 38
+    "bars_ago": 39
    }
   },
   "breakout_zones": [
+   223.47,
    246.0,
-   256.2,
-   271.21
+   256.2
   ],
   "support_zones": [
-   213.41,
-   210.08,
+   214.74,
+   210.46,
    196.5
   ],
   "swing": {
    "setup": "wait",
-   "note": "Trigger 9.2% away",
-   "entry": 247.23,
-   "stop": 229.17,
-   "target": 283.35,
-   "risk_pct": 7.3,
-   "next_resistance": 256.20001220703125
+   "note": "Trigger 0.2% away",
+   "entry": 224.59,
+   "stop": 206.83,
+   "target": 260.11,
+   "risk_pct": 7.9,
+   "next_resistance": 246.0
   },
   "chart": [
    {
@@ -1244,6 +1248,10 @@
    {
     "d": "2026-12-11",
     "c": 225.25
+   },
+   {
+    "d": "2026-12-15",
+    "c": 222.93
    }
   ]
  },
@@ -1519,7 +1527,31 @@
    "red_flags": []
   }
  ],
- "reports": [],
+ "reports": [
+  {
+   "date": "11-Dec-2026 17:20:26",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_11122026172003_Intimation_Plant_Visit_16_Dec_2026.pdf",
+   "debrief": {
+    "headline": "Aequs hosts investor plant visit in Belagavi.",
+    "key_numbers": [
+     "Net debt is ₹380.3 crore",
+     "Cash stands at ₹320.6 crore",
+     "Total debt is ₹700.9 crore",
+     "Net debt to EBITDA is 2.73"
+    ],
+    "unit_metrics": [],
+    "guidance": "none given",
+    "changes": "The company announced an institutional plant visit for December 16, 2026, with no new financial guidance or price-sensitive information shared.",
+    "red_flags": [
+     "Interest cover is negative at -0.1",
+     "Free cash flow is negative or missing"
+    ],
+    "impact": "neutral",
+    "action": "Maintain a skeptical stance and avoid investing until debt levels decrease and interest coverage turns positive."
+   }
+  }
+ ],
  "data_flags": [
   "Average FCF negative — DCF not meaningful",
   "EV/FCF n/a (free cash flow negative, near zero or missing)",

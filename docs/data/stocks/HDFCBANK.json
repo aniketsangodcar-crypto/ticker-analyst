@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-13T10:04+05:30",
+ "updated": "2026-12-15T12:34+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -209,18 +209,18 @@
   }
  },
  "technicals": {
-  "close": 867.65,
-  "rsi14": 65.1,
-  "macd": 27.44,
-  "macd_signal": 30.83,
-  "macd_histogram": -3.4,
-  "atr": 20.24,
-  "dma50": 771.33,
-  "dma200": 774.53,
-  "high_52w": 1006.5,
-  "pct_from_52w_high": -13.8,
-  "volume_vs_avg": 0.73,
-  "trend": "sideways",
+  "close": 881.45,
+  "rsi14": 68.5,
+  "macd": 26.61,
+  "macd_signal": 29.35,
+  "macd_histogram": -2.74,
+  "atr": 16.58,
+  "dma50": 777.83,
+  "dma200": 774.11,
+  "high_52w": 1006.4,
+  "pct_from_52w_high": -12.4,
+  "volume_vs_avg": 0.47,
+  "trend": "up",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -230,7 +230,7 @@
     "date": "2026-10-26",
     "type": "breakdown",
     "level": 690.5,
-    "bars_ago": 32
+    "bars_ago": 34
    }
   },
   "breakout_zones": [
@@ -238,27 +238,19 @@
   ],
   "support_zones": [
    846.0,
-   774.53,
+   774.11,
    762.25
   ],
   "swing": {
    "setup": "wait",
-   "note": "Trigger 14.6% away",
+   "note": "Trigger 12.8% away",
    "entry": 998.97,
-   "stop": 958.48,
-   "target": 1079.95,
-   "risk_pct": 4.1,
+   "stop": 965.81,
+   "target": 1065.29,
+   "risk_pct": 3.3,
    "next_resistance": null
   },
   "chart": [
-   {
-    "d": "2025-12-08",
-    "c": 1003.1
-   },
-   {
-    "d": "2025-12-09",
-    "c": 997.1
-   },
    {
     "d": "2025-12-10",
     "c": 989.8
@@ -1250,6 +1242,14 @@
    {
     "d": "2026-12-11",
     "c": 867.65
+   },
+   {
+    "d": "2026-12-14",
+    "c": 875.0
+   },
+   {
+    "d": "2026-12-15",
+    "c": 881.45
    }
   ]
  },
@@ -1332,7 +1332,64 @@
   "sell_cr": 0.0,
   "days": 90
  },
- "news": [],
+ "news": [
+  {
+   "id": "CBMiYkFVX3lxTE1haXVDV2V3Wm5yQXBKZFJjZjkyQ0syd3BZWnRJZmo5UEdhckVTeTViZWtfVnkyRF9LVGRwSXZwMEo4Q1lUSDZfUzFlQmM1bEJhaFZEMXhSRHQ3S0h0THNBdXBB",
+   "title": "HDFC Bank Share Price - Live NSE: HDFCBANK Stock Price & Chart - Upstox",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1haXVDV2V3Wm5yQXBKZFJjZjkyQ0syd3BZWnRJZmo5UEdhckVTeTViZWtfVnkyRF9LVGRwSXZwMEo4Q1lUSDZfUzFlQmM1bEJhaFZEMXhSRHQ3S0h0THNBdXBB?oc=5",
+   "date": "Sat, 12 Dec 2026 17:26:12 GMT",
+   "source": "Upstox"
+  },
+  {
+   "id": "CBMiW0FVX3lxTE92ODBqenF6TWh5YVliRVRGZzVDSVZLMXB4Q2hzMUlqbWtqdi1MenQtaFgtek5iWTBySkhzajNCa19GRkFseGttdmlEQVZ1dm5yb2pOb3J2TkpVWkE",
+   "title": "HDFC Bank Limited (HDFCBANK.BO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92ODBqenF6TWh5YVliRVRGZzVDSVZLMXB4Q2hzMUlqbWtqdi1MenQtaFgtek5iWTBySkhzajNCa19GRkFseGttdmlEQVZ1dm5yb2pOb3J2TkpVWkE?oc=5",
+   "date": "Sat, 12 Dec 2026 06:28:29 GMT",
+   "source": "Yahoo! Finance Canada"
+  },
+  {
+   "id": "CBMiiwFBVV95cUxPVGtXUDZCVlBSOXAyaXFzSzdwVV9vVWJoeE9SekVMUURpa0VFUXpmQTYxamNiYlN0bm83bGVmUzhNYkRsZjh0Y0pHTWhPU2lROHZMQUtLVjdUR1h4M0lIYmVaUlNmSDItVks1LXlaVGpDMnlyLW1HbXVocFdxMkZpZkEzSlpQS3luamhz",
+   "title": "HDFCBANK Option Chain: Live NSE Option Chain Data, OI & Price - Kotak Neo",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVGtXUDZCVlBSOXAyaXFzSzdwVV9vVWJoeE9SekVMUURpa0VFUXpmQTYxamNiYlN0bm83bGVmUzhNYkRsZjh0Y0pHTWhPU2lROHZMQUtLVjdUR1h4M0lIYmVaUlNmSDItVks1LXlaVGpDMnlyLW1HbXVocFdxMkZpZkEzSlpQS3luamhz?oc=5",
+   "date": "Mon, 14 Dec 2026 05:53:56 GMT",
+   "source": "Kotak Neo"
+  },
+  {
+   "id": "CBMickFVX3lxTE8xVWhRc1lydXNhZjJSREw0VlJKSTRIbUxQejRMLXlrbDFla2F6azZJd1l5eUUyM3hYaVlLT1hvNjdlMU5rVWQzUTh3azUzaF9nUlNMSjk5MTBrN3pyVXgwaEpScnR4RU02SDVXVGs3Tm9QQQ",
+   "title": "HDFC Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xVWhRc1lydXNhZjJSREw0VlJKSTRIbUxQejRMLXlrbDFla2F6azZJd1l5eUUyM3hYaVlLT1hvNjdlMU5rVWQzUTh3azUzaF9nUlNMSjk5MTBrN3pyVXgwaEpScnR4RU02SDVXVGs3Tm9QQQ?oc=5",
+   "date": "Sat, 12 Dec 2026 08:00:00 GMT",
+   "source": "NDTV Profit"
+  },
+  {
+   "id": "CBMixgFBVV95cUxQUHp4WFBXSnhwMDFOTW9ZWExQa3FvcjFVRm9iSzVqdjhURjE3eThlMjloSnVnUGY4Q3FDSm4tb0JDVW9yb01pcFdMWmZ2LXV2Ylp3dk9SS0xoeU5wT1pNeGZZT2x2dTVGMEh6T1hKUXB5XzdGNkVMS1hmcnNuZzdpcmtzYTVzazlGSTRaUGJ2N3FDUFBEZlZId0pyeEZweXYxT01yZDRuT0xBbVFmY3dFVEtNWGRUN3FSUFN4TkVZbnJJTEtWWkE",
+   "title": "Weekly Recap: HDFC Bank ADR nominates MD/CEO and share down 25% YTD - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUHp4WFBXSnhwMDFOTW9ZWExQa3FvcjFVRm9iSzVqdjhURjE3eThlMjloSnVnUGY4Q3FDSm4tb0JDVW9yb01pcFdMWmZ2LXV2Ylp3dk9SS0xoeU5wT1pNeGZZT2x2dTVGMEh6T1hKUXB5XzdGNkVMS1hmcnNuZzdpcmtzYTVzazlGSTRaUGJ2N3FDUFBEZlZId0pyeEZweXYxT01yZDRuT0xBbVFmY3dFVEtNWGRUN3FSUFN4TkVZbnJJTEtWWkE?oc=5",
+   "date": "Sun, 27 Sep 2026 07:00:00 GMT",
+   "source": "TradingView"
+  },
+  {
+   "id": "CBMiYkFVX3lxTE9zTTZEM0d6dExZRVlWUF8tV2VmOFk5aGpqdC1nX0YxRVFOMWZ4UFNpd3YtT3drTUJua2RVZUl5QXN2OFJUY3lRcWhRLW1saHEtUTh2NVRzdnBRcjF2ZFhNdmpR",
+   "title": "HDFC Bank Ltd (HDFCBANK) Share Price Today, Live Chart and News - TechGraph",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zTTZEM0d6dExZRVlWUF8tV2VmOFk5aGpqdC1nX0YxRVFOMWZ4UFNpd3YtT3drTUJua2RVZUl5QXN2OFJUY3lRcWhRLW1saHEtUTh2NVRzdnBRcjF2ZFhNdmpR?oc=5",
+   "date": "Mon, 07 Sep 2026 15:19:35 GMT",
+   "source": "TechGraph"
+  },
+  {
+   "id": "CBMif0FVX3lxTE9QTzNSNHJVSnNxdlVudHBqRl9nQ0l3ZHNFdS1FaEtIZ3N2U2xWT3gzZHMxbi1aVmtzYS1ZUElmdXdfXzE2dE9OX3BVU1owQmhsUE5TLXZxWHF1MlNUYWk1bVF6dndxamE2Q3p4RDVBVF90NU9PZGRnSmc5eFgtQVE",
+   "title": "HDFC Bank (NSEI:HDFCBANK) Stock Forecast & Analyst Predictions - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QTzNSNHJVSnNxdlVudHBqRl9nQ0l3ZHNFdS1FaEtIZ3N2U2xWT3gzZHMxbi1aVmtzYS1ZUElmdXdfXzE2dE9OX3BVU1owQmhsUE5TLXZxWHF1MlNUYWk1bVF6dndxamE2Q3p4RDVBVF90NU9PZGRnSmc5eFgtQVE?oc=5",
+   "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+   "source": "Simply Wall St"
+  },
+  {
+   "id": "CBMi4AFBVV95cUxORW9RWGtBSHlDdGZtVUZhNnhZa2xCUWNIal90aGdYQ0lfQkhVM1RzZExQTFMyOTBKM1VMYU5xOXdGUVNmZWNlSFBSa2xqNnN1a25PR2xVX244Y1Q2YWU2M1h6VDdtR1VTSk96WkYzNVJELTU4SVp1dkZ0N25ONGYxQjdsQ3ljejdzZ1llcWE5V3A2QVpZYVF3dmdqTE1uY3ZXbTQ5aUVnMjJqWkN1UEFnT2doaTVLMnJJOW56U3BDMVlFNVphMzJnNXQyR0wwVTRzWjY2ZzNLc25kaHVPNk9EWg",
+   "title": "Stock Of The Day \n\nBuy HDFC Bank Futures on decline:\n\nSL 800 Tgt 828, 835, 842\n-New MD Anup Bagchi is meeting with Investors in Singapore is very encouraging\n\n#StockOfTheDay #HDFCBank #StockMarketToday #AnilSinghvi - Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORW9RWGtBSHlDdGZtVUZhNnhZa2xCUWNIal90aGdYQ0lfQkhVM1RzZExQTFMyOTBKM1VMYU5xOXdGUVNmZWNlSFBSa2xqNnN1a25PR2xVX244Y1Q2YWU2M1h6VDdtR1VTSk96WkYzNVJELTU4SVp1dkZ0N25ONGYxQjdsQ3ljejdzZ1llcWE5V3A2QVpZYVF3dmdqTE1uY3ZXbTQ5aUVnMjJqWkN1UEFnT2doaTVLMnJJOW56U3BDMVlFNVphMzJnNXQyR0wwVTRzWjY2ZzNLc25kaHVPNk9EWg?oc=5",
+   "date": "Thu, 19 Nov 2026 08:00:00 GMT",
+   "source": "Facebook"
+  }
+ ],
  "announcements": [
   {
    "id": "106883531",

@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-14T01:05+05:30",
+ "updated": "2026-12-15T12:34+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
    "name": "Molbio Diagnostics Limited",
    "sector": "Healthcare",
    "added": "2026-12-12",
-   "price": 1473.6,
-   "pct_from_52w_high": -12.6,
+   "price": 1453.4,
+   "pct_from_52w_high": -13.8,
    "darvas": "in box",
    "setup": "wait",
    "trigger": 1682.07,
@@ -24,18 +24,18 @@
    "upside": -88.1,
    "red_flags": 0,
    "results": "[]",
-   "updated": "2026-12-12T21:23+05:30"
+   "updated": "2026-12-15T12:31+05:30"
   },
   {
    "symbol": "AEQUS",
    "name": "Aequs Limited",
    "sector": "Industrials",
    "added": "2026-12-12",
-   "price": 225.25,
-   "pct_from_52w_high": -23.6,
+   "price": 222.93,
+   "pct_from_52w_high": -24.4,
    "darvas": "forming",
    "setup": "wait",
-   "trigger": 247.23,
+   "trigger": 224.59,
    "snowflake": {
     "value": 3,
     "future": 4,
@@ -49,18 +49,18 @@
    "upside": null,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-12T21:40+05:30"
+   "updated": "2026-12-15T12:32+05:30"
   },
   {
    "symbol": "MOTILALOFS",
    "name": "Motilal Oswal Financial Services Limited",
    "sector": "Financial Services",
    "added": "2026-12-12",
-   "price": 1295.4,
-   "pct_from_52w_high": -0.4,
+   "price": 1304.2,
+   "pct_from_52w_high": -1.9,
    "darvas": "fresh breakout",
    "setup": "ready",
-   "trigger": 1295.4,
+   "trigger": 1304.2,
    "snowflake": {
     "value": 3,
     "future": 4,
@@ -74,15 +74,15 @@
    "upside": null,
    "red_flags": 1,
    "results": "[]",
-   "updated": "2026-12-12T21:41+05:30"
+   "updated": "2026-12-15T12:34+05:30"
   },
   {
    "symbol": "HDFCBANK",
    "name": "HDFC Bank Limited",
    "sector": "Financial Services",
    "added": "2026-12-13",
-   "price": 867.65,
-   "pct_from_52w_high": -13.8,
+   "price": 881.45,
+   "pct_from_52w_high": -12.4,
    "darvas": "forming",
    "setup": "wait",
    "trigger": 998.97,
@@ -99,15 +99,15 @@
    "upside": 248.2,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-13T10:04+05:30"
+   "updated": "2026-12-15T12:34+05:30"
   },
   {
    "symbol": "RBA",
    "name": "Restaurant Brands Asia Limited",
    "sector": "Consumer Cyclical",
    "added": "2026-12-14",
-   "price": 95.45,
-   "pct_from_52w_high": -14.1,
+   "price": 93.81,
+   "pct_from_52w_high": -15.6,
    "darvas": "in box",
    "setup": "wait",
    "trigger": 101.5,
@@ -124,7 +124,7 @@
    "upside": -114.7,
    "red_flags": 2,
    "results": null,
-   "updated": "2026-12-14T01:05+05:30"
+   "updated": "2026-12-15T12:34+05:30"
   }
  ]
 }

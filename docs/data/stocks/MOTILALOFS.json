@@ -1,6 +1,6 @@
 {
  "symbol": "MOTILALOFS",
- "updated": "2026-12-12T21:41+05:30",
+ "updated": "2026-12-15T12:34+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Motilal Oswal Financial Services Limited",
@@ -215,13 +215,17 @@
   }
  },
  "technicals": {
-  "close": 1295.4,
-  "atr": 40.63,
-  "dma50": 1111.12,
-  "dma200": 928.65,
-  "high_52w": 1301.0,
-  "pct_from_52w_high": -0.4,
-  "volume_vs_avg": 0.91,
+  "close": 1304.2,
+  "rsi14": 73.1,
+  "macd": 47.26,
+  "macd_signal": 46.5,
+  "macd_histogram": 0.75,
+  "atr": 40.08,
+  "dma50": 1117.28,
+  "dma200": 931.27,
+  "high_52w": 1330.0,
+  "pct_from_52w_high": -1.9,
+  "volume_vs_avg": 0.73,
   "trend": "up",
   "darvas": {
    "status": "fresh breakout",
@@ -232,31 +236,27 @@
     "date": "2026-12-09",
     "type": "breakout",
     "level": 1277.8,
-    "bars_ago": 2
+    "bars_ago": 3
    }
   },
   "breakout_zones": [
-   1301.0
+   1330.0
   ],
   "support_zones": [
-   1111.12,
-   993.2,
-   963.8
+   1200.7,
+   1117.28,
+   993.2
   ],
   "swing": {
    "setup": "ready",
    "note": "Fresh Darvas breakout — buy near box top, not chasing >3% above",
-   "entry": 1295.4,
-   "stop": 1202.93,
-   "target": 1446.71,
-   "risk_pct": 6.3,
+   "entry": 1304.2,
+   "stop": 1224.04,
+   "target": 1464.52,
+   "risk_pct": 6.1,
    "next_resistance": null
   },
   "chart": [
-   {
-    "d": "2025-12-08",
-    "c": 845.0
-   },
    {
     "d": "2025-12-09",
     "c": 849.7
@@ -1252,6 +1252,10 @@
    {
     "d": "2026-12-11",
     "c": 1295.4
+   },
+   {
+    "d": "2026-12-15",
+    "c": 1304.2
    }
   ]
  },
@@ -1340,6 +1344,62 @@
  },
  "news": [
   {
+   "id": "CBMibEFVX3lxTE0wRGhGTGNVRlUtSWJTbHU3a0lZWVp6d0wxekxrV1NBYzBZOHVjOE1vOEJlXzlxVkp4bDU4bExhbllxdFU4a3NqaXlrbEpYc2laZTN4anlSZ1RsZG1rVEY2elRpN3R5RnNtMEJ0Mg",
+   "title": "Motilal Oswal Fin Share Price - Live NSE: MOTILALOFS Stock Price & Chart - Upstox",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wRGhGTGNVRlUtSWJTbHU3a0lZWVp6d0wxekxrV1NBYzBZOHVjOE1vOEJlXzlxVkp4bDU4bExhbllxdFU4a3NqaXlrbEpYc2laZTN4anlSZ1RsZG1rVEY2elRpN3R5RnNtMEJ0Mg?oc=5",
+   "date": "Fri, 11 Dec 2026 08:00:00 GMT",
+   "source": "Upstox"
+  },
+  {
+   "id": "CBMitwFBVV95cUxQVk5tQjJZckFicXJXN21zRl9QSXpsQ0kzYXNlTWFPMUNUUVBNRm9oNGQyQjdGUDN0cFFSS2t4anYtSFJCTV9sMXd2VzB5aTBwZjZ4dnhjNEh2Y0hJZFhITzBSRjRRSFpMQ0wtMUVFc0MySkYzWEFUTkFvMUFVWUx6UjJZRGMwdm9HRkNfNWJLb1RWUm0zTlZoLURITUtJeDlqeWNtekx1Vms1dHUtNDNTRHhRd1BhU1E",
+   "title": "Motilal Oswal Financial Services (NSEI:MOTILALOFS) Stock Forecast & Analyst Predictions - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVk5tQjJZckFicXJXN21zRl9QSXpsQ0kzYXNlTWFPMUNUUVBNRm9oNGQyQjdGUDN0cFFSS2t4anYtSFJCTV9sMXd2VzB5aTBwZjZ4dnhjNEh2Y0hJZFhITzBSRjRRSFpMQ0wtMUVFc0MySkYzWEFUTkFvMUFVWUx6UjJZRGMwdm9HRkNfNWJLb1RWUm0zTlZoLURITUtJeDlqeWNtekx1Vms1dHUtNDNTRHhRd1BhU1E?oc=5",
+   "date": "Mon, 23 Nov 2026 08:00:00 GMT",
+   "source": "Simply Wall St"
+  },
+  {
+   "id": "CBMi6AFBVV95cUxPdVdlZWc1OVlfejIwQ3ZDdngzY083eHVwUEhNY2M4TVBxcExBaS1ZeXoybHZwbDhhcTAzaEpqRGlBLUR2NkJxb0h5dG1RZGwyejNqdHVKeHFmTDkxdUF0X0x6SjFtaVBFc2tOV2Z6TjA3NEdaNjZIZmFzMjFMQlYtNkNsZXlsV0hQVS1XNk5LR3cyaWdBVVZrZU00V1ZOUzV1TmRmS050YU1PdHotN3FuNlhNRXdwdnZFbXdmRW44UF9zWUh1NUtrcmV2Xy1LQm9vYjRpbURlTTZMOWYzVW5pWjFKb2lCNmFZ",
+   "title": "Motilal Oswal Financial Services Limited Reports Earnings Results for the First Quarter Ended June 30, 2026 - www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdVdlZWc1OVlfejIwQ3ZDdngzY083eHVwUEhNY2M4TVBxcExBaS1ZeXoybHZwbDhhcTAzaEpqRGlBLUR2NkJxb0h5dG1RZGwyejNqdHVKeHFmTDkxdUF0X0x6SjFtaVBFc2tOV2Z6TjA3NEdaNjZIZmFzMjFMQlYtNkNsZXlsV0hQVS1XNk5LR3cyaWdBVVZrZU00V1ZOUzV1TmRmS050YU1PdHotN3FuNlhNRXdwdnZFbXdmRW44UF9zWUh1NUtrcmV2Xy1LQm9vYjRpbURlTTZMOWYzVW5pWjFKb2lCNmFZ?oc=5",
+   "date": "Thu, 23 Jul 2026 07:00:00 GMT",
+   "source": "www.marketscreener.com"
+  },
+  {
+   "id": "CBMivAFBVV95cUxOdGh5aERITW41X3lka1R1OUJWbF9NdE9iLUF5emdkc3pFLXl5MDRnQThfVFo4Q1RYcFpNN1BMMUhON2JHejByaExqQldBSkpHeWtQNHdDWmdIRXhpd2Y3dzlLTElBR2lHLVotdHF1LWlYcHNQXzBHcHlYVmZYak4zcGpTako1bGtRNW8ya2VLNXVlVTZPcURoRmZKRTE2UVBPdVZES3hWeWdnTGJ1TkNkTVloYy1uZElMMGRyag",
+   "title": "Motilal Oswal Financial Services Reports Record Q1 FY27 Results: Total PAT Reaches ₹1,513 Crore Driven by AMC Growth - EquityBulls",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdGh5aERITW41X3lka1R1OUJWbF9NdE9iLUF5emdkc3pFLXl5MDRnQThfVFo4Q1RYcFpNN1BMMUhON2JHejByaExqQldBSkpHeWtQNHdDWmdIRXhpd2Y3dzlLTElBR2lHLVotdHF1LWlYcHNQXzBHcHlYVmZYak4zcGpTako1bGtRNW8ya2VLNXVlVTZPcURoRmZKRTE2UVBPdVZES3hWeWdnTGJ1TkNkTVloYy1uZElMMGRyag?oc=5",
+   "date": "Fri, 24 Jul 2026 07:00:00 GMT",
+   "source": "EquityBulls"
+  },
+  {
+   "id": "CBMimAFBVV95cUxPcDVheHpJeVRzVnlxZHVUOUI1cktPOFpYU2pRbmJ6TEFPamRZY3JJU2RXR0VaYmtwMzhJWUpXcXlTczVrcW8xLWIzUDhSRWFMNDF4dnZWTkdUSC1nWHZmX2gtWmhiTjlINHU5ZVdjbTNRbS14UUFSMTJ6TXJfTEg0UUc1WF9XZ3ZtQllPcDJaS0t1TFA1LXVzUw",
+   "title": "Motilal Oswal Financial Services Share Price Rises 4.81% - Univest",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcDVheHpJeVRzVnlxZHVUOUI1cktPOFpYU2pRbmJ6TEFPamRZY3JJU2RXR0VaYmtwMzhJWUpXcXlTczVrcW8xLWIzUDhSRWFMNDF4dnZWTkdUSC1nWHZmX2gtWmhiTjlINHU5ZVdjbTNRbS14UUFSMTJ6TXJfTEg0UUc1WF9XZ3ZtQllPcDJaS0t1TFA1LXVzUw?oc=5",
+   "date": "Mon, 23 Nov 2026 08:00:00 GMT",
+   "source": "Univest"
+  },
+  {
+   "id": "CBMi3wFBVV95cUxQQy1sVzRnYkl0cFZDa2YzTWJHQzVHcDA5T3hGMEFsbUhjRUJJTDhmb1RlNVNPOUdKdWxmeE9TenJ0dm00bkt1c1ZQaXdVMHVlZ3ZERi14d243N3hFOTF5NDhWdWpuSjRKWl9GUHVjYlB4WmhFdG51Z1lUbmFsMzZKRWE0Z080SjY5MWlMYnAxSDNVN1JsYWY0ZDFVMkVadlVUb3BlSDg5RHRmc0ZGVVdDYldpUFVMWmVXRzg5RThKV0RQdDhJcHFaMXZYWG4zaWZkcHBpMnY2R3NEMzBHTW00",
+   "title": "Motilal Oswal (NSE:MOTILALOFS) ESOP Share Allotment Nov 2026 - Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQy1sVzRnYkl0cFZDa2YzTWJHQzVHcDA5T3hGMEFsbUhjRUJJTDhmb1RlNVNPOUdKdWxmeE9TenJ0dm00bkt1c1ZQaXdVMHVlZ3ZERi14d243N3hFOTF5NDhWdWpuSjRKWl9GUHVjYlB4WmhFdG51Z1lUbmFsMzZKRWE0Z080SjY5MWlMYnAxSDNVN1JsYWY0ZDFVMkVadlVUb3BlSDg5RHRmc0ZGVVdDYldpUFVMWmVXRzg5RThKV0RQdDhJcHFaMXZYWG4zaWZkcHBpMnY2R3NEMzBHTW00?oc=5",
+   "date": "Fri, 13 Nov 2026 08:00:00 GMT",
+   "source": "Kalkine India"
+  },
+  {
+   "id": "CBMickFVX3lxTE1iZlhCNFViVFlaa3k4eDI2QlhlN0ZmZmRVMFYzX0k4VVhTd3dfSzZRR2tQNTlMYnJESnFIbVRwY01MbjFPdTlKMEdoSVF0OTVqeHJvdm9TYWgwYmlwNFAyNVBEUkJxSnNXU1VEYTllNTl6QQ",
+   "title": "MOTILALOFS Share Price Today - Motilal Oswal Financial Services on NSE/BSE - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iZlhCNFViVFlaa3k4eDI2QlhlN0ZmZmRVMFYzX0k4VVhTd3dfSzZRR2tQNTlMYnJESnFIbVRwY01MbjFPdTlKMEdoSVF0OTVqeHJvdm9TYWgwYmlwNFAyNVBEUkJxSnNXU1VEYTllNTl6QQ?oc=5",
+   "date": "Mon, 11 Nov 2024 09:24:03 GMT",
+   "source": "scanx.trade"
+  },
+  {
+   "id": "CBMiYEFVX3lxTE5kUGVDTWIxY0ZpRk12VUowekcyS0k4MHJNekZoTV9PM0hZNG5oUHJFUmF3QTdYeUVsMHpUTGwzbTlBNlZqUGY2OU1udVVjbEI0Q2F1WktRbGNIaVZ5RE5nOA",
+   "title": "MOTILALOFS Share Price Today - Motilal Oswal Financial Services Stock Analysis - Equitypandit",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kUGVDTWIxY0ZpRk12VUowekcyS0k4MHJNekZoTV9PM0hZNG5oUHJFUmF3QTdYeUVsMHpUTGwzbTlBNlZqUGY2OU1udVVjbEI0Q2F1WktRbGNIaVZ5RE5nOA?oc=5",
+   "date": "Mon, 10 Jul 2023 17:25:13 GMT",
+   "source": "Equitypandit"
+  },
+  {
    "id": "CBMitwFBVV95cUxQVk5tQjJZckFicXJXN21zRl9QSXpsQ0kzYXNlTWFPMUNUUVBNRm9oNGQyQjdGUDN0cFFSS2t4anYtSFJCTV9sMXd2VzB5aTBwZjZ4dnhjNEh2Y0hJZFhITzBSRjRRSFpMQ0wtMUVFc0MySkYzWEFUTkFvMUFVWUx6UjJZRGMwdm9HRkNfNWJLb1RWUm0zTlZoLURITUtJeDlqeWNtekx1Vms1dHUtNDNTRHhRd1BhU1E",
    "title": "Motilal Oswal Financial Services (NSEI:MOTILALOFS) Stock Forecast & Analyst Predictions - Simply Wall St",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVk5tQjJZckFicXJXN21zRl9QSXpsQ0kzYXNlTWFPMUNUUVBNRm9oNGQyQjdGUDN0cFFSS2t4anYtSFJCTV9sMXd2VzB5aTBwZjZ4dnhjNEh2Y0hJZFhITzBSRjRRSFpMQ0wtMUVFc0MySkYzWEFUTkFvMUFVWUx6UjJZRGMwdm9HRkNfNWJLb1RWUm0zTlZoLURITUtJeDlqeWNtekx1Vms1dHUtNDNTRHhRd1BhU1E?oc=5",
@@ -1387,13 +1447,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MLWZ4MkZOaG83ZldBMjAwczZmX280MGNqNTBabGR5dzdVQjVGSGdQbHM0RHhMYmJpRkJ3YldlZFNNX1lZWlc5cjhxSDV4WWZ2Zm9aeTAydnEwU1gxaFE?oc=5",
    "date": "Thu, 14 Dec 2017 17:04:47 GMT",
    "source": "Yahoo Finance UK"
-  },
-  {
-   "id": "CBMioAFBVV95cUxPZjFXMGlfNi1EbDU3S0o3WnY2bzQwYUdROFluNmtKalUzbzNvcUFjSnd1djlRR3FWSmtuUmpFTlE0ZW1wdHJIOHdCckVrNXM2NjdSMTFsbThkTWNrN0dUNFJBYlVPT21LcWJ4cG56blFQamFiRWtkcnBCc0NBTTJEUE9rSlJpYlFhSG5VREJockZZY0gyVXU4TkVOQWlrS2FC",
-   "title": "Motilal Oswal Financial Services Share Price Rises 2.49% - Univest",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZjFXMGlfNi1EbDU3S0o3WnY2bzQwYUdROFluNmtKalUzbzNvcUFjSnd1djlRR3FWSmtuUmpFTlE0ZW1wdHJIOHdCckVrNXM2NjdSMTFsbThkTWNrN0dUNFJBYlVPT21LcWJ4cG56blFQamFiRWtkcnBCc0NBTTJEUE9rSlJpYlFhSG5VREJockZZY0gyVXU4TkVOQWlrS2FC?oc=5",
-   "date": "Tue, 06 Oct 2026 07:00:00 GMT",
-   "source": "Univest"
   }
  ],
  "announcements": [
@@ -1533,7 +1586,33 @@
    "red_flags": []
   }
  ],
- "reports": [],
+ "reports": [
+  {
+   "date": "10-Dec-2026 18:31:56",
+   "subject": "General Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/MOTILALOFS_10122026183111_Intimation_for_Conference_Dec_2026.pdf",
+   "debrief": {
+    "headline": "Motilal Oswal Financial Services announces virtual investor meeting with Goldman Sachs for December 2026.",
+    "key_numbers": [
+     "Revenue ₹8,208.7 crore",
+     "Net debt ₹6,801.9 crore",
+     "Cash ₹14,453.2 crore",
+     "Debt ₹21,255.1 crore",
+     "Net debt to EBITDA 2.06",
+     "P/E ratio 29.4"
+    ],
+    "unit_metrics": [],
+    "guidance": "none given",
+    "changes": "The company scheduled a virtual group meeting with Goldman Sachs India Financials Corporate Day 2026.",
+    "red_flags": [
+     "Historical P/E not computable",
+     "EV/FCF n/a"
+    ],
+    "impact": "neutral",
+    "action": "Maintain a neutral stance as this filing only announces a routine investor meeting with no new financial data."
+   }
+  }
+ ],
  "data_flags": [
   "Average FCF negative — DCF not meaningful",
   "EPS CAGR not computable",

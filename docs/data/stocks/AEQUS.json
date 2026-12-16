@@ -1,6 +1,6 @@
 {
  "symbol": "AEQUS",
- "updated": "2026-12-16T12:18+05:30",
+ "updated": "2026-12-16T20:55+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
@@ -215,17 +215,17 @@
   }
  },
  "technicals": {
-  "close": 220.95,
-  "rsi14": 42.4,
-  "macd": -2.67,
-  "macd_signal": -1.81,
-  "macd_histogram": -0.86,
-  "atr": 8.6,
-  "dma50": 237.68,
-  "dma200": 211.22,
+  "close": 219.48,
+  "rsi14": 41.4,
+  "macd": -2.78,
+  "macd_signal": -1.83,
+  "macd_histogram": -0.95,
+  "atr": 8.79,
+  "dma50": 237.65,
+  "dma200": 211.21,
   "high_52w": 294.7,
-  "pct_from_52w_high": -25.0,
-  "volume_vs_avg": 0.1,
+  "pct_from_52w_high": -25.5,
+  "volume_vs_avg": 0.26,
   "trend": "sideways",
   "darvas": {
    "status": "forming",
@@ -246,16 +246,16 @@
   ],
   "support_zones": [
    214.74,
-   211.22,
+   211.21,
    196.5
   ],
   "swing": {
    "setup": "wait",
-   "note": "Trigger 1.1% away",
+   "note": "Trigger 1.8% away",
    "entry": 224.59,
-   "stop": 207.38,
-   "target": 259.01,
-   "risk_pct": 7.7,
+   "stop": 207.01,
+   "target": 259.75,
+   "risk_pct": 7.8,
    "next_resistance": 246.0
   },
   "chart": [
@@ -1257,7 +1257,7 @@
    },
    {
     "d": "2026-12-16",
-    "c": 220.95
+    "c": 219.48
    }
   ]
  },
@@ -1346,6 +1346,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMiywFBVV95cUxOSFRQT0h2QURucHB0RkktYUYwMXVZR0htYkVmbG1zRXpfaFFZWV9QeVBWeHptdzJHR3pwcmFnNVlsYkFRcWR4ZFFTek5hN3J6VkxGZG5nUWR2M1FZMDJsaS1KZ2t4dHJ5QlIzbngyeE9KX2RUbHVPZjlzVjE4dFhTanJZeUhrY3FVWVY4ZjI3MElUeWs0QWx1SHNEZ3Y0NVVPN2hCclRjQnpfWHk4M2dETWUzRENqUTJVNVh0QU1VZk9saEMtalc4enpYSdIB0AFBVV95cUxPUzVQVTlDaWF3LVB1TG1NRXFaOC1BZG1XR2pfblQ3ekpMUS1vZGtKNWx3eHJKQ0lJbUtOZ1lHZHZGV0R0bUJVaDR0S0pNakhxaU52WU5WdlpoczZBUTV5NXlTX3piNFdTaEIySWZ0eFhSMjhFRi0wNk1BUUZGM0JQRmhCeTNDNzNxc3dBaHdiQURmdy1DYWVXSGFjX2JsQUVHS2JlbzRDT1hwemlQVl9mOTNxdC0wYnlWcXItVGdsY3p3V3MyOUxiR2RmeWVrSHpE",
+   "title": "Aequs rallies 5%, trades higher for fourth straight day; here's why - Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSFRQT0h2QURucHB0RkktYUYwMXVZR0htYkVmbG1zRXpfaFFZWV9QeVBWeHptdzJHR3pwcmFnNVlsYkFRcWR4ZFFTek5hN3J6VkxGZG5nUWR2M1FZMDJsaS1KZ2t4dHJ5QlIzbngyeE9KX2RUbHVPZjlzVjE4dFhTanJZeUhrY3FVWVY4ZjI3MElUeWs0QWx1SHNEZ3Y0NVVPN2hCclRjQnpfWHk4M2dETWUzRENqUTJVNVh0QU1VZk9saEMtalc4enpYSdIB0AFBVV95cUxPUzVQVTlDaWF3LVB1TG1NRXFaOC1BZG1XR2pfblQ3ekpMUS1vZGtKNWx3eHJKQ0lJbUtOZ1lHZHZGV0R0bUJVaDR0S0pNakhxaU52WU5WdlpoczZBUTV5NXlTX3piNFdTaEIySWZ0eFhSMjhFRi0wNk1BUUZGM0JQRmhCeTNDNzNxc3dBaHdiQURmdy1DYWVXSGFjX2JsQUVHS2JlbzRDT1hwemlQVl9mOTNxdC0wYnlWcXItVGdsY3p3V3MyOUxiR2RmeWVrSHpE?oc=5",
+   "date": "Wed, 30 Sep 2026 07:00:00 GMT",
+   "source": "Business Standard"
+  },
   {
    "id": "CBMivAFBVV95cUxNVC1uWVNjR19QUTh4cklxWktZSXJ4MkJHTmpZNnNqMmZ6SWczTE5URkhBc1hIU3EzOHVEYUJjZW94V0M1TEJsWFJid0dsR3VkZks5bU92anNQMnotcDU0UkkxTFlXWjZyX2NQcjl2VlNqUXV4Um9QVFZSUnpjOTBOTU56OEJvWWc3WGt4YUdjMlQxVVB6ZnZDaFdqdmpuaGIyVFoxU0J5UlBzSGhGVXAwYlJValhSMUI0V3Judg",
    "title": "AmanSA Investments cuts stake in Aequs to 5.35% after selling 934,000 shares - scanx.trade",

@@ -1,6 +1,6 @@
 {
  "symbol": "MOLBIO",
- "updated": "2026-12-16T12:17+05:30",
+ "updated": "2026-12-16T20:54+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Molbio Diagnostics Limited",
@@ -225,17 +225,17 @@
   }
  },
  "technicals": {
-  "close": 1426.3,
-  "rsi14": 49.1,
-  "macd": 10.09,
-  "macd_signal": 16.84,
-  "macd_histogram": -6.75,
-  "atr": 61.79,
-  "dma50": 1420.84,
+  "close": 1440.2,
+  "rsi14": 50.8,
+  "macd": 11.2,
+  "macd_signal": 17.06,
+  "macd_histogram": -5.86,
+  "atr": 62.87,
+  "dma50": 1421.11,
   "dma200": null,
   "high_52w": 1686.8,
-  "pct_from_52w_high": -15.4,
-  "volume_vs_avg": 0.12,
+  "pct_from_52w_high": -14.6,
+  "volume_vs_avg": 0.23,
   "trend": "sideways",
   "darvas": {
    "status": "in box",
@@ -249,17 +249,17 @@
    1673.7
   ],
   "support_zones": [
-   1420.84,
+   1421.11,
    1386.7,
    1228.5
   ],
   "swing": {
    "setup": "wait",
-   "note": "Trigger 17.3% away",
+   "note": "Trigger 16.2% away",
    "entry": 1682.07,
-   "stop": 1558.48,
-   "target": 1929.25,
-   "risk_pct": 7.3,
+   "stop": 1556.33,
+   "target": 1933.55,
+   "risk_pct": 7.5,
    "next_resistance": 1673.699951171875
   },
   "chart": [
@@ -593,7 +593,7 @@
    },
    {
     "d": "2026-12-16",
-    "c": 1426.3
+    "c": 1440.2
    }
   ]
  },
@@ -672,6 +672,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMi_AFBVV95cUxOMGpLcEZobDUtS3ZNd2pqZzhkQU1TZ1ltTUhZbklCVVJDVVJ4cDNKeDlYdFR5bzdYNDlpaVB0ajNRWk1kTVFoQnoyeUhyMmV0dEJHZzRQZ01lcTdILUZzYmxRNUtWVDk1cHpqUjUtMTV1NFRtWlFzSTJ3dmJTa3RNckJCNWNzMDBVakhlTTZZaGpYWjFtSFA2OGlNZjVnYUE1ZzZBMGtTWUVzQ3pPbTVvLW5nVDhLeTFNbEhSSFNNaXFLLXlFVFFZSUtWYkQ3SlVHaUxYbkJheHBmd3FFMVB0Vk5peXhKbzVHZHZHdTBaZG5ib3pWSGppc1RtQXrSAYICQVVfeXFMT2hROE5zbkNnNC1PWkRLVV9YVnpjTm9LUFNGYTRKSEpnbWhGSkxyTzdhdGVWY25nTVc5UElJNlJVU0NJRnhXZmRaM2stZ0tjVHJ0ZTJObG9ISUU0QTZOdkZIRlNxSUpYbENYQkl6RlkyRFJsaTgxQS1kVFFVS0JRbW1IU2lucjRYRFZTOTJrOHVZVThUS19aQUtkVVNxQXdsY3NVSnYyMHhteXRYTFdDUkQ5NGo0T3oxMFkwb2I1Q05BTGxJQjR6NHh0NENPc0pCSFlGMVpuN0RUeVNLVXdkZE9qTFJJTHZDV2RLSmlidlhHNzhvcUtYR1VvMFo4VmsyWnl3",
+   "title": "Motilal Oswal initiates coverage on Molbio Diagnostics stock with Buy, sees 21% upside. Here's why - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMGpLcEZobDUtS3ZNd2pqZzhkQU1TZ1ltTUhZbklCVVJDVVJ4cDNKeDlYdFR5bzdYNDlpaVB0ajNRWk1kTVFoQnoyeUhyMmV0dEJHZzRQZ01lcTdILUZzYmxRNUtWVDk1cHpqUjUtMTV1NFRtWlFzSTJ3dmJTa3RNckJCNWNzMDBVakhlTTZZaGpYWjFtSFA2OGlNZjVnYUE1ZzZBMGtTWUVzQ3pPbTVvLW5nVDhLeTFNbEhSSFNNaXFLLXlFVFFZSUtWYkQ3SlVHaUxYbkJheHBmd3FFMVB0Vk5peXhKbzVHZHZHdTBaZG5ib3pWSGppc1RtQXrSAYICQVVfeXFMT2hROE5zbkNnNC1PWkRLVV9YVnpjTm9LUFNGYTRKSEpnbWhGSkxyTzdhdGVWY25nTVc5UElJNlJVU0NJRnhXZmRaM2stZ0tjVHJ0ZTJObG9ISUU0QTZOdkZIRlNxSUpYbENYQkl6RlkyRFJsaTgxQS1kVFFVS0JRbW1IU2lucjRYRFZTOTJrOHVZVThUS19aQUtkVVNxQXdsY3NVSnYyMHhteXRYTFdDUkQ5NGo0T3oxMFkwb2I1Q05BTGxJQjR6NHh0NENPc0pCSFlGMVpuN0RUeVNLVXdkZE9qTFJJTHZDV2RLSmlidlhHNzhvcUtYR1VvMFo4VmsyWnl3?oc=5",
+   "date": "Tue, 06 Oct 2026 07:00:00 GMT",
+   "source": "The Economic Times"
+  },
   {
    "id": "CBMibkFVX3lxTFBNNXZWdWRSTEdkTFZlal93QXdseVI1bm5BT0R2WVhlRHl3cG53QTktUHRLejBhOVZjNjZJZ0hmV1pzQXQ1eFhMOWFENHZOVVppd192SGJwOUNHeTFvaGFRc1VubWpQNUc0VWVpY0N3",
    "title": "MOLBIO DIAGNOSTICS LTD Share Price - Upstox",

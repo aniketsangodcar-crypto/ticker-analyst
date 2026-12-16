@@ -1,6 +1,6 @@
 {
  "symbol": "MOTILALOFS",
- "updated": "2026-12-16T12:19+05:30",
+ "updated": "2026-12-16T20:56+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Motilal Oswal Financial Services Limited",
@@ -200,17 +200,17 @@
   }
  },
  "technicals": {
-  "close": 1261.7,
-  "rsi14": 60.6,
-  "macd": 44.65,
-  "macd_signal": 46.2,
-  "macd_histogram": -1.55,
-  "atr": 41.33,
-  "dma50": 1122.74,
-  "dma200": 933.77,
-  "high_52w": 1317.5,
-  "pct_from_52w_high": -4.2,
-  "volume_vs_avg": 0.38,
+  "close": 1257.1,
+  "rsi14": 58.8,
+  "macd": 44.05,
+  "macd_signal": 46.32,
+  "macd_histogram": -2.27,
+  "atr": 41.3,
+  "dma50": 1128.94,
+  "dma200": 936.42,
+  "high_52w": 1330.0,
+  "pct_from_52w_high": -5.5,
+  "volume_vs_avg": 0.68,
   "trend": "up",
   "darvas": {
    "status": "fresh breakout",
@@ -221,32 +221,28 @@
     "date": "2026-12-09",
     "type": "breakout",
     "level": 1277.8,
-    "bars_ago": 4
+    "bars_ago": 5
    }
   },
   "breakout_zones": [
    1277.8,
-   1317.5
+   1330.0
   ],
   "support_zones": [
    1200.7,
-   1122.74,
+   1128.94,
    993.2
   ],
   "swing": {
    "setup": "ready",
    "note": "Fresh Darvas breakout — buy near box top, not chasing >3% above",
    "entry": 1284.19,
-   "stop": 1201.53,
-   "target": 1449.51,
+   "stop": 1201.59,
+   "target": 1449.39,
    "risk_pct": 6.4,
-   "next_resistance": 1317.5
+   "next_resistance": 1330.0
   },
   "chart": [
-   {
-    "d": "2025-12-10",
-    "c": 832.45
-   },
    {
     "d": "2025-12-11",
     "c": 832.5
@@ -1240,8 +1236,12 @@
     "c": 1309.5
    },
    {
+    "d": "2026-12-15",
+    "c": 1304.8
+   },
+   {
     "d": "2026-12-16",
-    "c": 1261.7
+    "c": 1257.1
    }
   ]
  },
@@ -1314,7 +1314,15 @@
   "sell_cr": 0.0,
   "days": 90
  },
- "news": [],
+ "news": [
+  {
+   "id": "CBMiXkFVX3lxTFBfbF9yY1F3cXh6UmtxMEo3OUkyRHRsVUhfNjdfeFpxZUtGN0RqUHAtUG8tUmpxYTdmbFg2YzZkQW9pT01tbWdhZGM3ek91VW5IaTlNUjZpLWNHLVdvWmc",
+   "title": "Motilal Oswal Financial Services Limited (MOTILALOFS.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfbF9yY1F3cXh6UmtxMEo3OUkyRHRsVUhfNjdfeFpxZUtGN0RqUHAtUG8tUmpxYTdmbFg2YzZkQW9pT01tbWdhZGM3ek91VW5IaTlNUjZpLWNHLVdvWmc?oc=5",
+   "date": "Sat, 27 May 2017 12:48:59 GMT",
+   "source": "Yahoo Finance Singapore"
+  }
+ ],
  "announcements": [
   {
    "id": "106888482",

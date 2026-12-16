@@ -1,6 +1,6 @@
 {
  "symbol": "RBA",
- "updated": "2026-12-16T12:21+05:30",
+ "updated": "2026-12-16T20:57+05:30",
  "added": "2026-12-14",
  "info": {
   "name": "Restaurant Brands Asia Limited",
@@ -223,28 +223,28 @@
   }
  },
  "technicals": {
-  "close": 92.75,
-  "rsi14": 51.1,
-  "macd": 1.37,
-  "macd_signal": 0.8,
-  "macd_histogram": 0.57,
-  "atr": 3.17,
-  "dma50": 91.26,
-  "dma200": 79.06,
+  "close": 93.03,
+  "rsi14": 51.2,
+  "macd": 1.42,
+  "macd_signal": 0.97,
+  "macd_histogram": 0.46,
+  "atr": 3.47,
+  "dma50": 91.34,
+  "dma200": 79.22,
   "high_52w": 111.15,
-  "pct_from_52w_high": -16.6,
-  "volume_vs_avg": 0.55,
+  "pct_from_52w_high": -16.3,
+  "volume_vs_avg": 0.73,
   "trend": "up",
   "darvas": {
    "status": "in box",
    "top": 101.0,
    "bottom": 85.5,
-   "days_in_box": 25,
+   "days_in_box": 26,
    "last_break": {
     "date": "2026-09-18",
     "type": "breakdown",
     "level": 95.17,
-    "bars_ago": 58
+    "bars_ago": 59
    }
   },
   "breakout_zones": [
@@ -253,24 +253,20 @@
    101.0
   ],
   "support_zones": [
-   91.26,
+   91.34,
    89.5,
    85.5
   ],
   "swing": {
    "setup": "wait",
-   "note": "Trigger 8.9% away",
+   "note": "Trigger 8.6% away",
    "entry": 101.5,
-   "stop": 95.16,
-   "target": 114.18,
-   "risk_pct": 6.2,
+   "stop": 94.56,
+   "target": 115.38,
+   "risk_pct": 6.8,
    "next_resistance": 97.0
   },
   "chart": [
-   {
-    "d": "2025-12-10",
-    "c": 62.22
-   },
    {
     "d": "2025-12-11",
     "c": 64.89
@@ -1264,8 +1260,12 @@
     "c": 97.61
    },
    {
+    "d": "2026-12-15",
+    "c": 95.96
+   },
+   {
     "d": "2026-12-16",
-    "c": 92.75
+    "c": 93.03
    }
   ]
  },
@@ -1359,6 +1359,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMilgFBVV95cUxONnYxYnNxSXhOaXhCcERGTWxGdTJkVGpKWVYxSHRuTnVjLXdWaTVhMFg5QjVaalpma3B0a2xsNzQ1OVRkR0VNQ25WRXJPVFRlOWl5ejhXQzNjbXpQU3drZHMxRzZpY213VWZ5TlR4YzB5Q1AyazZwOWQtZFNLRWI5RHJsT3EzYlJKZk5vQTlLeE5aQ3dzNmc",
+   "title": "RBA dumps half its gold. Should ASX gold investors worry? - The Motley Fool Australia",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONnYxYnNxSXhOaXhCcERGTWxGdTJkVGpKWVYxSHRuTnVjLXdWaTVhMFg5QjVaalpma3B0a2xsNzQ1OVRkR0VNQ25WRXJPVFRlOWl5ejhXQzNjbXpQU3drZHMxRzZpY213VWZ5TlR4YzB5Q1AyazZwOWQtZFNLRWI5RHJsT3EzYlJKZk5vQTlLeE5aQ3dzNmc?oc=5",
+   "date": "Wed, 16 Dec 2026 02:45:23 GMT",
+   "source": "The Motley Fool Australia"
+  },
   {
    "id": "CBMiakFVX3lxTE1ieW5URXo1R25BTFpNQ1UxZmI2NHpTSi1Ja0ljd1FCckJRbjJLVEo5RUZyZWlyTmFfYWNCOFpURldPUl9tZkJhMlZOS1R5b3BFMXdRZWFhWWVaVTY2OEJsYTQzU3NKMDdjM2c",
    "title": "Speech Managing Australia’s Official Reserve Assets - Reserve Bank of Australia",

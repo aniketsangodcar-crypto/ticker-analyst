@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:12+05:30",
+ "updated": "2026-12-17T03:35+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
@@ -18,13 +18,13 @@
     "health": 5,
     "dividend": 0
    },
-   "verdict": "AVOID",
-   "pe": 105.7,
+   "verdict": "HOLD-WATCH",
+   "pe": 106.7,
    "fair_value": 176.0,
-   "upside": -87.7,
+   "upside": -87.8,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-17T01:07+05:30"
+   "updated": "2026-12-17T03:26+05:30"
   },
   {
    "symbol": "AEQUS",
@@ -43,13 +43,13 @@
     "health": 2,
     "dividend": 0
    },
-   "verdict": "Heavy cash burn and persistent losses make this an AVOID.",
+   "verdict": "AVOID",
    "pe": null,
    "fair_value": null,
    "upside": null,
    "red_flags": 2,
    "results": null,
-   "updated": "2026-12-17T01:07+05:30"
+   "updated": "2026-12-17T03:29+05:30"
   },
   {
    "symbol": "MOTILALOFS",
@@ -68,13 +68,13 @@
     "health": 2,
     "dividend": 0
    },
-   "verdict": "Numbers only — AI call failed this run.",
-   "pe": 28.7,
+   "verdict": "Volatile cash flows and cyclical market dependence suggest caution, resulting in a HOLD-WATCH.",
+   "pe": 28.6,
    "fair_value": null,
    "upside": null,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-17T01:09+05:30"
+   "updated": "2026-12-17T03:31+05:30"
   },
   {
    "symbol": "HDFCBANK",
@@ -94,12 +94,12 @@
     "dividend": 3
    },
    "verdict": "HOLD-WATCH",
-   "pe": 19.0,
-   "fair_value": 3023.0,
-   "upside": 246.9,
+   "pe": 19.2,
+   "fair_value": 3027.0,
+   "upside": 244.4,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-17T01:09+05:30"
+   "updated": "2026-12-17T03:32+05:30"
   },
   {
    "symbol": "RBA",
@@ -118,13 +118,13 @@
     "health": 0,
     "dividend": 0
    },
-   "verdict": "Fundamentals remain weak with heavy debt and ongoing losses despite top-line expansion, making this an AVOID.",
+   "verdict": "Weak cash generation and heavy debt make this an unattractive investment right now. AVOID",
    "pe": null,
    "fair_value": -14.0,
-   "upside": -115.1,
+   "upside": -115.0,
    "red_flags": 3,
    "results": null,
-   "updated": "2026-12-17T01:10+05:30"
+   "updated": "2026-12-17T03:34+05:30"
   },
   {
    "symbol": "RKFORGE",
@@ -144,12 +144,12 @@
     "dividend": 0
    },
    "verdict": "AVOID",
-   "pe": 89.0,
+   "pe": 89.3,
    "fair_value": null,
    "upside": null,
    "red_flags": 4,
    "results": null,
-   "updated": "2026-12-17T01:12+05:30"
+   "updated": "2026-12-17T03:35+05:30"
   }
  ]
 }

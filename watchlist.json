@@ -26,13 +26,6 @@
    "peers": []
   },
   {
-   "symbol": "ARK",
-   "added": "2026-12-15",
-   "peers": [
-    "FORGE"
-   ]
-  },
-  {
    "symbol": "RKFORGE",
    "added": "2026-12-16",
    "peers": []

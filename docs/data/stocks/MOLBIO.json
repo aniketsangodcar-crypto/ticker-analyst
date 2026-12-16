@@ -1,6 +1,6 @@
 {
  "symbol": "MOLBIO",
- "updated": "2026-12-16T08:54+05:30",
+ "updated": "2026-12-16T10:01+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Molbio Diagnostics Limited",
@@ -225,23 +225,23 @@
   }
  },
  "technicals": {
-  "close": 1414.9,
-  "rsi14": 47.7,
-  "macd": 12.96,
-  "macd_signal": 18.53,
-  "macd_histogram": -5.57,
-  "atr": 66.45,
-  "dma50": 1422.57,
+  "close": 1403.7,
+  "rsi14": 46.4,
+  "macd": 8.29,
+  "macd_signal": 16.48,
+  "macd_histogram": -8.19,
+  "atr": 61.47,
+  "dma50": 1420.38,
   "dma200": null,
   "high_52w": 1686.8,
-  "pct_from_52w_high": -16.1,
-  "volume_vs_avg": 0.18,
+  "pct_from_52w_high": -16.8,
+  "volume_vs_avg": 0.06,
   "trend": "sideways",
   "darvas": {
    "status": "in box",
    "top": 1673.7,
    "bottom": 1228.5,
-   "days_in_box": 32,
+   "days_in_box": 33,
    "last_break": null
   },
   "breakout_zones": [
@@ -255,11 +255,11 @@
   ],
   "swing": {
    "setup": "wait",
-   "note": "Trigger 18.3% away",
+   "note": "Trigger 19.2% away",
    "entry": 1682.07,
-   "stop": 1549.17,
-   "target": 1947.87,
-   "risk_pct": 7.9,
+   "stop": 1559.13,
+   "target": 1927.95,
+   "risk_pct": 7.3,
    "next_resistance": 1673.699951171875
   },
   "chart": [
@@ -590,6 +590,10 @@
    {
     "d": "2026-12-15",
     "c": 1414.9
+   },
+   {
+    "d": "2026-12-16",
+    "c": 1403.7
    }
   ]
  },

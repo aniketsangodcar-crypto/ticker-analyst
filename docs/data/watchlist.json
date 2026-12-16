@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16T08:56+05:30",
+ "updated": "2026-12-16T10:02+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
    "name": "Molbio Diagnostics Limited",
    "sector": "Healthcare",
    "added": "2026-12-12",
-   "price": 1414.9,
-   "pct_from_52w_high": -16.1,
+   "price": 1403.7,
+   "pct_from_52w_high": -16.8,
    "darvas": "in box",
    "setup": "wait",
    "trigger": 1682.07,
@@ -24,15 +24,15 @@
    "upside": -87.6,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-16T08:54+05:30"
+   "updated": "2026-12-16T10:01+05:30"
   },
   {
    "symbol": "AEQUS",
    "name": "Aequs Limited",
    "sector": "Industrials",
    "added": "2026-12-12",
-   "price": 222.79,
-   "pct_from_52w_high": -24.4,
+   "price": 221.95,
+   "pct_from_52w_high": -24.7,
    "darvas": "forming",
    "setup": "wait",
    "trigger": 224.59,
@@ -49,17 +49,17 @@
    "upside": null,
    "red_flags": 2,
    "results": null,
-   "updated": "2026-12-16T08:54+05:30"
+   "updated": "2026-12-16T10:02+05:30"
   },
   {
    "symbol": "MOTILALOFS",
    "name": "Motilal Oswal Financial Services Limited",
    "sector": "Financial Services",
    "added": "2026-12-12",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
+   "price": 1277.5,
+   "pct_from_52w_high": -3.0,
    "darvas": "fresh breakout",
-   "setup": "wait",
+   "setup": "ready",
    "trigger": 1284.19,
    "snowflake": {
     "value": 3,
@@ -74,15 +74,15 @@
    "upside": null,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-16T08:54+05:30"
+   "updated": "2026-12-16T10:02+05:30"
   },
   {
    "symbol": "HDFCBANK",
    "name": "HDFC Bank Limited",
    "sector": "Financial Services",
    "added": "2026-12-13",
-   "price": 874.2,
-   "pct_from_52w_high": -13.1,
+   "price": 872.7,
+   "pct_from_52w_high": -13.3,
    "darvas": "forming",
    "setup": "wait",
    "trigger": 998.97,
@@ -99,15 +99,15 @@
    "upside": 246.0,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-16T08:54+05:30"
+   "updated": "2026-12-16T10:02+05:30"
   },
   {
    "symbol": "RBA",
    "name": "Restaurant Brands Asia Limited",
    "sector": "Consumer Cyclical",
    "added": "2026-12-14",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
+   "price": 94.13,
+   "pct_from_52w_high": -15.3,
    "darvas": "in box",
    "setup": "wait",
    "trigger": 101.5,
@@ -124,7 +124,7 @@
    "upside": -114.6,
    "red_flags": 3,
    "results": null,
-   "updated": "2026-12-16T08:55+05:30"
+   "updated": "2026-12-16T10:02+05:30"
   },
   {
    "symbol": "ARK",
@@ -149,18 +149,18 @@
    "upside": null,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-16T08:56+05:30"
+   "updated": "2026-12-16T10:02+05:30"
   },
   {
    "symbol": "RKFORGE",
    "name": "Ramkrishna Forgings Limited",
    "sector": "Industrials",
    "added": "2026-12-16",
-   "price": 913.7,
-   "pct_from_52w_high": -0.9,
+   "price": 908.65,
+   "pct_from_52w_high": -2.4,
    "darvas": "forming",
    "setup": "wait",
-   "trigger": 926.56,
+   "trigger": 935.55,
    "snowflake": {
     "value": 3,
     "future": 3,
@@ -174,7 +174,7 @@
    "upside": null,
    "red_flags": 4,
    "results": null,
-   "updated": "2026-12-16T08:56+05:30"
+   "updated": "2026-12-16T10:02+05:30"
   }
  ]
 }

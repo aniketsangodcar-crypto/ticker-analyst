@@ -1,6 +1,6 @@
 {
  "symbol": "RBA",
- "updated": "2026-12-16T08:55+05:30",
+ "updated": "2026-12-16T10:02+05:30",
  "added": "2026-12-14",
  "info": {
   "name": "Restaurant Brands Asia Limited",
@@ -223,18 +223,18 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 62.3,
-  "macd": 1.57,
-  "macd_signal": 0.84,
-  "macd_histogram": 0.73,
-  "atr": 3.26,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 94.13,
+  "rsi14": 53.8,
+  "macd": 1.49,
+  "macd_signal": 0.82,
+  "macd_histogram": 0.66,
+  "atr": 3.07,
+  "dma50": 91.29,
+  "dma200": 79.06,
   "high_52w": 111.15,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 1.11,
-  "trend": "sideways",
+  "pct_from_52w_high": -15.3,
+  "volume_vs_avg": 0.38,
+  "trend": "up",
   "darvas": {
    "status": "in box",
    "top": 101.0,
@@ -247,16 +247,24 @@
     "bars_ago": 58
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   97.0,
+   101.0,
+   111.15
+  ],
+  "support_zones": [
+   91.29,
+   89.5,
+   85.5
+  ],
   "swing": {
    "setup": "wait",
-   "note": "Trigger nan% away",
+   "note": "Trigger 7.3% away",
    "entry": 101.5,
-   "stop": 94.98,
-   "target": 114.54,
-   "risk_pct": 6.4,
-   "next_resistance": null
+   "stop": 95.35,
+   "target": 113.8,
+   "risk_pct": 6.1,
+   "next_resistance": 101.0
   },
   "chart": [
    {
@@ -1256,8 +1264,8 @@
     "c": 97.61
    },
    {
-    "d": "2026-12-15",
-    "c": NaN
+    "d": "2026-12-16",
+    "c": 94.13
    }
   ]
  },

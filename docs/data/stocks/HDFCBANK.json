@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-16T07:13+05:30",
+ "updated": "2026-12-16T08:54+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -208,18 +208,18 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 66.9,
-  "macd": 26.85,
-  "macd_signal": 29.4,
-  "macd_histogram": -2.55,
+  "close": 874.2,
+  "rsi14": 66.5,
+  "macd": 26.03,
+  "macd_signal": 29.23,
+  "macd_histogram": -3.21,
   "atr": 16.58,
-  "dma50": NaN,
-  "dma200": NaN,
+  "dma50": 777.69,
+  "dma200": 774.08,
   "high_52w": 1006.4,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.95,
-  "trend": "sideways",
+  "pct_from_52w_high": -13.1,
+  "volume_vs_avg": 0.91,
+  "trend": "up",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -232,11 +232,22 @@
     "bars_ago": 34
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   994.0
+  ],
+  "support_zones": [
+   846.0,
+   774.08,
+   762.25
+  ],
   "swing": {
    "setup": "wait",
-   "note": ""
+   "note": "Trigger 13.7% away",
+   "entry": 998.97,
+   "stop": 965.81,
+   "target": 1065.29,
+   "risk_pct": 3.3,
+   "next_resistance": null
   },
   "chart": [
    {
@@ -1237,7 +1248,7 @@
    },
    {
     "d": "2026-12-15",
-    "c": NaN
+    "c": 874.2
    }
   ]
  },

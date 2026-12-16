@@ -1,6 +1,6 @@
 {
  "symbol": "RKFORGE",
- "updated": "2026-12-16T07:14+05:30",
+ "updated": "2026-12-16T08:56+05:30",
  "added": "2026-12-16",
  "info": {
   "name": "Ramkrishna Forgings Limited",
@@ -215,18 +215,18 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 70.1,
-  "macd": 30.71,
-  "macd_signal": 28.44,
-  "macd_histogram": 2.27,
+  "close": 913.7,
+  "rsi14": 77.6,
+  "macd": 36.32,
+  "macd_signal": 29.56,
+  "macd_histogram": 6.76,
   "atr": 29.83,
-  "dma50": NaN,
-  "dma200": NaN,
+  "dma50": 735.57,
+  "dma200": 638.99,
   "high_52w": 921.95,
-  "pct_from_52w_high": NaN,
+  "pct_from_52w_high": -0.9,
   "volume_vs_avg": 4.61,
-  "trend": "sideways",
+  "trend": "up",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -239,11 +239,22 @@
     "bars_ago": 10
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   921.95
+  ],
+  "support_zones": [
+   735.05,
+   713.35,
+   689.45
+  ],
   "swing": {
    "setup": "wait",
-   "note": ""
+   "note": "Trigger 0.9% away",
+   "entry": 926.56,
+   "stop": 866.91,
+   "target": 1045.86,
+   "risk_pct": 6.4,
+   "next_resistance": null
   },
   "chart": [
    {
@@ -1244,7 +1255,7 @@
    },
    {
     "d": "2026-12-15",
-    "c": NaN
+    "c": 913.7
    }
   ]
  },

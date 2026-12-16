@@ -5,7 +5,8 @@
   "added:MOTILALOFS": "2026-12-12T21:41:09.051985+05:30",
   "added:HDFCBANK": "2026-12-13T10:04:40.854833+05:30",
   "added:RBA": "2026-12-14T01:05:26.601704+05:30",
-  "added:ARK": "2026-12-15T16:29:31.835564+05:30"
+  "added:ARK": "2026-12-15T16:29:31.835564+05:30",
+  "added:RKFORGE": "2026-12-16T07:11:47.788474+05:30"
  },
  "seen_news": [
   "CBMibkFVX3lxTFBNNXZWdWRSTEdkTFZlal93QXdseVI1bm5BT0R2WVhlRHl3cG53QTktUHRLejBhOVZjNjZJZ0hmV1pzQXQ1eFhMOWFENHZOVVppd192SGJwOUNHeTFvaGFRc1VubWpQNUc0VWVpY0N3",
@@ -81,7 +82,12 @@
    "darvas": null,
    "close": null,
    "setup": null
+  },
+  "RKFORGE": {
+   "darvas": "forming",
+   "close": NaN,
+   "setup": "wait"
   }
  },
- "tg_offset": 165208208
+ "tg_offset": 165208209
 }

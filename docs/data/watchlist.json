@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16T10:02+05:30",
+ "updated": "2026-12-16T12:23+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
    "name": "Molbio Diagnostics Limited",
    "sector": "Healthcare",
    "added": "2026-12-12",
-   "price": 1403.7,
-   "pct_from_52w_high": -16.8,
+   "price": 1426.3,
+   "pct_from_52w_high": -15.4,
    "darvas": "in box",
    "setup": "wait",
    "trigger": 1682.07,
@@ -18,21 +18,21 @@
     "health": 5,
     "dividend": 0
    },
-   "verdict": "HOLD-WATCH",
-   "pe": 104.8,
+   "verdict": "AVOID",
+   "pe": 105.7,
    "fair_value": 176.0,
-   "upside": -87.6,
+   "upside": -87.7,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-16T10:01+05:30"
+   "updated": "2026-12-16T12:17+05:30"
   },
   {
    "symbol": "AEQUS",
    "name": "Aequs Limited",
    "sector": "Industrials",
    "added": "2026-12-12",
-   "price": 221.95,
-   "pct_from_52w_high": -24.7,
+   "price": 220.95,
+   "pct_from_52w_high": -25.0,
    "darvas": "forming",
    "setup": "wait",
    "trigger": 224.59,
@@ -43,21 +43,21 @@
     "health": 2,
     "dividend": 0
    },
-   "verdict": "AVOID",
+   "verdict": "Heavy cash burn and persistent losses make this an AVOID.",
    "pe": null,
    "fair_value": null,
    "upside": null,
    "red_flags": 2,
    "results": null,
-   "updated": "2026-12-16T10:02+05:30"
+   "updated": "2026-12-16T12:18+05:30"
   },
   {
    "symbol": "MOTILALOFS",
    "name": "Motilal Oswal Financial Services Limited",
    "sector": "Financial Services",
    "added": "2026-12-12",
-   "price": 1277.5,
-   "pct_from_52w_high": -3.0,
+   "price": 1261.7,
+   "pct_from_52w_high": -4.2,
    "darvas": "fresh breakout",
    "setup": "ready",
    "trigger": 1284.19,
@@ -68,21 +68,21 @@
     "health": 2,
     "dividend": 0
    },
-   "verdict": "The stock shows strong momentum but weak cash generation, warranting a HOLD-WATCH.",
-   "pe": 29.6,
+   "verdict": "Numbers only — AI call failed this run.",
+   "pe": 28.7,
    "fair_value": null,
    "upside": null,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-16T10:02+05:30"
+   "updated": "2026-12-16T12:19+05:30"
   },
   {
    "symbol": "HDFCBANK",
    "name": "HDFC Bank Limited",
    "sector": "Financial Services",
    "added": "2026-12-13",
-   "price": 872.7,
-   "pct_from_52w_high": -13.3,
+   "price": 871.45,
+   "pct_from_52w_high": -13.4,
    "darvas": "forming",
    "setup": "wait",
    "trigger": 998.97,
@@ -93,21 +93,21 @@
     "health": 3,
     "dividend": 3
    },
-   "verdict": "The stock offers solid long-term compounding potential at current levels, so the verdict is HOLD-WATCH.",
-   "pe": 19.1,
-   "fair_value": 3025.0,
-   "upside": 246.0,
+   "verdict": "HOLD-WATCH",
+   "pe": 19.0,
+   "fair_value": 3023.0,
+   "upside": 246.9,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-16T10:02+05:30"
+   "updated": "2026-12-16T12:20+05:30"
   },
   {
    "symbol": "RBA",
    "name": "Restaurant Brands Asia Limited",
    "sector": "Consumer Cyclical",
    "added": "2026-12-14",
-   "price": 94.13,
-   "pct_from_52w_high": -15.3,
+   "price": 92.75,
+   "pct_from_52w_high": -16.6,
    "darvas": "in box",
    "setup": "wait",
    "trigger": 101.5,
@@ -118,13 +118,13 @@
     "health": 0,
     "dividend": 0
    },
-   "verdict": "The high leverage and ongoing losses make this an AVOID.",
+   "verdict": "Fundamentals remain weak with heavy debt and ongoing losses despite top-line expansion, making this an AVOID.",
    "pe": null,
    "fair_value": -14.0,
-   "upside": -114.6,
+   "upside": -115.1,
    "red_flags": 3,
    "results": null,
-   "updated": "2026-12-16T10:02+05:30"
+   "updated": "2026-12-16T12:21+05:30"
   },
   {
    "symbol": "ARK",
@@ -143,21 +143,21 @@
     "health": 3,
     "dividend": 0
    },
-   "verdict": "Numbers only — AI call failed this run.",
+   "verdict": "Financial data is completely missing or unverified to make an informed investment decision. AVOID",
    "pe": null,
    "fair_value": null,
    "upside": null,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-16T10:02+05:30"
+   "updated": "2026-12-16T12:22+05:30"
   },
   {
    "symbol": "RKFORGE",
    "name": "Ramkrishna Forgings Limited",
    "sector": "Industrials",
    "added": "2026-12-16",
-   "price": 908.65,
-   "pct_from_52w_high": -2.4,
+   "price": 903.0,
+   "pct_from_52w_high": -3.0,
    "darvas": "forming",
    "setup": "wait",
    "trigger": 935.55,
@@ -168,13 +168,13 @@
     "health": 0,
     "dividend": 0
    },
-   "verdict": "The heavy debt load and weak cash conversion outweigh near-term growth excitement. AVOID",
-   "pe": 90.0,
+   "verdict": "AVOID",
+   "pe": 89.0,
    "fair_value": null,
    "upside": null,
    "red_flags": 4,
    "results": null,
-   "updated": "2026-12-16T10:02+05:30"
+   "updated": "2026-12-16T12:23+05:30"
   }
  ]
 }

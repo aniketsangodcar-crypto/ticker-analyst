@@ -1,6 +1,6 @@
 {
  "symbol": "ARK",
- "updated": "2026-12-16T10:02+05:30",
+ "updated": "2026-12-16T12:22+05:30",
  "added": "2026-12-15",
  "info": {
   "name": "ARK",
@@ -136,24 +136,35 @@
   ]
  },
  "answers": {
-  "q1": "UNVERIFIED: no business summary available.",
-  "q2": "UNVERIFIED: needs AI layer (add GEMINI_API_KEY) or investor presentation.",
-  "q3": "UNVERIFIED: needs AI layer (add GEMINI_API_KEY).",
-  "q4": "Revenue CAGR n/a, up 0/0 years; EPS CAGR n/a, up 0/0. Not consistent.",
-  "q5": "ROIC n/a vs cost of capital n/a. Does not clearly beat it.",
-  "q6": "Net debt ₹n/a cr = n/ax EBITDA; cash ₹n/a cr. Verdict: n/a.",
-  "q7": "n/a of net income became free cash over 0 years. Verdict: n/a.",
-  "q8": "Insiders/promoters hold n/a, institutions n/a. Pledge: n/a.",
-  "q9": "Of ₹0.0 cr operating cash, biggest use was n/a (n/a).",
-  "q10": "P/E n/a vs n/a median; EV/FCF n/a. . Bear risk: UNVERIFIED.",
+  "q1": "UNVERIFIED: Segment-wise revenue data is missing from the provided sources.",
+  "q2": "UNVERIFIED: Moat and pricing power cannot be determined without margin and market share data.",
+  "q3": "UNVERIFIED: Industry growth rate for the next 5 years is unavailable in the data.",
+  "q4": "Revenue and EPS are not growing consistently as only 1 years of statements are available (Yahoo gives ~4); 5-year view not verifiable.",
+  "q5": "ROIC is not computable due to missing EBIT and equity data.",
+  "q6": "Net Debt/EBITDA is not computable from available data.",
+  "q7": "Cash-flow statement is missing, so net income conversion to free cash flow cannot be assessed.",
+  "q8": "Promoter shareholding and pledge percentages are not verified from an NSE shareholding-pattern source.",
+  "q9": "Cash-flow uses are not available as CFO total is ₹0.0 crore.",
+  "q10": "Historical P/E is not computable, and EV/FCF is not applicable as free cash flow is negative, near zero or missing.",
   "unit_economics": [],
-  "industry_metric": "the KPI this industry uses to measure cost per unit produced/sold",
-  "bull": "Needs AI layer.",
-  "bear": "Needs AI layer.",
-  "verdict": "Numbers only — AI call failed this run.",
-  "peer_note": "",
+  "industry_metric": "UNVERIFIED",
+  "bull": "UNVERIFIED: The company lacks sufficient financial data to establish a bull case.",
+  "bear": "The lack of reliable financial statements, missing cash flows, and unverified promoter data pose severe risks.",
+  "verdict": "Financial data is completely missing or unverified to make an informed investment decision. AVOID",
+  "peer_note": "Peer comparison is impossible as key financial metrics for both the company and peers like FORGE are missing.",
   "flags": [
-   "AI call failed: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=75) — questions 1-3, unit costs and verdict missing"
+   "Only 1 years of statements available (Yahoo gives ~4); 5-year view not verifiable",
+   "ROIC not computable (missing EBIT/equity)",
+   "Net Debt/EBITDA not computable from available data",
+   "Cash-flow statement missing",
+   "Promoter shareholding not verified from an NSE shareholding-pattern source",
+   "Promoter pledge not verified",
+   "Cash-flow uses not available",
+   "Historical P/E not computable",
+   "EV/FCF n/a (free cash flow negative, near zero or missing)",
+   "Revenue missing",
+   "DCF not computable (FCF/shares/WACC missing)",
+   "Not enough price history"
   ]
  },
  "peers": [
@@ -178,18 +189,11 @@
  },
  "news": [
   {
-   "id": "CBMimAJBVV95cUxPUWowc1hySEk0YVVlNm1Ma0g1NE9yNk8tX3QxVE5aTDAwQXZoemFPSWIxU3BmYTN5NHBiWkJCbUFGVWlPa0sxSG43SnZWSHRzbWQ4NWxsalN1R05fdF9tYmZydHFxUzJuZDRIcVRKQkRFcWRyX2RkNWpPVFRYbnRxam5jWG5vUEFnR3VJbjV1dE53WXR2ejFXbXpTR2pZWXRfQmY0SDlPN0dYbVIwcnZXNWNqWXFxSXlrd0NFcnJQQ0pTQm1jTG1YX2VYZXlNbVZxeXJJMzh6Nnc1b3p0T09DMU82LXY1UXFPWlhYeW4teHJWdHc0MWVSQlpackxqMmtaZzRDVTY1LUxaX0JtTW9pQXdlS3BuaHps",
-   "title": "ABSI Stock Rebounds Overnight After Record Selloff: Cathie Wood’s ARK Invest Bet Nearly $50M On Absci While Offloading Tech Shares - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPUWowc1hySEk0YVVlNm1Ma0g1NE9yNk8tX3QxVE5aTDAwQXZoemFPSWIxU3BmYTN5NHBiWkJCbUFGVWlPa0sxSG43SnZWSHRzbWQ4NWxsalN1R05fdF9tYmZydHFxUzJuZDRIcVRKQkRFcWRyX2RkNWpPVFRYbnRxam5jWG5vUEFnR3VJbjV1dE53WXR2ejFXbXpTR2pZWXRfQmY0SDlPN0dYbVIwcnZXNWNqWXFxSXlrd0NFcnJQQ0pTQm1jTG1YX2VYZXlNbVZxeXJJMzh6Nnc1b3p0T09DMU82LXY1UXFPWlhYeW4teHJWdHc0MWVSQlpackxqMmtaZzRDVTY1LUxaX0JtTW9pQXdlS3BuaHps?oc=5",
-   "date": "Wed, 16 Dec 2026 03:26:00 GMT",
+   "id": "CBMiogJBVV95cUxNcm1aLWdYcU83WlVCSWhRa2V4Z2w4RkZIM0FxSDNyazE1bU5RdXRHcHVrZHlwT0lUZmhhcUZTYzQyN21OWWJMdlNSVHlyNWFENFU1OUtLTUN1STg4cWc0QmsyRVhPMUFBMnBaVHhXelNIQW1ldklpeW51c2NyN2dfODFidUR6czh3b2IyWGNjXzEzNE5HVXdjLWhGdDExMnNyN0dvVmtJVEJfQzRXVzdJZlBzMTh4TFUteE5BWGdnc0xDVmlXSjVFNzF6WUVLQjl1akE0cmpXRU5HUUVaUS1zaTJXVU9neW9BV3ZwZXNScTZvb3U5ZWlpTlI2NlhHbmhpNENQMng2X3lzNWtTNmpVSXlOU3MyekpoQW1MUzRDMHQtUQ",
+   "title": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNcm1aLWdYcU83WlVCSWhRa2V4Z2w4RkZIM0FxSDNyazE1bU5RdXRHcHVrZHlwT0lUZmhhcUZTYzQyN21OWWJMdlNSVHlyNWFENFU1OUtLTUN1STg4cWc0QmsyRVhPMUFBMnBaVHhXelNIQW1ldklpeW51c2NyN2dfODFidUR6czh3b2IyWGNjXzEzNE5HVXdjLWhGdDExMnNyN0dvVmtJVEJfQzRXVzdJZlBzMTh4TFUteE5BWGdnc0xDVmlXSjVFNzF6WUVLQjl1akE0cmpXRU5HUUVaUS1zaTJXVU9neW9BV3ZwZXNScTZvb3U5ZWlpTlI2NlhHbmhpNENQMng2X3lzNWtTNmpVSXlOU3MyekpoQW1MUzRDMHQtUQ?oc=5",
+   "date": "Wed, 16 Dec 2026 01:46:00 GMT",
    "source": "TradingView"
-  },
-  {
-   "id": "CBMitgJBVV95cUxNdkY2SllqUUszOERUSTVWUGlVZ0tTZzczLTMxT3hKaGQ1Z0FZV05uVXN2WUtYMDM5X1pjeWh3LVVXVDJFOWRsZjFHNDhUWlNxQVZaQ3B5dHhMUHE1NXFOYlJNMnYxalZKTmlMdmlRTWFqaWQtUXIwQ2l2OEF6d3BIdnRMYVliNndNbFFtNXhvNDJxQ0kyN0Z2a0I5YTFNaGhPR1NtMDlmdHRlcE94VENCRmI3Vk1sWjV1MWtvVlhpWVZYWDNfT0VNYWhabkczajBBdW8zaFdUTWdqZFY4OGdkRTBjZjRvYXh4WldtQ042aHRSX05KZGRKWmRFTThENXp5YjhJMXI4RmV3N1JPSUtybGd3X0FRUlF2bDVIWGlkUlBYMXlEZXN0bEFxU2N2X3ZEWmt5bzJR",
-   "title": "Cathie Wood’s ARK Added 42,000 Rocket Lab Shares This Month. Today the Stock Is Climbing 6% a Day After a $591 Million Viasat Order - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNdkY2SllqUUszOERUSTVWUGlVZ0tTZzczLTMxT3hKaGQ1Z0FZV05uVXN2WUtYMDM5X1pjeWh3LVVXVDJFOWRsZjFHNDhUWlNxQVZaQ3B5dHhMUHE1NXFOYlJNMnYxalZKTmlMdmlRTWFqaWQtUXIwQ2l2OEF6d3BIdnRMYVliNndNbFFtNXhvNDJxQ0kyN0Z2a0I5YTFNaGhPR1NtMDlmdHRlcE94VENCRmI3Vk1sWjV1MWtvVlhpWVZYWDNfT0VNYWhabkczajBBdW8zaFdUTWdqZFY4OGdkRTBjZjRvYXh4WldtQ042aHRSX05KZGRKWmRFTThENXp5YjhJMXI4RmV3N1JPSUtybGd3X0FRUlF2bDVIWGlkUlBYMXlEZXN0bEFxU2N2X3ZEWmt5bzJR?oc=5",
-   "date": "Tue, 15 Dec 2026 17:12:47 GMT",
-   "source": "The Globe and Mail"
   },
   {
    "id": "CBMiuAFBVV95cUxPdzVheDFvUDdHYTVfRFJma29OU3d1R2FGYlpTdUdRR2E4VlVKaE1nZ1UtaDYzZ1VGVVp1WTc4eVh5b1B3a2ZJdndWcVBzRmlmekNiN1BTNDR6VG5ILUxub0lDX2xZcDMyLTR4Q3VxSG1rYjRWZFkwSVZxVHI1RnhhZGdmYVFHb0hXTnBTOTNRdXljYW9SWHEteFZYMk13RHprd1FvTjU3dVo4RE9faENCb0liUmpnYkJF",
@@ -199,46 +203,11 @@
    "source": "scanx.trade"
   },
   {
-   "id": "CBMiogJBVV95cUxNcm1aLWdYcU83WlVCSWhRa2V4Z2w4RkZIM0FxSDNyazE1bU5RdXRHcHVrZHlwT0lUZmhhcUZTYzQyN21OWWJMdlNSVHlyNWFENFU1OUtLTUN1STg4cWc0QmsyRVhPMUFBMnBaVHhXelNIQW1ldklpeW51c2NyN2dfODFidUR6czh3b2IyWGNjXzEzNE5HVXdjLWhGdDExMnNyN0dvVmtJVEJfQzRXVzdJZlBzMTh4TFUteE5BWGdnc0xDVmlXSjVFNzF6WUVLQjl1akE0cmpXRU5HUUVaUS1zaTJXVU9neW9BV3ZwZXNScTZvb3U5ZWlpTlI2NlhHbmhpNENQMng2X3lzNWtTNmpVSXlOU3MyekpoQW1MUzRDMHQtUQ",
-   "title": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNcm1aLWdYcU83WlVCSWhRa2V4Z2w4RkZIM0FxSDNyazE1bU5RdXRHcHVrZHlwT0lUZmhhcUZTYzQyN21OWWJMdlNSVHlyNWFENFU1OUtLTUN1STg4cWc0QmsyRVhPMUFBMnBaVHhXelNIQW1ldklpeW51c2NyN2dfODFidUR6czh3b2IyWGNjXzEzNE5HVXdjLWhGdDExMnNyN0dvVmtJVEJfQzRXVzdJZlBzMTh4TFUteE5BWGdnc0xDVmlXSjVFNzF6WUVLQjl1akE0cmpXRU5HUUVaUS1zaTJXVU9neW9BV3ZwZXNScTZvb3U5ZWlpTlI2NlhHbmhpNENQMng2X3lzNWtTNmpVSXlOU3MyekpoQW1MUzRDMHQtUQ?oc=5",
-   "date": "Wed, 16 Dec 2026 01:46:00 GMT",
-   "source": "TradingView"
-  },
-  {
-   "id": "CBMiogFBVV95cUxPN2s5V3FueWdFaEtEaXBITHVyWUpGdmFCLUhqbXlwdFo0Q3h2OFgyanNVUXFxakZDMFgtX3FPNEpENnlGVWVGcHpzUG92OEZuTHpZU19JWEVGWUhXVnFiNXhXUTRqd3hRRF9ZaXIzLTFWVkQxdlRMT0w4cm1xSU1tb0VERTNLT3RKU0htTm9DLWJrajNvNjlRVW1ibS04N0xpZmc",
-   "title": "Ark Innovation ETF buys AMD, SpaceX and CoreWeave shares as all three fall - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2s5V3FueWdFaEtEaXBITHVyWUpGdmFCLUhqbXlwdFo0Q3h2OFgyanNVUXFxakZDMFgtX3FPNEpENnlGVWVGcHpzUG92OEZuTHpZU19JWEVGWUhXVnFiNXhXUTRqd3hRRF9ZaXIzLTFWVkQxdlRMT0w4cm1xSU1tb0VERTNLT3RKU0htTm9DLWJrajNvNjlRVW1ibS04N0xpZmc?oc=5",
-   "date": "Sat, 12 Dec 2026 10:02:14 GMT",
-   "source": "PrimeXBT"
-  },
-  {
    "id": "CBMiwAFBVV95cUxNaEo1SHZhNTFvNHk1dWEtaGhWRUZPa05EYmx4bE5hUHJ6SkhpYk9BeG9ncjJYNW8tdkpGUks1MmFmdDkxRHZfaTMtYWt2SEh6c3o2d202eGRJenpyNXo0NVdKQXA0QnBwY1Nmc3pDTmw4VkFHRGxiS1l5RHhoZWRjTjBKWlphM2t3M0xaQzVZWUFmbVhSUGZib2VWOXpNY28yTjVzUTRmTEd0ZFo5YTVHVWJ4NjlvOHZmelctZWVWQzQ",
    "title": "Cathie Wood’s ARK sells Nvidia stock, buys Absci and Circle Internet - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaEo1SHZhNTFvNHk1dWEtaGhWRUZPa05EYmx4bE5hUHJ6SkhpYk9BeG9ncjJYNW8tdkpGUks1MmFmdDkxRHZfaTMtYWt2SEh6c3o2d202eGRJenpyNXo0NVdKQXA0QnBwY1Nmc3pDTmw4VkFHRGxiS1l5RHhoZWRjTjBKWlphM2t3M0xaQzVZWUFmbVhSUGZib2VWOXpNY28yTjVzUTRmTEd0ZFo5YTVHVWJ4NjlvOHZmelctZWVWQzQ?oc=5",
    "date": "Wed, 16 Dec 2026 01:09:50 GMT",
    "source": "Investing.com"
-  },
-  {
-   "id": "CBMi7wFBVV95cUxNSF9iWnJVUU1yOGUtTVFOYlhLdGhIaXlFcU5pSV9aSnQtNndCYWRFQUlDYXhiWkQ1SzU3d3RwTkZ5SERHMG53QzBJNDdPbkVtUmVhQTlNYlE0cjFLRmNWZTVUXzk3UkdXOHZyb0JGZU5OYUJyMDRFZzdBUHZxVmFVVW9neUpvaHdUN0pCeWxNdDFMUkVDbU5PWFB2bDQyWGtZeTNrRVZSeTlqcVFzYk52eTdVaTVDUmRZYy1xSHVWUDBkRkpPUFVQRllLU0xUdlpkMDdDdktyQWZDX1FNTlhCMU83OXVOVTd2dHFmWHNmMA",
-   "title": "Cathie Wood's Ark Invest Sells Nvidia Shares Three Times This Month, Totaling About $11.7 Million - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSF9iWnJVUU1yOGUtTVFOYlhLdGhIaXlFcU5pSV9aSnQtNndCYWRFQUlDYXhiWkQ1SzU3d3RwTkZ5SERHMG53QzBJNDdPbkVtUmVhQTlNYlE0cjFLRmNWZTVUXzk3UkdXOHZyb0JGZU5OYUJyMDRFZzdBUHZxVmFVVW9neUpvaHdUN0pCeWxNdDFMUkVDbU5PWFB2bDQyWGtZeTNrRVZSeTlqcVFzYk52eTdVaTVDUmRZYy1xSHVWUDBkRkpPUFVQRllLU0xUdlpkMDdDdktyQWZDX1FNTlhCMU83OXVOVTd2dHFmWHNmMA?oc=5",
-   "date": "Tue, 15 Dec 2026 05:08:00 GMT",
-   "source": "TradingView"
-  },
-  {
-   "id": "CBMiWEFVX3lxTFBGVi1WeG9pMF9KZ3ltZW1Na2pFWVFzc0VwLXd2NFpkVlAwbUNPYThNOERNWDlDMlBrTGhZUFVFYjdOci1jb25jaTlyZklXZjlRd3VGVlp4V0Y",
-   "title": "Ark Invest Buys $145.9 Million of Anthropic Shares, Trims Crypto ETFs - TOKENPOST",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGVi1WeG9pMF9KZ3ltZW1Na2pFWVFzc0VwLXd2NFpkVlAwbUNPYThNOERNWDlDMlBrTGhZUFVFYjdOci1jb25jaTlyZklXZjlRd3VGVlp4V0Y?oc=5",
-   "date": "Tue, 15 Dec 2026 11:05:17 GMT",
-   "source": "TOKENPOST"
-  },
-  {
-   "id": "CBMi_wFBVV95cUxOQV9Uc09MdFBLekl1aUxNcnd3M0tvX09INjNzR3o2ZmpvRGZYZzhvTjNwMk1EVFlZeEZsVmJJenl0dmZNa2xWekJ0TUZJNFpFclFGdThmZ3I5Zmljd1N0elpfTndnVVd5MEJhaEpmWjhZTk5DaGV1TkRmRll1NDhadXBGRHFmdzNud0tqdG8tV0VBa2d0LXFLdWJJbGljTGotNHNUdWRoV1FvRUNIeUd5NUxwNXdWYkYtSHZCWXFpeXdkd0Y5X1VRNFlVb1UxZkU0a1Y2SHVBblh6UWJqSjhySmFMVXV0Zi1ncG51MWo5VEpFakxfX2ZoUDQ2TU4wYUE",
-   "title": "Cathie Wood's ARK Added 42,000 Rocket Lab Shares This Month. Today the Stock Is Climbing 6% a Day After a $591 Million Viasat Order - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQV9Uc09MdFBLekl1aUxNcnd3M0tvX09INjNzR3o2ZmpvRGZYZzhvTjNwMk1EVFlZeEZsVmJJenl0dmZNa2xWekJ0TUZJNFpFclFGdThmZ3I5Zmljd1N0elpfTndnVVd5MEJhaEpmWjhZTk5DaGV1TkRmRll1NDhadXBGRHFmdzNud0tqdG8tV0VBa2d0LXFLdWJJbGljTGotNHNUdWRoV1FvRUNIeUd5NUxwNXdWYkYtSHZCWXFpeXdkd0Y5X1VRNFlVb1UxZkU0a1Y2SHVBblh6UWJqSjhySmFMVXV0Zi1ncG51MWo5VEpFakxfX2ZoUDQ2TU4wYUE?oc=5",
-   "date": "Tue, 15 Dec 2026 16:53:00 GMT",
-   "source": "24/7 Wall St."
   },
   {
    "id": "CBMiigFBVV95cUxPZXdQa3NWalp5cXZmNUxmVl9CaERIYWlPVTgtMzYya0s3TTVDUUlMMXk4MzRZUjV2YjFhWWxmeWpjaXZ3Q1I2eTdNSi1EYmI0WENaWGx0d1pNNVl1RURqM1dGMGowdk1DUGpEc2hOSnBiaXpkV0JycjVMUFM5VW80SVlGckN5X3dzZFE",
@@ -255,11 +224,18 @@
    "source": "BigGo Finance"
   },
   {
-   "id": "CBMiqAFBVV95cUxOM1JQSzlwV2x6aGhyNE9FWUlkcUhTZXF4SE1IcWFPMjZIbWwxUEZiVWwyLXFLemFNdzVJNm5pMV9yYTlwVDFWcVZKblRickVNQ3pRYldZcTh0T0dzb2htTkJGLWFtRXVCRUo4b0gzbFFBd3VFOFV2TWgtTFM0cFVsdjhyNGNHSWZ1M3owdTRDc09VcUJnaEhKZG12Ymc2UFRzNmNhVVFJNnU",
-   "title": "Cathie Wood's ARK added to these small-cap positions in the third quarter. - Oninvest",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM1JQSzlwV2x6aGhyNE9FWUlkcUhTZXF4SE1IcWFPMjZIbWwxUEZiVWwyLXFLemFNdzVJNm5pMV9yYTlwVDFWcVZKblRickVNQ3pRYldZcTh0T0dzb2htTkJGLWFtRXVCRUo4b0gzbFFBd3VFOFV2TWgtTFM0cFVsdjhyNGNHSWZ1M3owdTRDc09VcUJnaEhKZG12Ymc2UFRzNmNhVVFJNnU?oc=5",
-   "date": "Mon, 14 Dec 2026 10:29:54 GMT",
-   "source": "Oninvest"
+   "id": "CBMiogFBVV95cUxPN2s5V3FueWdFaEtEaXBITHVyWUpGdmFCLUhqbXlwdFo0Q3h2OFgyanNVUXFxakZDMFgtX3FPNEpENnlGVWVGcHpzUG92OEZuTHpZU19JWEVGWUhXVnFiNXhXUTRqd3hRRF9ZaXIzLTFWVkQxdlRMT0w4cm1xSU1tb0VERTNLT3RKU0htTm9DLWJrajNvNjlRVW1ibS04N0xpZmc",
+   "title": "Ark Innovation ETF buys AMD, SpaceX and CoreWeave shares as all three fall - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN2s5V3FueWdFaEtEaXBITHVyWUpGdmFCLUhqbXlwdFo0Q3h2OFgyanNVUXFxakZDMFgtX3FPNEpENnlGVWVGcHpzUG92OEZuTHpZU19JWEVGWUhXVnFiNXhXUTRqd3hRRF9ZaXIzLTFWVkQxdlRMT0w4cm1xSU1tb0VERTNLT3RKU0htTm9DLWJrajNvNjlRVW1ibS04N0xpZmc?oc=5",
+   "date": "Sat, 12 Dec 2026 10:02:14 GMT",
+   "source": "PrimeXBT"
+  },
+  {
+   "id": "CBMimAJBVV95cUxPUWowc1hySEk0YVVlNm1Ma0g1NE9yNk8tX3QxVE5aTDAwQXZoemFPSWIxU3BmYTN5NHBiWkJCbUFGVWlPa0sxSG43SnZWSHRzbWQ4NWxsalN1R05fdF9tYmZydHFxUzJuZDRIcVRKQkRFcWRyX2RkNWpPVFRYbnRxam5jWG5vUEFnR3VJbjV1dE53WXR2ejFXbXpTR2pZWXRfQmY0SDlPN0dYbVIwcnZXNWNqWXFxSXlrd0NFcnJQQ0pTQm1jTG1YX2VYZXlNbVZxeXJJMzh6Nnc1b3p0T09DMU82LXY1UXFPWlhYeW4teHJWdHc0MWVSQlpackxqMmtaZzRDVTY1LUxaX0JtTW9pQXdlS3BuaHps",
+   "title": "ABSI Stock Rebounds Overnight After Record Selloff: Cathie Wood’s ARK Invest Bet Nearly $50M On Absci While Offloading Tech Shares - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPUWowc1hySEk0YVVlNm1Ma0g1NE9yNk8tX3QxVE5aTDAwQXZoemFPSWIxU3BmYTN5NHBiWkJCbUFGVWlPa0sxSG43SnZWSHRzbWQ4NWxsalN1R05fdF9tYmZydHFxUzJuZDRIcVRKQkRFcWRyX2RkNWpPVFRYbnRxam5jWG5vUEFnR3VJbjV1dE53WXR2ejFXbXpTR2pZWXRfQmY0SDlPN0dYbVIwcnZXNWNqWXFxSXlrd0NFcnJQQ0pTQm1jTG1YX2VYZXlNbVZxeXJJMzh6Nnc1b3p0T09DMU82LXY1UXFPWlhYeW4teHJWdHc0MWVSQlpackxqMmtaZzRDVTY1LUxaX0JtTW9pQXdlS3BuaHps?oc=5",
+   "date": "Wed, 16 Dec 2026 03:26:00 GMT",
+   "source": "TradingView"
   },
   {
    "id": "CBMilAFBVV95cUxOUWlvX01YYlZfZWRyXzB4OXFCLS1oSFBnRFVuX2YwU1lCeXZCa2R5bHdORGtrOXd6TU16eXhGV2ZJd0xHRWVoYlZHT01kVXdDU254MkpMMUZqOE40OU1oOEhibUxnai1LNDRZeGVaV1czdXBBclZ1VDFHeVRNVHlOQVoydndNbjNkYVN3VFFMYU1EelpW",
@@ -272,13 +248,13 @@
  "announcements": [],
  "reports": [],
  "data_flags": [
-  "AI call failed: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=75) — questions 1-3, unit costs and verdict missing",
   "Cash-flow statement missing",
   "Cash-flow uses not available",
   "DCF not computable (FCF/shares/WACC missing)",
   "EV/FCF n/a (free cash flow negative, near zero or missing)",
   "Historical P/E not computable",
   "Net Debt/EBITDA not computable from available data",
+  "Not enough price history",
   "Only 1 years of statements available (Yahoo gives ~4); 5-year view not verifiable",
   "Promoter pledge not verified",
   "Promoter shareholding not verified from an NSE shareholding-pattern source",

@@ -1,6 +1,6 @@
 {
  "symbol": "MOTILALOFS",
- "updated": "2026-12-16T21:58+05:30",
+ "updated": "2026-12-17T00:06+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Motilal Oswal Financial Services Limited",
@@ -200,18 +200,18 @@
   }
  },
  "technicals": {
-  "close": 1257.1,
-  "rsi14": 58.8,
-  "macd": 44.05,
-  "macd_signal": 46.32,
-  "macd_histogram": -2.27,
+  "close": NaN,
+  "rsi14": 72.2,
+  "macd": 48.09,
+  "macd_signal": 47.13,
+  "macd_histogram": 0.96,
   "atr": 41.3,
-  "dma50": 1128.94,
-  "dma200": 936.42,
+  "dma50": NaN,
+  "dma200": NaN,
   "high_52w": 1330.0,
-  "pct_from_52w_high": -5.5,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 0.68,
-  "trend": "up",
+  "trend": "sideways",
   "darvas": {
    "status": "fresh breakout",
    "top": 1277.8,
@@ -224,23 +224,16 @@
     "bars_ago": 5
    }
   },
-  "breakout_zones": [
-   1277.8,
-   1330.0
-  ],
-  "support_zones": [
-   1200.7,
-   1128.94,
-   993.2
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
-   "setup": "ready",
-   "note": "Fresh Darvas breakout — buy near box top, not chasing >3% above",
+   "setup": "wait",
+   "note": "Trigger nan% away",
    "entry": 1284.19,
    "stop": 1201.59,
    "target": 1449.39,
    "risk_pct": 6.4,
-   "next_resistance": 1330.0
+   "next_resistance": null
   },
   "chart": [
    {
@@ -1241,7 +1234,7 @@
    },
    {
     "d": "2026-12-16",
-    "c": 1257.1
+    "c": NaN
    }
   ]
  },

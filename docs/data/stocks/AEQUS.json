@@ -1,6 +1,6 @@
 {
  "symbol": "AEQUS",
- "updated": "2026-12-16T21:58+05:30",
+ "updated": "2026-12-17T00:06+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
@@ -215,16 +215,16 @@
   }
  },
  "technicals": {
-  "close": 219.48,
-  "rsi14": 41.4,
-  "macd": -2.78,
-  "macd_signal": -1.83,
-  "macd_histogram": -0.95,
+  "close": NaN,
+  "rsi14": 43.6,
+  "macd": -2.25,
+  "macd_signal": -1.73,
+  "macd_histogram": -0.52,
   "atr": 8.79,
-  "dma50": 237.65,
-  "dma200": 211.21,
+  "dma50": NaN,
+  "dma200": NaN,
   "high_52w": 294.7,
-  "pct_from_52w_high": -25.5,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 0.26,
   "trend": "sideways",
   "darvas": {
@@ -239,24 +239,11 @@
     "bars_ago": 41
    }
   },
-  "breakout_zones": [
-   223.47,
-   246.0,
-   256.2
-  ],
-  "support_zones": [
-   214.74,
-   211.21,
-   196.5
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
    "setup": "wait",
-   "note": "Trigger 1.8% away",
-   "entry": 224.59,
-   "stop": 207.01,
-   "target": 259.75,
-   "risk_pct": 7.8,
-   "next_resistance": 246.0
+   "note": ""
   },
   "chart": [
    {
@@ -1257,7 +1244,7 @@
    },
    {
     "d": "2026-12-16",
-    "c": 219.48
+    "c": NaN
    }
   ]
  },

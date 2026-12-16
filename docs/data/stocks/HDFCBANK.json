@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-16T21:58+05:30",
+ "updated": "2026-12-17T00:08+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -208,18 +208,18 @@
   }
  },
  "technicals": {
-  "close": 879.0,
-  "rsi14": 67.8,
-  "macd": 25.47,
-  "macd_signal": 28.48,
-  "macd_histogram": -3.01,
+  "close": NaN,
+  "rsi14": 66.5,
+  "macd": 26.03,
+  "macd_signal": 28.59,
+  "macd_histogram": -2.56,
   "atr": 15.5,
-  "dma50": 780.85,
-  "dma200": 773.91,
+  "dma50": NaN,
+  "dma200": NaN,
   "high_52w": 1006.4,
-  "pct_from_52w_high": -12.7,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 0.55,
-  "trend": "up",
+  "trend": "sideways",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -232,22 +232,11 @@
     "bars_ago": 35
    }
   },
-  "breakout_zones": [
-   994.0
-  ],
-  "support_zones": [
-   846.0,
-   773.91,
-   762.25
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
    "setup": "wait",
-   "note": "Trigger 13.1% away",
-   "entry": 998.97,
-   "stop": 967.98,
-   "target": 1060.95,
-   "risk_pct": 3.1,
-   "next_resistance": null
+   "note": ""
   },
   "chart": [
    {
@@ -1248,7 +1237,7 @@
    },
    {
     "d": "2026-12-16",
-    "c": 879.0
+    "c": NaN
    }
   ]
  },
@@ -1326,6 +1315,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMixgFBVV95cUxOeFVyUXd3dkJSbnZyalN6cGt0ck1ud1JiWHA2QlBlb0FHaTdONkhfUHVtQno3UU9TUDVaamszM0h5QWpMeXQ1TjN1eEZsQmo0WW13amJnTVA1UlRqM3V6OFFneFc0aVJRWWVPNWE2YWotejVTZWFmWUctZmFaSlBxOU5LRm44am8xTVI5WWh2S3hJMFdtdk5aRlVfSGx4am9Ja3RLUFBSSWUwaXRzRWhuOWlMZlFkTjNjaXUyNnpCNS1FM0RNRFHSAcsBQVVfeXFMT0dHU0dCTGdMLU5xQU45d056b3p0M2M2dU5FUWo1bnowdUZkdW8tVGxDZHRuZUpIVi04TG5kZkdkNUxYajhaUEFOV0JsU1U3TjFTZkdPMFJOZU9SOXplbDFxemR3YVNIQXNKMGtMS2VaWTVxRkpQZXFldXNUS1NDeEppU2s0XzJUUlo0VWFhaHliU0lJWW5uQ0tGSFJwd1pMU3FNS2YzVW1fMTBiajdGbDdVYnVZeUxIRzQ5ZS11WmR2RWJGVzFsd05wZmM",
+   "title": "Is HDFC Bank (NSEI:HDFCBANK) Fully Priced After a 23% Jump? - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeFVyUXd3dkJSbnZyalN6cGt0ck1ud1JiWHA2QlBlb0FHaTdONkhfUHVtQno3UU9TUDVaamszM0h5QWpMeXQ1TjN1eEZsQmo0WW13amJnTVA1UlRqM3V6OFFneFc0aVJRWWVPNWE2YWotejVTZWFmWUctZmFaSlBxOU5LRm44am8xTVI5WWh2S3hJMFdtdk5aRlVfSGx4am9Ja3RLUFBSSWUwaXRzRWhuOWlMZlFkTjNjaXUyNnpCNS1FM0RNRFHSAcsBQVVfeXFMT0dHU0dCTGdMLU5xQU45d056b3p0M2M2dU5FUWo1bnowdUZkdW8tVGxDZHRuZUpIVi04TG5kZkdkNUxYajhaUEFOV0JsU1U3TjFTZkdPMFJOZU9SOXplbDFxemR3YVNIQXNKMGtMS2VaWTVxRkpQZXFldXNUS1NDeEppU2s0XzJUUlo0VWFhaHliU0lJWW5uQ0tGSFJwd1pMU3FNS2YzVW1fMTBiajdGbDdVYnVZeUxIRzQ5ZS11WmR2RWJGVzFsd05wZmM?oc=5",
+   "date": "Thu, 26 Nov 2026 08:00:00 GMT",
+   "source": "Simply Wall St"
+  },
   {
    "id": "CBMiW0FVX3lxTE92ODBqenF6TWh5YVliRVRGZzVDSVZLMXB4Q2hzMUlqbWtqdi1MenQtaFgtek5iWTBySkhzajNCa19GRkFseGttdmlEQVZ1dm5yb2pOb3J2TkpVWkE",
    "title": "HDFC Bank Limited (HDFCBANK.BO) Stock Price, News, Quote & History - Yahoo! Finance Canada",

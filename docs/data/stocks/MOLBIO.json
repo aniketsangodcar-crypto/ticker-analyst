@@ -1,6 +1,6 @@
 {
  "symbol": "MOLBIO",
- "updated": "2026-12-16T21:58+05:30",
+ "updated": "2026-12-17T00:06+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Molbio Diagnostics Limited",
@@ -225,16 +225,16 @@
   }
  },
  "technicals": {
-  "close": 1440.2,
-  "rsi14": 50.8,
-  "macd": 11.2,
-  "macd_signal": 17.06,
-  "macd_histogram": -5.86,
+  "close": NaN,
+  "rsi14": 47.7,
+  "macd": 12.96,
+  "macd_signal": 17.41,
+  "macd_histogram": -4.45,
   "atr": 62.87,
-  "dma50": 1421.11,
+  "dma50": NaN,
   "dma200": null,
   "high_52w": 1686.8,
-  "pct_from_52w_high": -14.6,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 0.23,
   "trend": "sideways",
   "darvas": {
@@ -244,23 +244,16 @@
    "days_in_box": 33,
    "last_break": null
   },
-  "breakout_zones": [
-   1580.0,
-   1673.7
-  ],
-  "support_zones": [
-   1421.11,
-   1386.7,
-   1228.5
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
    "setup": "wait",
-   "note": "Trigger 16.2% away",
+   "note": "Trigger nan% away",
    "entry": 1682.07,
    "stop": 1556.33,
    "target": 1933.55,
    "risk_pct": 7.5,
-   "next_resistance": 1673.699951171875
+   "next_resistance": null
   },
   "chart": [
    {
@@ -593,7 +586,7 @@
    },
    {
     "d": "2026-12-16",
-    "c": 1440.2
+    "c": NaN
    }
   ]
  },
@@ -672,6 +665,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMijgFBVV95cUxQcnFhSVNCMUplQjM0VFlCRUpra05YVDR6Z0dwTDZTVFIwY3hGRVV2amNfVEVWVzdra0I0UUpld0FPVnliR2lpVFJVd2diLV9vZzdqTU5YbW9DRTJadTVnTUZHUFA0UlhfS1F6X0FOdl9VXzhOZUR2TVdkVzgzSFJRcE5EcFJRcDJYaGdRY1Fn",
+   "title": "Molbio Diagnostics Balance Sheets, Financial Statements - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcnFhSVNCMUplQjM0VFlCRUpra05YVDR6Z0dwTDZTVFIwY3hGRVV2amNfVEVWVzdra0I0UUpld0FPVnliR2lpVFJVd2diLV9vZzdqTU5YbW9DRTJadTVnTUZHUFA0UlhfS1F6X0FOdl9VXzhOZUR2TVdkVzgzSFJRcE5EcFJRcDJYaGdRY1Fn?oc=5",
+   "date": "Wed, 16 Dec 2026 15:57:51 GMT",
+   "source": "The Economic Times"
+  },
   {
    "id": "CBMi_AFBVV95cUxOMGpLcEZobDUtS3ZNd2pqZzhkQU1TZ1ltTUhZbklCVVJDVVJ4cDNKeDlYdFR5bzdYNDlpaVB0ajNRWk1kTVFoQnoyeUhyMmV0dEJHZzRQZ01lcTdILUZzYmxRNUtWVDk1cHpqUjUtMTV1NFRtWlFzSTJ3dmJTa3RNckJCNWNzMDBVakhlTTZZaGpYWjFtSFA2OGlNZjVnYUE1ZzZBMGtTWUVzQ3pPbTVvLW5nVDhLeTFNbEhSSFNNaXFLLXlFVFFZSUtWYkQ3SlVHaUxYbkJheHBmd3FFMVB0Vk5peXhKbzVHZHZHdTBaZG5ib3pWSGppc1RtQXrSAYICQVVfeXFMT2hROE5zbkNnNC1PWkRLVV9YVnpjTm9LUFNGYTRKSEpnbWhGSkxyTzdhdGVWY25nTVc5UElJNlJVU0NJRnhXZmRaM2stZ0tjVHJ0ZTJObG9ISUU0QTZOdkZIRlNxSUpYbENYQkl6RlkyRFJsaTgxQS1kVFFVS0JRbW1IU2lucjRYRFZTOTJrOHVZVThUS19aQUtkVVNxQXdsY3NVSnYyMHhteXRYTFdDUkQ5NGo0T3oxMFkwb2I1Q05BTGxJQjR6NHh0NENPc0pCSFlGMVpuN0RUeVNLVXdkZE9qTFJJTHZDV2RLSmlidlhHNzhvcUtYR1VvMFo4VmsyWnl3",
    "title": "Motilal Oswal initiates coverage on Molbio Diagnostics stock with Buy, sees 21% upside. Here's why - The Economic Times",

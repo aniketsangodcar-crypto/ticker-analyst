@@ -1,6 +1,6 @@
 {
  "symbol": "MOTILALOFS",
- "updated": "2026-12-15T16:37+05:30",
+ "updated": "2026-12-16T07:13+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Motilal Oswal Financial Services Limited",
@@ -200,18 +200,18 @@
   }
  },
  "technicals": {
-  "close": 1304.8,
-  "rsi14": 72.2,
-  "macd": 48.09,
-  "macd_signal": 46.89,
-  "macd_histogram": 1.2,
+  "close": NaN,
+  "rsi14": 73.7,
+  "macd": 47.68,
+  "macd_signal": 46.81,
+  "macd_histogram": 0.87,
   "atr": 40.68,
-  "dma50": 1123.6,
-  "dma200": 933.98,
+  "dma50": NaN,
+  "dma200": NaN,
   "high_52w": 1330.0,
-  "pct_from_52w_high": -1.9,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 1.06,
-  "trend": "up",
+  "trend": "sideways",
   "darvas": {
    "status": "fresh breakout",
    "top": 1277.8,
@@ -224,21 +224,15 @@
     "bars_ago": 4
    }
   },
-  "breakout_zones": [
-   1330.0
-  ],
-  "support_zones": [
-   1200.7,
-   1123.6,
-   993.2
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
-   "setup": "ready",
-   "note": "Fresh Darvas breakout — buy near box top, not chasing >3% above",
-   "entry": 1304.8,
-   "stop": 1223.44,
-   "target": 1467.52,
-   "risk_pct": 6.2,
+   "setup": "wait",
+   "note": "Trigger nan% away",
+   "entry": 1284.19,
+   "stop": 1202.83,
+   "target": 1446.91,
+   "risk_pct": 6.3,
    "next_resistance": null
   },
   "chart": [
@@ -1240,7 +1234,7 @@
    },
    {
     "d": "2026-12-15",
-    "c": 1304.8
+    "c": NaN
    }
   ]
  },
@@ -1323,7 +1317,15 @@
   "sell_cr": 0.0,
   "days": 90
  },
- "news": [],
+ "news": [
+  {
+   "id": "CBMiXkFVX3lxTE1MLWZ4MkZOaG83ZldBMjAwczZmX280MGNqNTBabGR5dzdVQjVGSGdQbHM0RHhMYmJpRkJ3YldlZFNNX1lZWlc5cjhxSDV4WWZ2Zm9aeTAydnEwU1gxaFE",
+   "title": "Motilal Oswal Financial Services Limited (MOTILALOFS.NS) stock price, news, quote and history - Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MLWZ4MkZOaG83ZldBMjAwczZmX280MGNqNTBabGR5dzdVQjVGSGdQbHM0RHhMYmJpRkJ3YldlZFNNX1lZWlc5cjhxSDV4WWZ2Zm9aeTAydnEwU1gxaFE?oc=5",
+   "date": "Thu, 14 Dec 2017 17:04:47 GMT",
+   "source": "Yahoo Finance UK"
+  }
+ ],
  "announcements": [
   {
    "id": "106883970",

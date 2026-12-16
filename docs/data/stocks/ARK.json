@@ -1,6 +1,6 @@
 {
  "symbol": "ARK",
- "updated": "2026-12-15T16:44+05:30",
+ "updated": "2026-12-16T07:14+05:30",
  "added": "2026-12-15",
  "info": {
   "name": "ARK",
@@ -176,7 +176,64 @@
   "sell_cr": 0.0,
   "days": 90
  },
- "news": [],
+ "news": [
+  {
+   "id": "CBMiwAFBVV95cUxNaEo1SHZhNTFvNHk1dWEtaGhWRUZPa05EYmx4bE5hUHJ6SkhpYk9BeG9ncjJYNW8tdkpGUks1MmFmdDkxRHZfaTMtYWt2SEh6c3o2d202eGRJenpyNXo0NVdKQXA0QnBwY1Nmc3pDTmw4VkFHRGxiS1l5RHhoZWRjTjBKWlphM2t3M0xaQzVZWUFmbVhSUGZib2VWOXpNY28yTjVzUTRmTEd0ZFo5YTVHVWJ4NjlvOHZmelctZWVWQzQ",
+   "title": "Cathie Wood’s ARK sells Nvidia stock, buys Absci and Circle Internet - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaEo1SHZhNTFvNHk1dWEtaGhWRUZPa05EYmx4bE5hUHJ6SkhpYk9BeG9ncjJYNW8tdkpGUks1MmFmdDkxRHZfaTMtYWt2SEh6c3o2d202eGRJenpyNXo0NVdKQXA0QnBwY1Nmc3pDTmw4VkFHRGxiS1l5RHhoZWRjTjBKWlphM2t3M0xaQzVZWUFmbVhSUGZib2VWOXpNY28yTjVzUTRmTEd0ZFo5YTVHVWJ4NjlvOHZmelctZWVWQzQ?oc=5",
+   "date": "Wed, 16 Dec 2026 01:09:50 GMT",
+   "source": "Investing.com"
+  },
+  {
+   "id": "CBMi7wFBVV95cUxNSF9iWnJVUU1yOGUtTVFOYlhLdGhIaXlFcU5pSV9aSnQtNndCYWRFQUlDYXhiWkQ1SzU3d3RwTkZ5SERHMG53QzBJNDdPbkVtUmVhQTlNYlE0cjFLRmNWZTVUXzk3UkdXOHZyb0JGZU5OYUJyMDRFZzdBUHZxVmFVVW9neUpvaHdUN0pCeWxNdDFMUkVDbU5PWFB2bDQyWGtZeTNrRVZSeTlqcVFzYk52eTdVaTVDUmRZYy1xSHVWUDBkRkpPUFVQRllLU0xUdlpkMDdDdktyQWZDX1FNTlhCMU83OXVOVTd2dHFmWHNmMA",
+   "title": "Cathie Wood's Ark Invest Sells Nvidia Shares Three Times This Month, Totaling About $11.7 Million - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSF9iWnJVUU1yOGUtTVFOYlhLdGhIaXlFcU5pSV9aSnQtNndCYWRFQUlDYXhiWkQ1SzU3d3RwTkZ5SERHMG53QzBJNDdPbkVtUmVhQTlNYlE0cjFLRmNWZTVUXzk3UkdXOHZyb0JGZU5OYUJyMDRFZzdBUHZxVmFVVW9neUpvaHdUN0pCeWxNdDFMUkVDbU5PWFB2bDQyWGtZeTNrRVZSeTlqcVFzYk52eTdVaTVDUmRZYy1xSHVWUDBkRkpPUFVQRllLU0xUdlpkMDdDdktyQWZDX1FNTlhCMU83OXVOVTd2dHFmWHNmMA?oc=5",
+   "date": "Tue, 15 Dec 2026 05:08:00 GMT",
+   "source": "TradingView"
+  },
+  {
+   "id": "CBMiWEFVX3lxTFBGVi1WeG9pMF9KZ3ltZW1Na2pFWVFzc0VwLXd2NFpkVlAwbUNPYThNOERNWDlDMlBrTGhZUFVFYjdOci1jb25jaTlyZklXZjlRd3VGVlp4V0Y",
+   "title": "Ark Invest Buys $145.9 Million of Anthropic Shares, Trims Crypto ETFs - TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGVi1WeG9pMF9KZ3ltZW1Na2pFWVFzc0VwLXd2NFpkVlAwbUNPYThNOERNWDlDMlBrTGhZUFVFYjdOci1jb25jaTlyZklXZjlRd3VGVlp4V0Y?oc=5",
+   "date": "Tue, 15 Dec 2026 11:05:17 GMT",
+   "source": "TOKENPOST"
+  },
+  {
+   "id": "CBMi_wFBVV95cUxOQV9Uc09MdFBLekl1aUxNcnd3M0tvX09INjNzR3o2ZmpvRGZYZzhvTjNwMk1EVFlZeEZsVmJJenl0dmZNa2xWekJ0TUZJNFpFclFGdThmZ3I5Zmljd1N0elpfTndnVVd5MEJhaEpmWjhZTk5DaGV1TkRmRll1NDhadXBGRHFmdzNud0tqdG8tV0VBa2d0LXFLdWJJbGljTGotNHNUdWRoV1FvRUNIeUd5NUxwNXdWYkYtSHZCWXFpeXdkd0Y5X1VRNFlVb1UxZkU0a1Y2SHVBblh6UWJqSjhySmFMVXV0Zi1ncG51MWo5VEpFakxfX2ZoUDQ2TU4wYUE",
+   "title": "Cathie Wood's ARK Added 42,000 Rocket Lab Shares This Month. Today the Stock Is Climbing 6% a Day After a $591 Million Viasat Order - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQV9Uc09MdFBLekl1aUxNcnd3M0tvX09INjNzR3o2ZmpvRGZYZzhvTjNwMk1EVFlZeEZsVmJJenl0dmZNa2xWekJ0TUZJNFpFclFGdThmZ3I5Zmljd1N0elpfTndnVVd5MEJhaEpmWjhZTk5DaGV1TkRmRll1NDhadXBGRHFmdzNud0tqdG8tV0VBa2d0LXFLdWJJbGljTGotNHNUdWRoV1FvRUNIeUd5NUxwNXdWYkYtSHZCWXFpeXdkd0Y5X1VRNFlVb1UxZkU0a1Y2SHVBblh6UWJqSjhySmFMVXV0Zi1ncG51MWo5VEpFakxfX2ZoUDQ2TU4wYUE?oc=5",
+   "date": "Tue, 15 Dec 2026 16:53:00 GMT",
+   "source": "24/7 Wall St."
+  },
+  {
+   "id": "CBMiigFBVV95cUxPZXdQa3NWalp5cXZmNUxmVl9CaERIYWlPVTgtMzYya0s3TTVDUUlMMXk4MzRZUjV2YjFhWWxmeWpjaXZ3Q1I2eTdNSi1EYmI0WENaWGx0d1pNNVl1RURqM1dGMGowdk1DUGpEc2hOSnBiaXpkV0JycjVMUFM5VW80SVlGckN5X3dzZFE",
+   "title": "What ARK Sees In X-Energy, Nuclear Reactor Startup With An Amazon Deal - Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZXdQa3NWalp5cXZmNUxmVl9CaERIYWlPVTgtMzYya0s3TTVDUUlMMXk4MzRZUjV2YjFhWWxmeWpjaXZ3Q1I2eTdNSi1EYmI0WENaWGx0d1pNNVl1RURqM1dGMGowdk1DUGpEc2hOSnBiaXpkV0JycjVMUFM5VW80SVlGckN5X3dzZFE?oc=5",
+   "date": "Mon, 14 Dec 2026 21:28:00 GMT",
+   "source": "Investor's Business Daily"
+  },
+  {
+   "id": "CBMidkFVX3lxTFA2ZDFPcHJzUTk2enM5WTRCaENkSU1WVXNObmNjMW5RMHZIRTI4S01lcG1VLUo1OVhTWnF3WTBoeG9QQ0txNzRiNXo2NG9fVmNLOERJVnFJZFZvUDRoMHFIYjk1ZmV6UUJpZGg1TG1aczZFS2FMTUE",
+   "title": "ARK Invest Sells Nvidia for Second Week, Adds $13.2M in CRISPR Shares - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2ZDFPcHJzUTk2enM5WTRCaENkSU1WVXNObmNjMW5RMHZIRTI4S01lcG1VLUo1OVhTWnF3WTBoeG9QQ0txNzRiNXo2NG9fVmNLOERJVnFJZFZvUDRoMHFIYjk1ZmV6UUJpZGg1TG1aczZFS2FMTUE?oc=5",
+   "date": "Tue, 15 Dec 2026 04:05:00 GMT",
+   "source": "BigGo Finance"
+  },
+  {
+   "id": "CBMiqAFBVV95cUxOM1JQSzlwV2x6aGhyNE9FWUlkcUhTZXF4SE1IcWFPMjZIbWwxUEZiVWwyLXFLemFNdzVJNm5pMV9yYTlwVDFWcVZKblRickVNQ3pRYldZcTh0T0dzb2htTkJGLWFtRXVCRUo4b0gzbFFBd3VFOFV2TWgtTFM0cFVsdjhyNGNHSWZ1M3owdTRDc09VcUJnaEhKZG12Ymc2UFRzNmNhVVFJNnU",
+   "title": "Cathie Wood's ARK added to these small-cap positions in the third quarter. - Oninvest",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM1JQSzlwV2x6aGhyNE9FWUlkcUhTZXF4SE1IcWFPMjZIbWwxUEZiVWwyLXFLemFNdzVJNm5pMV9yYTlwVDFWcVZKblRickVNQ3pRYldZcTh0T0dzb2htTkJGLWFtRXVCRUo4b0gzbFFBd3VFOFV2TWgtTFM0cFVsdjhyNGNHSWZ1M3owdTRDc09VcUJnaEhKZG12Ymc2UFRzNmNhVVFJNnU?oc=5",
+   "date": "Mon, 14 Dec 2026 10:29:54 GMT",
+   "source": "Oninvest"
+  },
+  {
+   "id": "CBMilAFBVV95cUxOUWlvX01YYlZfZWRyXzB4OXFCLS1oSFBnRFVuX2YwU1lCeXZCa2R5bHdORGtrOXd6TU16eXhGV2ZJd0xHRWVoYlZHT01kVXdDU254MkpMMUZqOE40OU1oOEhibUxnai1LNDRZeGVaV1czdXBBclZ1VDFHeVRNVHlOQVoydndNbjNkYVN3VFFMYU1EelpW",
+   "title": "Cathie Wood’s ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWlvX01YYlZfZWRyXzB4OXFCLS1oSFBnRFVuX2YwU1lCeXZCa2R5bHdORGtrOXd6TU16eXhGV2ZJd0xHRWVoYlZHT01kVXdDU254MkpMMUZqOE40OU1oOEhibUxnai1LNDRZeGVaV1czdXBBclZ1VDFHeVRNVHlOQVoydndNbjNkYVN3VFFMYU1EelpW?oc=5",
+   "date": "Mon, 14 Dec 2026 19:57:06 GMT",
+   "source": "Yahoo Finance"
+  }
+ ],
  "announcements": [],
  "reports": [],
  "data_flags": [

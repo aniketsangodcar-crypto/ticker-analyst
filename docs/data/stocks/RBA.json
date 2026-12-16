@@ -1,6 +1,6 @@
 {
  "symbol": "RBA",
- "updated": "2026-12-15T16:42+05:30",
+ "updated": "2026-12-16T07:14+05:30",
  "added": "2026-12-14",
  "info": {
   "name": "Restaurant Brands Asia Limited",
@@ -223,18 +223,18 @@
   }
  },
  "technicals": {
-  "close": 95.96,
-  "rsi14": 58.0,
-  "macd": 1.63,
-  "macd_signal": 0.85,
-  "macd_histogram": 0.78,
+  "close": NaN,
+  "rsi14": 62.3,
+  "macd": 1.57,
+  "macd_signal": 0.84,
+  "macd_histogram": 0.73,
   "atr": 3.26,
-  "dma50": 91.33,
-  "dma200": 79.07,
+  "dma50": NaN,
+  "dma200": NaN,
   "high_52w": 111.15,
-  "pct_from_52w_high": -13.7,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 1.11,
-  "trend": "up",
+  "trend": "sideways",
   "darvas": {
    "status": "in box",
    "top": 101.0,
@@ -247,24 +247,16 @@
     "bars_ago": 58
    }
   },
-  "breakout_zones": [
-   97.0,
-   101.0,
-   111.15
-  ],
-  "support_zones": [
-   91.33,
-   89.5,
-   85.5
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
    "setup": "wait",
-   "note": "Trigger 5.3% away",
+   "note": "Trigger nan% away",
    "entry": 101.5,
    "stop": 94.98,
    "target": 114.54,
    "risk_pct": 6.4,
-   "next_resistance": 101.0
+   "next_resistance": null
   },
   "chart": [
    {
@@ -1265,7 +1257,7 @@
    },
    {
     "d": "2026-12-15",
-    "c": 95.96
+    "c": NaN
    }
   ]
  },
@@ -1358,6 +1350,20 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMixAFBVV95cUxPdkxDMW1kdXJEVXQ1M0h2cHh1Si1MTjVqd2V3cWFTWVNkVlN1MHVtb2pNNHZPMWZndmFKRDJacWM0b0tmcmFTTUhEbjlCQXFKX0g0a1FHX1N3d1NqTk1yMXRpNXRkR29IY0oyREt3cTRMb1ZVT1FTNnhlQlZXM0U2RWk4VXpZVHN5dzVacmJ6R0dYWVkwTjZPMjY0N3hnYmtnQjZXcnlaUkY1MERrMTBFekY2dkRQSjN2eFo3dl9ENy1tSHJw",
+   "title": "Australia's central bank sells nearly half of its gold reserves - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdkxDMW1kdXJEVXQ1M0h2cHh1Si1MTjVqd2V3cWFTWVNkVlN1MHVtb2pNNHZPMWZndmFKRDJacWM0b0tmcmFTTUhEbjlCQXFKX0g0a1FHX1N3d1NqTk1yMXRpNXRkR29IY0oyREt3cTRMb1ZVT1FTNnhlQlZXM0U2RWk4VXpZVHN5dzVacmJ6R0dYWVkwTjZPMjY0N3hnYmtnQjZXcnlaUkY1MERrMTBFekY2dkRQSjN2eFo3dl9ENy1tSHJw?oc=5",
+   "date": "Tue, 15 Dec 2026 11:24:49 GMT",
+   "source": "TradingView"
+  },
+  {
+   "id": "CBMiogFBVV95cUxQUVVhaF9hYnRidDh3Y18taW9FR0RacU85U1VEaGdqTEhzMkV0YUczMGpRNkI0WE5scUdTNUtQWk5Ud1ZZTmdFMjVGUDBMLVYtd09rd2dYRXQ0MHE1LTl4Q1V6LUNhdl8yVzNsNWZxTmFKMHlsTndrVTJlMWhMcndDbnZ2U3gyczd4a2VXcTNWbWNuNGFpRUs5S0ZneXNEd1RoMFE",
+   "title": "Why did the RBA sell its gold? About 36 tonnes, nearly half, to make Australia's reserves safer - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVVhaF9hYnRidDh3Y18taW9FR0RacU85U1VEaGdqTEhzMkV0YUczMGpRNkI0WE5scUdTNUtQWk5Ud1ZZTmdFMjVGUDBMLVYtd09rd2dYRXQ0MHE1LTl4Q1V6LUNhdl8yVzNsNWZxTmFKMHlsTndrVTJlMWhMcndDbnZ2U3gyczd4a2VXcTNWbWNuNGFpRUs5S0ZneXNEd1RoMFE?oc=5",
+   "date": "Tue, 15 Dec 2026 03:33:36 GMT",
+   "source": "Nacionale"
+  },
   {
    "id": "CBMiakFVX3lxTE1ieW5URXo1R25BTFpNQ1UxZmI2NHpTSi1Ja0ljd1FCckJRbjJLVEo5RUZyZWlyTmFfYWNCOFpURldPUl9tZkJhMlZOS1R5b3BFMXdRZWFhWWVaVTY2OEJsYTQzU3NKMDdjM2c",
    "title": "Speech Managing Australia’s Official Reserve Assets - Reserve Bank of Australia",

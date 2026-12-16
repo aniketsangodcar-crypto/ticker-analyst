@@ -1,6 +1,6 @@
 {
  "symbol": "AEQUS",
- "updated": "2026-12-15T16:35+05:30",
+ "updated": "2026-12-16T07:13+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
@@ -215,16 +215,16 @@
   }
  },
  "technicals": {
-  "close": 222.79,
-  "rsi14": 43.6,
-  "macd": -2.25,
-  "macd_signal": -1.6,
-  "macd_histogram": -0.65,
+  "close": NaN,
+  "rsi14": 40.1,
+  "macd": -1.86,
+  "macd_signal": -1.52,
+  "macd_histogram": -0.34,
   "atr": 8.95,
-  "dma50": 238.76,
-  "dma200": 210.84,
+  "dma50": NaN,
+  "dma200": NaN,
   "high_52w": 294.7,
-  "pct_from_52w_high": -24.4,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 0.79,
   "trend": "sideways",
   "darvas": {
@@ -239,24 +239,11 @@
     "bars_ago": 40
    }
   },
-  "breakout_zones": [
-   223.47,
-   246.0,
-   256.2
-  ],
-  "support_zones": [
-   214.74,
-   210.84,
-   196.5
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
    "setup": "wait",
-   "note": "Trigger 0.3% away",
-   "entry": 224.59,
-   "stop": 206.7,
-   "target": 260.37,
-   "risk_pct": 8.0,
-   "next_resistance": 246.0
+   "note": ""
   },
   "chart": [
    {
@@ -1257,7 +1244,7 @@
    },
    {
     "d": "2026-12-15",
-    "c": 222.79
+    "c": NaN
    }
   ]
  },
@@ -1346,6 +1333,62 @@
  },
  "news": [
   {
+   "id": "CBMivAFBVV95cUxNVC1uWVNjR19QUTh4cklxWktZSXJ4MkJHTmpZNnNqMmZ6SWczTE5URkhBc1hIU3EzOHVEYUJjZW94V0M1TEJsWFJid0dsR3VkZks5bU92anNQMnotcDU0UkkxTFlXWjZyX2NQcjl2VlNqUXV4Um9QVFZSUnpjOTBOTU56OEJvWWc3WGt4YUdjMlQxVVB6ZnZDaFdqdmpuaGIyVFoxU0J5UlBzSGhGVXAwYlJValhSMUI0V3Judg",
+   "title": "AmanSA Investments cuts stake in Aequs to 5.35% after selling 934,000 shares - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVC1uWVNjR19QUTh4cklxWktZSXJ4MkJHTmpZNnNqMmZ6SWczTE5URkhBc1hIU3EzOHVEYUJjZW94V0M1TEJsWFJid0dsR3VkZks5bU92anNQMnotcDU0UkkxTFlXWjZyX2NQcjl2VlNqUXV4Um9QVFZSUnpjOTBOTU56OEJvWWc3WGt4YUdjMlQxVVB6ZnZDaFdqdmpuaGIyVFoxU0J5UlBzSGhGVXAwYlJValhSMUI0V3Judg?oc=5",
+   "date": "Tue, 15 Dec 2026 04:17:53 GMT",
+   "source": "scanx.trade"
+  },
+  {
+   "id": "CBMijwFBVV95cUxOVGxac2VNWlpEblZfdXFOX1dZVVQ0d29tNWlBSFhNN0tBbVNqck43UlotUVVOdVlYXzFuV0l2SUYtWDQ2ZmJzRnBnT3ZfRFFFNFotNjhNQVFEZ01HQmxjZnhaWmxObVhMQTZzMFhQeWRqYms0QjhDdnZaMXpEdEVYWkFuOEZEUkF3eWRrTUlmVQ",
+   "title": "Aequs Share Price Decline Despite New Long-Term Safran Deals For Airbus And Boeing Components - Kotak Neo",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVGxac2VNWlpEblZfdXFOX1dZVVQ0d29tNWlBSFhNN0tBbVNqck43UlotUVVOdVlYXzFuV0l2SUYtWDQ2ZmJzRnBnT3ZfRFFFNFotNjhNQVFEZ01HQmxjZnhaWmxObVhMQTZzMFhQeWRqYms0QjhDdnZaMXpEdEVYWkFuOEZEUkF3eWRrTUlmVQ?oc=5",
+   "date": "Tue, 13 Oct 2026 07:00:00 GMT",
+   "source": "Kotak Neo"
+  },
+  {
+   "id": "CBMi-AFBVV95cUxQR0FpLUtKLXJNaVJhVHdiakRBamR3MWs5MFBvYXdKMHJsekN3ejBnNUlqVWlGRGFRejNNbU9NNTMtR2txN3dRV1JFMDE5SU91WFBhMTY5cThsMWpSZnZuX1lVRVZ6a0RuRXdwa2lLdWE1R20zVkNqR29ZMEJfYWhmOTRUVGNTOTF5V215RXpwQ1kxSkRzWGpTcDZ2WjVLajE1VDgtMnRuRnN3MzdGa2xja0lxTThvM20zQ0pNd1lLMllnbk1BZVVsQ1NCTFg4UXlpVVp3Qm85SDQ0LTJzYWt2NW1KdVNxVWJWTzhlNXpBSGFkQ28zREx4ZtIB_gFBVV95cUxQbWFxVFV0dlFCOWhGSkg0emJKUUM0MEUzNTlMbER2ODlDMnRvQmlpMFFZMFZGRkJ4VF9xU1BhZGZmYXhEUHA4b05iVWlnNVhOck5Scm9mbEZiVC16SFBiMkZBYl9ERTNMLUltTU9nM2pwMHcyNjBTMXg2MTFKMUNZRzJtNnRaWXV3ZkI4TlZnOWJSMC03TlI4RUxBSUI4amNJRU5PeEFOcDVFVlRQd2JvVDgwRGJoalBpSVRTMFl6MEpjb3NZYTBURUpFM3hwMnRHeGxGN0huQXdIMEp1ZjM5MXF3TmZuZVM3V2VybUJiUUpYY2Y1NWVnRm90QWdadw",
+   "title": "Buzzing Stocks: Aequs shares plunge 12% as Q2 losses widen; Sigma Advanced Systems gains 5% on order win - Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQR0FpLUtKLXJNaVJhVHdiakRBamR3MWs5MFBvYXdKMHJsekN3ejBnNUlqVWlGRGFRejNNbU9NNTMtR2txN3dRV1JFMDE5SU91WFBhMTY5cThsMWpSZnZuX1lVRVZ6a0RuRXdwa2lLdWE1R20zVkNqR29ZMEJfYWhmOTRUVGNTOTF5V215RXpwQ1kxSkRzWGpTcDZ2WjVLajE1VDgtMnRuRnN3MzdGa2xja0lxTThvM20zQ0pNd1lLMllnbk1BZVVsQ1NCTFg4UXlpVVp3Qm85SDQ0LTJzYWt2NW1KdVNxVWJWTzhlNXpBSGFkQ28zREx4ZtIB_gFBVV95cUxQbWFxVFV0dlFCOWhGSkg0emJKUUM0MEUzNTlMbER2ODlDMnRvQmlpMFFZMFZGRkJ4VF9xU1BhZGZmYXhEUHA4b05iVWlnNVhOck5Scm9mbEZiVC16SFBiMkZBYl9ERTNMLUltTU9nM2pwMHcyNjBTMXg2MTFKMUNZRzJtNnRaWXV3ZkI4TlZnOWJSMC03TlI4RUxBSUI4amNJRU5PeEFOcDVFVlRQd2JvVDgwRGJoalBpSVRTMFl6MEpjb3NZYTBURUpFM3hwMnRHeGxGN0huQXdIMEp1ZjM5MXF3TmZuZVM3V2VybUJiUUpYY2Y1NWVnRm90QWdadw?oc=5",
+   "date": "Tue, 27 Oct 2026 07:00:00 GMT",
+   "source": "Moneycontrol.com"
+  },
+  {
+   "id": "CBMixAFBVV95cUxNbjdwUXNMMHBKVjlCdVVhU2FURWsxV3FzbmtZRWZ0SzIyc1VxVmcwM2hmYThwUF9EOUp1enR4dTJMdnIyNnNjS200Szlmai1kTlZ3ZmZscmpWSVV1R052eGE2MTdMNTJtb09OYk44QjZBUzUtaWk5NXlTRmNYdzhqczdVU1lWcEdOR0s2ajRwUXhzNV9nbUhwRmdzbjZNMGVQNVRBNWdEWEc2T29LYTdQT1FmeVh5SXFWNEkyc0tiNzQ2eVFD",
+   "title": "Aequs raises authorised capital to Rs 1,463.09 crore after merger - Multibagg AI",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbjdwUXNMMHBKVjlCdVVhU2FURWsxV3FzbmtZRWZ0SzIyc1VxVmcwM2hmYThwUF9EOUp1enR4dTJMdnIyNnNjS200Szlmai1kTlZ3ZmZscmpWSVV1R052eGE2MTdMNTJtb09OYk44QjZBUzUtaWk5NXlTRmNYdzhqczdVU1lWcEdOR0s2ajRwUXhzNV9nbUhwRmdzbjZNMGVQNVRBNWdEWEc2T29LYTdQT1FmeVh5SXFWNEkyc0tiNzQ2eVFD?oc=5",
+   "date": "Tue, 01 Dec 2026 08:00:00 GMT",
+   "source": "Multibagg AI"
+  },
+  {
+   "id": "CBMisgFBVV95cUxPSnRSUV9PczIyTzhmejJYTFd0X29KckJRVnhVOGY4VnVKRUFRbE1kbnBFVTZ5dzhxX0tPNS1tazhZMG1hZnpWOEkyaVNIeHNjWnFoc2I3MVhFMUFLUEFzR3hHUXRvMUZZd1JBdFdVa3BNUXF5ZExobWZEZTBVMnUxNngzREdfdFpaN014Y0N6WmRReVJ1TDVSU2dLVXY3WnZiRjJmeHFWV0hfVEdLQTh1Qy13",
+   "title": "Aequs revenue surges 55% in Q1FY27 as aerospace order book crosses USD 1 billion - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnRSUV9PczIyTzhmejJYTFd0X29KckJRVnhVOGY4VnVKRUFRbE1kbnBFVTZ5dzhxX0tPNS1tazhZMG1hZnpWOEkyaVNIeHNjWnFoc2I3MVhFMUFLUEFzR3hHUXRvMUZZd1JBdFdVa3BNUXF5ZExobWZEZTBVMnUxNngzREdfdFpaN014Y0N6WmRReVJ1TDVSU2dLVXY3WnZiRjJmeHFWV0hfVEdLQTh1Qy13?oc=5",
+   "date": "Sun, 13 Dec 2026 09:15:32 GMT",
+   "source": "scanx.trade"
+  },
+  {
+   "id": "CBMi3wFBVV95cUxPX2U2NHJZSkJzZERmdHFGM1VTRHFPOG5pdkVXQjNJYkZBT1JWUnJLUnllZHhwVDNmOGlwSTAxRlN2WHR0d25VNExWb2o0VmV6OWVuVmhXUGhRc0VpQVQtSmRyREZGWnA4bFlUd2VsbE96RmxvYVdDVlNKM3lqWllFNl84MktFQVAwNTRBcHN5b1R3eHFJRmZQejRLcWp6T0NLRDlhaWg3cjhGRlFVNS1nLVppYzVrNTZuSU9qcF9yaXgyQlpYb0oyRlAxRG5oN0NZOGtkcGtHLUlsaldnd244",
+   "title": "Aequs Gets ICICI Securities 'Buy' Rating On Coverage Initiation, Sees Up To 36%; Check Target Price - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX2U2NHJZSkJzZERmdHFGM1VTRHFPOG5pdkVXQjNJYkZBT1JWUnJLUnllZHhwVDNmOGlwSTAxRlN2WHR0d25VNExWb2o0VmV6OWVuVmhXUGhRc0VpQVQtSmRyREZGWnA4bFlUd2VsbE96RmxvYVdDVlNKM3lqWllFNl84MktFQVAwNTRBcHN5b1R3eHFJRmZQejRLcWp6T0NLRDlhaWg3cjhGRlFVNS1nLVppYzVrNTZuSU9qcF9yaXgyQlpYb0oyRlAxRG5oN0NZOGtkcGtHLUlsaldnd244?oc=5",
+   "date": "Fri, 04 Dec 2026 05:29:13 GMT",
+   "source": "NDTV Profit"
+  },
+  {
+   "id": "CBMifkFVX3lxTFAzVERIdkFXWW1BUXpDZGNvUzZfRS1MQ0xUMHRJVHZwR3otT3BKYXhJODFhYWNENGpZNTNUMUV5Wnc1WFAzWHdwei1YNmZhSU9idVZjRktmcXF3NDI2TjdYQWlBZGdwa1QxZDN6UG52SjZnZVhCS3lGaG1FRWJPUQ",
+   "title": "Aequs Ltd Shareholding Pattern – Promoters, FIIs & DIIs - Value Research",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzVERIdkFXWW1BUXpDZGNvUzZfRS1MQ0xUMHRJVHZwR3otT3BKYXhJODFhYWNENGpZNTNUMUV5Wnc1WFAzWHdwei1YNmZhSU9idVZjRktmcXF3NDI2TjdYQWlBZGdwa1QxZDN6UG52SjZnZVhCS3lGaG1FRWJPUQ?oc=5",
+   "date": "Sun, 30 Aug 2026 13:51:29 GMT",
+   "source": "Value Research"
+  },
+  {
+   "id": "CBMi5AFBVV95cUxNN0t3S3ktdXN2Y0VKQjRmUW5tYTY5REhpb3dQSVoyaGhfb3UxWjE2ZXhQWDhxak5Rem9EVUxDNHkzOXBUQzVLLUo5VFpWRnd3cjZ6cDNMRFgtTEg0bndVSnN1anJhckhFNHdkMDNFckZickptLTRjTUM0Szk1TGVfM2NhTWxlSXJKdWp4MEpNNWYyaGNrQkFkMU1RWkVwSkZqV0NYYUVQbWItTllETXV4UnQ4c1MzLVpqUDBvMy1tSV9sRENBZnd0WHVZVF9YU2pOLXQxMGNldlhibk1ibnpXVkRKbEk",
+   "title": "Aequs shares tumble 19% as Q2 loss expands to ₹52 crore, EBITDA margin contracts; check numbers - Upstox",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN0t3S3ktdXN2Y0VKQjRmUW5tYTY5REhpb3dQSVoyaGhfb3UxWjE2ZXhQWDhxak5Rem9EVUxDNHkzOXBUQzVLLUo5VFpWRnd3cjZ6cDNMRFgtTEg0bndVSnN1anJhckhFNHdkMDNFckZickptLTRjTUM0Szk1TGVfM2NhTWxlSXJKdWp4MEpNNWYyaGNrQkFkMU1RWkVwSkZqV0NYYUVQbWItTllETXV4UnQ4c1MzLVpqUDBvMy1tSV9sRENBZnd0WHVZVF9YU2pOLXQxMGNldlhibk1ibnpXVkRKbEk?oc=5",
+   "date": "Mon, 26 Oct 2026 07:00:00 GMT",
+   "source": "Upstox"
+  },
+  {
    "id": "CBMisgFBVV95cUxPSnRSUV9PczIyTzhmejJYTFd0X29KckJRVnhVOGY4VnVKRUFRbE1kbnBFVTZ5dzhxX0tPNS1tazhZMG1hZnpWOEkyaVNIeHNjWnFoc2I3MVhFMUFLUEFzR3hHUXRvMUZZd1JBdFdVa3BNUXF5ZExobWZEZTBVMnUxNngzREdfdFpaN014Y0N6WmRReVJ1TDVSU2dLVXY3WnZiRjJmeHFWV0hfVEdLQTh1Qy13",
    "title": "Aequs revenue surges 55% in Q1FY27 as aerospace order book crosses USD 1 billion - scanx.trade",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnRSUV9PczIyTzhmejJYTFd0X29KckJRVnhVOGY4VnVKRUFRbE1kbnBFVTZ5dzhxX0tPNS1tazhZMG1hZnpWOEkyaVNIeHNjWnFoc2I3MVhFMUFLUEFzR3hHUXRvMUZZd1JBdFdVa3BNUXF5ZExobWZEZTBVMnUxNngzREdfdFpaN014Y0N6WmRReVJ1TDVSU2dLVXY3WnZiRjJmeHFWV0hfVEdLQTh1Qy13?oc=5",
@@ -1393,13 +1436,6 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qNkRNSENkSlNrc0kxWlpXaE1vWlNTMWxmUUxFMmdZR3ZTNW5EUlFJRUNMRjBuSjhUckQtQThWQWV5bXpXb1lZZ2xjTHFtRkl6ZmtCVUtMaERjbEdOa0dUMkdTQ1VLc0RCSGFTTE1IVW1RUQ?oc=5",
    "date": "Thu, 10 Dec 2026 15:24:47 GMT",
    "source": "Univest"
-  },
-  {
-   "id": "CBMi4gFBVV95cUxOWThjbWlIVV81Nm94T0VUak9FWEVPcG95M2kxQWU1U1lQWFlOaDM1V1dKN0Q5YkRFR1RuTWdIdTd0eVFrWWlQTVJSMDkycDlzLXVDc0kyT2l5dkFlYzZvTW5GM0plQnhIbzZmVGNSaTBfZkIxZ2plRGNfcWxrX3hia0ppTWZMVjdCUFNfRmdqSk5mX3R5clRnbkRHOE1zMVRLbnB2STZBRGZtMEJPalhnLURqWHRpSGJiY1NMZ2NNYlRKZFg0S21PR3NvSWJtRXg5SlJQRTVhdmh3NWN4VVk0WUln0gHnAUFVX3lxTE5MR3hzWTFreHdZOUlPbzROWkVTenBaczJ4UWFySGdkTzhlNjlYX1RUcjBTYzBPUVJLbWNqRUJvN28yX0hZQVNadWtQQWpNaDBEakd4NlgxaFBwdUU1MFU1MHk3cVNVQ2lnekQwbXVHVFZ5enlsWTdiSmZOX191ak5KZXFKRExpNmViZjJDcFRqZXg3MzBYeHdORk1VRlByek5Rc000dHQ0NHRabzREazZaeVlCQWlyNm9IeDV4MWswUzQ5Sks0R3FBTEhzWkx3ZlZ4M0FNeUtJLUg2MVJHNlF4WlA5VTdsQQ",
-   "title": "Aequs secures long-term supply agreements with Safran; Stock declines - CNBC TV18",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWThjbWlIVV81Nm94T0VUak9FWEVPcG95M2kxQWU1U1lQWFlOaDM1V1dKN0Q5YkRFR1RuTWdIdTd0eVFrWWlQTVJSMDkycDlzLXVDc0kyT2l5dkFlYzZvTW5GM0plQnhIbzZmVGNSaTBfZkIxZ2plRGNfcWxrX3hia0ppTWZMVjdCUFNfRmdqSk5mX3R5clRnbkRHOE1zMVRLbnB2STZBRGZtMEJPalhnLURqWHRpSGJiY1NMZ2NNYlRKZFg0S21PR3NvSWJtRXg5SlJQRTVhdmh3NWN4VVk0WUln0gHnAUFVX3lxTE5MR3hzWTFreHdZOUlPbzROWkVTenBaczJ4UWFySGdkTzhlNjlYX1RUcjBTYzBPUVJLbWNqRUJvN28yX0hZQVNadWtQQWpNaDBEakd4NlgxaFBwdUU1MFU1MHk3cVNVQ2lnekQwbXVHVFZ5enlsWTdiSmZOX191ak5KZXFKRExpNmViZjJDcFRqZXg3MzBYeHdORk1VRlByek5Rc000dHQ0NHRabzREazZaeVlCQWlyNm9IeDV4MWswUzQ5Sks0R3FBTEhzWkx3ZlZ4M0FNeUtJLUg2MVJHNlF4WlA5VTdsQQ?oc=5",
-   "date": "Tue, 13 Oct 2026 07:00:00 GMT",
-   "source": "CNBC TV18"
   }
  ],
  "announcements": [

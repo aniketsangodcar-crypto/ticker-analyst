@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-15T16:39+05:30",
+ "updated": "2026-12-16T07:13+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -208,18 +208,18 @@
   }
  },
  "technicals": {
-  "close": 874.2,
-  "rsi14": 66.5,
-  "macd": 26.03,
-  "macd_signal": 29.23,
-  "macd_histogram": -3.21,
+  "close": NaN,
+  "rsi14": 66.9,
+  "macd": 26.85,
+  "macd_signal": 29.4,
+  "macd_histogram": -2.55,
   "atr": 16.58,
-  "dma50": 777.69,
-  "dma200": 774.08,
+  "dma50": NaN,
+  "dma200": NaN,
   "high_52w": 1006.4,
-  "pct_from_52w_high": -13.1,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 0.95,
-  "trend": "up",
+  "trend": "sideways",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -232,22 +232,11 @@
     "bars_ago": 34
    }
   },
-  "breakout_zones": [
-   994.0
-  ],
-  "support_zones": [
-   846.0,
-   774.08,
-   762.25
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
    "setup": "wait",
-   "note": "Trigger 13.7% away",
-   "entry": 998.97,
-   "stop": 965.81,
-   "target": 1065.29,
-   "risk_pct": 3.3,
-   "next_resistance": null
+   "note": ""
   },
   "chart": [
    {
@@ -1248,7 +1237,7 @@
    },
    {
     "d": "2026-12-15",
-    "c": 874.2
+    "c": NaN
    }
   ]
  },
@@ -1328,6 +1317,34 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMiW0FVX3lxTE5XTzhGSUFMZ1NyVWthWVk2cEZ3RHZQc0VuT3BxQTBWM3B2V2hIQTBBOENtV0loTTBwXy0tczFvQXEwZlRLTlVhS2hmSkdJb3hFX3JlSlJBTU1weTg",
+   "title": "HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XTzhGSUFMZ1NyVWthWVk2cEZ3RHZQc0VuT3BxQTBWM3B2V2hIQTBBOENtV0loTTBwXy0tczFvQXEwZlRLTlVhS2hmSkdJb3hFX3JlSlJBTU1weTg?oc=5",
+   "date": "Tue, 15 Dec 2026 16:24:15 GMT",
+   "source": "Yahoo! Finance Canada"
+  },
+  {
+   "id": "CBMisAFBVV95cUxPOFFrYWh2T3lYZW5ObzNzRFFoSEFoMy0wT21iV2F2T3dKc3dtaDhKSk1MSUVwZHFMNGZlMGpFYlFwY0RPS0FwMy1wQ0ljNXRZeUtDY3pSRmZzbUpoX3ZNeURnWVNtVDhRTEM2ZlhjVDFLNkppUW9FM2xWRWtnYzV5MnJWTjFGb3gycTZhMV80UzRjNXJ3MFo4OVdreldUY2RLcllCdnNCbjQyTkFsTmtmcA",
+   "title": "HDFC Bank Limited Reports Grant of Equity Stock Options and Restricted Stock Units - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFFrYWh2T3lYZW5ObzNzRFFoSEFoMy0wT21iV2F2T3dKc3dtaDhKSk1MSUVwZHFMNGZlMGpFYlFwY0RPS0FwMy1wQ0ljNXRZeUtDY3pSRmZzbUpoX3ZNeURnWVNtVDhRTEM2ZlhjVDFLNkppUW9FM2xWRWtnYzV5MnJWTjFGb3gycTZhMV80UzRjNXJ3MFo4OVdreldUY2RLcllCdnNCbjQyTkFsTmtmcA?oc=5",
+   "date": "Tue, 15 Dec 2026 11:49:00 GMT",
+   "source": "Nasdaq"
+  },
+  {
+   "id": "CBMiigFBVV95cUxOdGJEeFN1b3R6U0x3dHEzZzl2VUJqUlNwREFDZUNRT21KdFpmY0R0a1pIWm5ZU1F0ZHlsQWdldzl0aHVURkhtUm1ZdmRyY0s0RVdva0pDUWJlSG5zeWtFUERZdUxJeWk5cW9MS0FKaEVwVDM4M2ZDR21jcFJQOTZmcmRyTG5PTFVfTWc",
+   "title": "HDB: SEC Form 6-K filed by HDFC Bank Limited - Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdGJEeFN1b3R6U0x3dHEzZzl2VUJqUlNwREFDZUNRT21KdFpmY0R0a1pIWm5ZU1F0ZHlsQWdldzl0aHVURkhtUm1ZdmRyY0s0RVdva0pDUWJlSG5zeWtFUERZdUxJeWk5cW9MS0FKaEVwVDM4M2ZDR21jcFJQOTZmcmRyTG5PTFVfTWc?oc=5",
+   "date": "Tue, 15 Dec 2026 11:43:33 GMT",
+   "source": "Quantisnow"
+  },
+  {
+   "id": "CBMi8AFBVV95cUxQcE9ieDZVakEySDVLX2Y2ZTRTb2g0NHpJWnJBOGdnRDhYWjBWUDAzd3NZSWo2OGt2RmNIa1ktWVdUWFJFNVAyMThESzBfbHlycDlnZktOOENWMVB6UlY1MDdyUWhPMFlKb0hBVWViNmkyWUFSZUhibXVUTWpGOHF4bThQVDl3Y1lScFdEZGdvVXdEemNJMTFVU0FFcWdXZ0trRmZEVWZmUXVIRlBrWmZEejdNNjZteGg4R2ExSmUyeUlCdjdKOVJiQjZ3Mm9uWUItNGdvWm5Dc203aXBBSHJvbVBfSTBkVjJSNzdPUGN0YjQ",
+   "title": "HDFC Bank Limited (NSE:HDFCBANK) Grants 1,24,040 Options and 3,040 RSUs - Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcE9ieDZVakEySDVLX2Y2ZTRTb2g0NHpJWnJBOGdnRDhYWjBWUDAzd3NZSWo2OGt2RmNIa1ktWVdUWFJFNVAyMThESzBfbHlycDlnZktOOENWMVB6UlY1MDdyUWhPMFlKb0hBVWViNmkyWUFSZUhibXVUTWpGOHF4bThQVDl3Y1lScFdEZGdvVXdEemNJMTFVU0FFcWdXZ0trRmZEVWZmUXVIRlBrWmZEejdNNjZteGg4R2ExSmUyeUlCdjdKOVJiQjZ3Mm9uWUItNGdvWm5Dc203aXBBSHJvbVBfSTBkVjJSNzdPUGN0YjQ?oc=5",
+   "date": "Tue, 15 Dec 2026 06:06:00 GMT",
+   "source": "Kalkine India"
+  },
   {
    "id": "CBMiW0FVX3lxTE80THE4Tnh0UmxseTFGd0VrenBtcFp6VVNNWHE3aEUtd0x0dDluMUstTUI2MUx5Q1hiek9HWGs2QXhRRUZ0bS1xM1FGZVNMY19jZmZyX09LSjZ6SmM",
    "title": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance Australia",

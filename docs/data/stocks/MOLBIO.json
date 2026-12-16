@@ -1,6 +1,6 @@
 {
  "symbol": "MOLBIO",
- "updated": "2026-12-15T16:32+05:30",
+ "updated": "2026-12-16T07:13+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Molbio Diagnostics Limited",
@@ -225,16 +225,16 @@
   }
  },
  "technicals": {
-  "close": 1414.9,
-  "rsi14": 47.7,
-  "macd": 12.96,
-  "macd_signal": 18.53,
-  "macd_histogram": -5.57,
+  "close": NaN,
+  "rsi14": 57.8,
+  "macd": 17.59,
+  "macd_signal": 19.45,
+  "macd_histogram": -1.86,
   "atr": 66.45,
-  "dma50": 1422.57,
+  "dma50": NaN,
   "dma200": null,
   "high_52w": 1686.8,
-  "pct_from_52w_high": -16.1,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 0.18,
   "trend": "sideways",
   "darvas": {
@@ -244,23 +244,16 @@
    "days_in_box": 32,
    "last_break": null
   },
-  "breakout_zones": [
-   1580.0,
-   1673.7
-  ],
-  "support_zones": [
-   1386.7,
-   1228.5,
-   1035.2
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
    "setup": "wait",
-   "note": "Trigger 18.3% away",
+   "note": "Trigger nan% away",
    "entry": 1682.07,
    "stop": 1549.17,
    "target": 1947.87,
    "risk_pct": 7.9,
-   "next_resistance": 1673.699951171875
+   "next_resistance": null
   },
   "chart": [
    {
@@ -589,7 +582,7 @@
    },
    {
     "d": "2026-12-15",
-    "c": 1414.9
+    "c": NaN
    }
   ]
  },
@@ -665,7 +658,36 @@
   "sell_cr": 0.0,
   "days": 90
  },
- "news": [],
+ "news": [
+  {
+   "id": "CBMixgFBVV95cUxORkd5eEtKQU1Cel9rMFNaNGNReWpqTjBrQUY5QW9iVUFNR1RLQ0FxM2lDWTQ5bmlucVdLQVhrWjE2LVgzYVRfNDljT19zcWdCZm5rekVpT0dLOGlta3NjWk5GcUlQaWU4QnRUUjJCYVp0ZEV0aWR5Mjk1TGxpQmJIelNzTFFqdEFkVlNOZHUxaUY0QmxpMHlWSUVCWGx5T0RQMUZpVzE2Q1lVdTltUDRSRzFsTkdfVm81dmJpaGpsazN2aFhkbVE",
+   "title": "Molbio Diagnostics Q1FY27 net profit up 523% to ₹52.7 crore on deferred exports - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORkd5eEtKQU1Cel9rMFNaNGNReWpqTjBrQUY5QW9iVUFNR1RLQ0FxM2lDWTQ5bmlucVdLQVhrWjE2LVgzYVRfNDljT19zcWdCZm5rekVpT0dLOGlta3NjWk5GcUlQaWU4QnRUUjJCYVp0ZEV0aWR5Mjk1TGxpQmJIelNzTFFqdEFkVlNOZHUxaUY0QmxpMHlWSUVCWGx5T0RQMUZpVzE2Q1lVdTltUDRSRzFsTkdfVm81dmJpaGpsazN2aFhkbVE?oc=5",
+   "date": "Mon, 14 Dec 2026 22:26:19 GMT",
+   "source": "scanx.trade"
+  },
+  {
+   "id": "CBMikAJBVV95cUxQTjFxVlVqajBiQWpDaWFEYmJlNkMxQkd4OVIxRDdBTUg5RTZVMGZtOTMzM3g4M2xvTTdCX0poc2Z0V3dlTUViQWVmYnBoVGw5bXVoTkhVWkItbVlMTXktd0RUczRWNHFUT0laT1ZfMUZmWTRzbFBoSDNiWm5GcE9ucG11Rkdxd3dkRWJvdkFYbmxtYkltSk8ycTZRNGw4RnZDRXZzX3owcWc5S0VFd1FBbFl5cHFLOUZsLWRUVElqWUtGd0pObmdzVFZTMUZraEJ2enpkLTRWOEtGa3Z2dFZCdWNvc3EwM3RYbDVfbkcxLU5qSG45dkI4Ql94TmxXaTN2Rjh1WDJoejhOVFJ5cW5xNtIBlgJBVV95cUxON2E0OXdCVGd3RU1zRDNVd0tYOXFhYmNQTkU3OG9XV1ZHeVRSWkRKQ3J2YV9ZU1drNENFYnVmcWp6cnhVWXBtdjcwVTlFS3FxSjZ3cXV1by1aVWxsck5mYm10VElZU1hydWtxTmY4eV9tUm9zTjFCYTBkUmpoU3pBbzJKVkR4WnlPTE1SZ2xoS0J5M0ZIdXN1RVdVTDVUWTlvLVhRZnR2WlQxSUJiUk5sTlJ2YUgxVEg1cmJ4Uk15UVBqeUxCVDlSUENHeTR5YXU2WlpTRDRkcUUtNWNKRWVGVzdKWFZSYjZEY25tbUhUYVlOVGV3eDhHUzRWSTc0TXo4REItdzBkYnNYNWdKOUdtUk92aGRQdw",
+   "title": "Molbio Diagnostics shares jump 5% as HDFC MF buys 1.99% stake via bulk deal | Newly listed stock up 71% from IPO price - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTjFxVlVqajBiQWpDaWFEYmJlNkMxQkd4OVIxRDdBTUg5RTZVMGZtOTMzM3g4M2xvTTdCX0poc2Z0V3dlTUViQWVmYnBoVGw5bXVoTkhVWkItbVlMTXktd0RUczRWNHFUT0laT1ZfMUZmWTRzbFBoSDNiWm5GcE9ucG11Rkdxd3dkRWJvdkFYbmxtYkltSk8ycTZRNGw4RnZDRXZzX3owcWc5S0VFd1FBbFl5cHFLOUZsLWRUVElqWUtGd0pObmdzVFZTMUZraEJ2enpkLTRWOEtGa3Z2dFZCdWNvc3EwM3RYbDVfbkcxLU5qSG45dkI4Ql94TmxXaTN2Rjh1WDJoejhOVFJ5cW5xNtIBlgJBVV95cUxON2E0OXdCVGd3RU1zRDNVd0tYOXFhYmNQTkU3OG9XV1ZHeVRSWkRKQ3J2YV9ZU1drNENFYnVmcWp6cnhVWXBtdjcwVTlFS3FxSjZ3cXV1by1aVWxsck5mYm10VElZU1hydWtxTmY4eV9tUm9zTjFCYTBkUmpoU3pBbzJKVkR4WnlPTE1SZ2xoS0J5M0ZIdXN1RVdVTDVUWTlvLVhRZnR2WlQxSUJiUk5sTlJ2YUgxVEg1cmJ4Uk15UVBqeUxCVDlSUENHeTR5YXU2WlpTRDRkcUUtNWNKRWVGVzdKWFZSYjZEY25tbUhUYVlOVGV3eDhHUzRWSTc0TXo4REItdzBkYnNYNWdKOUdtUk92aGRQdw?oc=5",
+   "date": "Thu, 01 Oct 2026 07:00:00 GMT",
+   "source": "Livemint"
+  },
+  {
+   "id": "CBMie0FVX3lxTFBlOVZnbk1Qc21qMWNIMzRoeGd2a1ZpZ0pvem83T3FNbHVSVW1WZTFxN1ZlLW5uNncxd090c0c4Tk8ya3hFUU5oZU5ZcU9Jc1dGRnJoRGtUQW9ubm8tRDRQbF9RWlRhN2NQbllxRG95REM3aDRnRXZPeEIzaw",
+   "title": "Molbio Diagnostics Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlOVZnbk1Qc21qMWNIMzRoeGd2a1ZpZ0pvem83T3FNbHVSVW1WZTFxN1ZlLW5uNncxd090c0c4Tk8ya3hFUU5oZU5ZcU9Jc1dGRnJoRGtUQW9ubm8tRDRQbF9RWlRhN2NQbllxRG95REM3aDRnRXZPeEIzaw?oc=5",
+   "date": "Mon, 17 Aug 2026 02:34:53 GMT",
+   "source": "NDTV Profit"
+  },
+  {
+   "id": "CBMiiAFBVV95cUxOaG1OdGR1MHZ5QXFxQTlFbTlEdkZ6Z182QU54QjVDSzRCTHJKTVdUb2lBdFVYVWwxOENxaWFaSnJFNUZuU1dPWWFnZFUtbW5WX1pjWVliU1d4MzFkSF9aejh6a3J4aW5IaXlyYlBmOG1sVHgxRG5OV3BwTFhlQm9RUVNTUkZzSWky",
+   "title": "Molbio Diagnostics Ltd. Share Price Today - Molbio Diagnostics Ltd. Stock Price Live NSE/BSE - CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaG1OdGR1MHZ5QXFxQTlFbTlEdkZ6Z182QU54QjVDSzRCTHJKTVdUb2lBdFVYVWwxOENxaWFaSnJFNUZuU1dPWWFnZFUtbW5WX1pjWVliU1d4MzFkSF9aejh6a3J4aW5IaXlyYlBmOG1sVHgxRG5OV3BwTFhlQm9RUVNTUkZzSWky?oc=5",
+   "date": "Mon, 17 Aug 2026 11:24:36 GMT",
+   "source": "CNBC TV18"
+  }
+ ],
  "announcements": [
   {
    "id": "106869662",

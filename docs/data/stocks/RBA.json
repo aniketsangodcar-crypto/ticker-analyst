@@ -1,17 +1,17 @@
 {
  "symbol": "RBA",
- "updated": "2026-12-17T21:30+05:30",
+ "updated": "2026-12-18T00:16+05:30",
  "added": "2026-12-14",
  "info": {
   "name": "Restaurant Brands Asia Limited",
   "sector": "Consumer Cyclical",
   "industry": "Restaurants",
   "summary": "Restaurant Brands Asia Limited, together with its subsidiaries, operates quick service restaurant chains in India and Indonesia. It develops, establishes, operates, and franchises restaurants under the Burger King brand in India, as well as Burger King and POPEYES brands in Indonesia. The company was formerly known as Burger King India Limited and changed its name to Restaurant Brands Asia Limited in February 2022. Restaurant Brands Asia Limited was incorporated in 2013 and is based in Mumbai, India.",
-  "price": 93.03,
-  "market_cap": 66258530304.0,
+  "price": 94.94,
+  "market_cap": 67618889728.0,
   "beta": 0.419,
   "pe": null,
-  "forward_pe": 139.63017,
+  "forward_pe": 156.59949,
   "yahoo_insiders_pct": 0.47597,
   "promoter_pct": null,
   "institutions_pct": 0.28331,
@@ -207,8 +207,8 @@
    "growth_used": 11.0,
    "growth_source": "historical revenue CAGR, capped to 3%-25%",
    "discount_rate": 9.0,
-   "price": 93.03,
-   "upside_base": -115.0,
+   "price": 94.94,
+   "upside_base": -114.7,
    "flags": [
     "DCF is a range, not a target; sensitive to growth & discount rate"
    ]
@@ -223,18 +223,18 @@
   }
  },
  "technicals": {
-  "close": 94.94,
-  "rsi14": 54.9,
-  "macd": 1.4,
-  "macd_signal": 1.05,
-  "macd_histogram": 0.34,
+  "close": NaN,
+  "rsi14": 51.2,
+  "macd": 1.42,
+  "macd_signal": 1.06,
+  "macd_histogram": 0.36,
   "atr": 3.65,
-  "dma50": 91.36,
-  "dma200": 79.37,
+  "dma50": NaN,
+  "dma200": NaN,
   "high_52w": 111.15,
-  "pct_from_52w_high": -14.6,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 0.46,
-  "trend": "up",
+  "trend": "sideways",
   "darvas": {
    "status": "in box",
    "top": 101.0,
@@ -247,24 +247,16 @@
     "bars_ago": 60
    }
   },
-  "breakout_zones": [
-   97.0,
-   101.0,
-   111.15
-  ],
-  "support_zones": [
-   91.36,
-   89.5,
-   85.5
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
    "setup": "wait",
-   "note": "Trigger 6.4% away",
+   "note": "Trigger nan% away",
    "entry": 101.5,
    "stop": 94.2,
    "target": 116.1,
    "risk_pct": 7.2,
-   "next_resistance": 101.0
+   "next_resistance": null
   },
   "chart": [
    {
@@ -1265,38 +1257,39 @@
    },
    {
     "d": "2026-12-17",
-    "c": 94.94
+    "c": NaN
    }
   ]
  },
  "answers": {
-  "q1": "UNVERIFIED: The company operates quick service restaurant chains under the Burger King brand in India, and Burger King and POPEYES brands in Indonesia.",
-  "q2": "The company operates in a crowded fast-food sector with low pricing power, reflected in a negative ROIC of -0.4%.",
-  "q3": "UNVERIFIED: The quick service restaurant industry in India is expected to grow at 10% to 15% annually over the next 5 years.",
-  "q4": "Revenue grew from ₹2,048.9 crore in 2023 to ₹2,800.6 crore in 2026, but EPS has been consistently negative.",
-  "q5": "No, the ROIC is -0.4%, which fails to beat the weighted average cost of capital of 9.0%.",
-  "q6": "The net debt to EBITDA stands at a stretched 4.94, with a total net debt of ₹1,773.5 crore against ₹193.5 crore in cash.",
-  "q7": "No, net income remains deeply negative, producing erratic free cash flows of -₹228.1 crore in 2023 and -₹69.5 crore in 2026.",
-  "q8": "Institutions hold 28.3% of the company, while promoter shareholding data is unverified.",
-  "q9": "Over the past 4 years, total cash flow from operations of ₹1,123.5 crore was entirely consumed by ₹1,283.8 crore in capex and ₹775.9 crore in acquisitions.",
-  "q10": "Valuation multiples like P/E and EV/FCF are not meaningful due to persistent net losses and negative free cash flow. The main bear risk is high leverage combined with ongoing cash burn.",
+  "q1": "The company operates quick service restaurant chains, generating revenue through Burger King in India and Burger King and POPEYES brands in Indonesia.",
+  "q2": "The company lacks a durable economic moat and pricing power, evidenced by negative returns on capital.",
+  "q3": "UNVERIFIED: The Indian QSR industry is projected to grow at around 15% annually over the next 5 years.",
+  "q4": "Revenue grew from ₹2,048.9 crore in 2023 to ₹2,800.6 crore in 2026, but EPS growth cannot be evaluated as EPS is unverified.",
+  "q5": "No, the ROIC of -0.4% fails to beat the WACC of 9.0%, resulting in a negative spread of -9.4%.",
+  "q6": "The balance sheet is stretched with a net debt of ₹1,773.5 crore and a high net debt to EBITDA of 4.94.",
+  "q7": "No, net income remains negative with losses of ₹187.1 crore in 2026, and free cash flows fluctuate negatively.",
+  "q8": "Institutional holding stands at 28.3%, but promoter shareholding details are unverified.",
+  "q9": "Cash flows from operations totaling ₹1,123.5 crore were heavily consumed by ₹1,283.8 crore in capital expenditures and ₹775.9 crore in acquisitions.",
+  "q10": "Valuation metrics like P/E and EV/FCF are negative or unavailable, with the key bear risk being persistent unprofitability and high leverage.",
   "unit_economics": [
    {
-    "metric": "Cost per ₹100 of revenue",
-    "value": "₹106.70",
-    "plain": "They spend ₹106.70 in total costs and losses to generate ₹100 of revenue.",
+    "metric": "Direct Cost per ₹100 Revenue",
+    "value": "₹54.5",
+    "plain": "They spend ₹54.50 on raw materials and direct costs for every ₹100 of revenue earned.",
     "source": "computed"
    }
   ],
-  "industry_metric": "Cost per store / per transaction",
-  "bull": "Steady top-line revenue growth reaching ₹2,800.6 crore shows strong consumer demand for its restaurant brands.",
-  "bear": "Persistent net losses and a high net debt to EBITDA of 4.94 threaten long-term financial stability.",
-  "verdict": "Weak cash generation and heavy debt make this an unattractive investment right now. AVOID",
-  "peer_note": "Direct material costs of 54.5 per ₹100 are higher than peers like Devyani International at 52.6 and Westlife Foodworld at 50.9.",
+  "industry_metric": "Cost of goods sold per ₹100 of revenue",
+  "bull": "Steady top-line revenue growth across the last four years shows strong consumer demand for its restaurant brands.",
+  "bear": "Chronic net losses, negative free cash flow, and a heavily leveraged balance sheet severely threaten long-term solvency.",
+  "verdict": "AVOID",
+  "peer_note": "RBA's direct cost of ₹54.50 per ₹100 is higher than peers like Devyani International at ₹52.60 and Sapphire Foods at ₹51.00.",
   "flags": [
    "Only 4 years of statements available",
    "Promoter shareholding not verified from an NSE shareholding-pattern source",
-   "Historical P/E not computable"
+   "Historical P/E not computable",
+   "EPS CAGR not available"
   ]
  },
  "peers": [
@@ -1323,15 +1316,15 @@
    "pe": null
   },
   {
-   "symbol": "WESTLIFE",
-   "name": "Westlife Foodworld Limited",
-   "revenue_cr": 2600.4,
-   "ebitda_margin": 14.0,
-   "direct_cost_per_100": 50.9,
-   "revenue_cagr": 4.8,
-   "roic": 6.5,
-   "net_debt_ebitda": 4.64,
-   "pe": 4818.5
+   "symbol": "SAPPHIRE",
+   "name": "Sapphire Foods India Limited",
+   "revenue_cr": 3115.9,
+   "ebitda_margin": 15.9,
+   "direct_cost_per_100": 51.0,
+   "revenue_cagr": 11.3,
+   "roic": 2.4,
+   "net_debt_ebitda": 2.58,
+   "pe": null
   }
  ],
  "red_flags": [
@@ -1359,46 +1352,11 @@
  },
  "news": [
   {
-   "id": "CBMi4AFBVV95cUxORUxpUkdRczcwc0NiS3JPUC1JeEFFRWxiVndWa3pfRjNIMUZmTm9ET29BRllxMG5LN2NiVTdCbnNRaXBnMVhpejVsb2czT3AyMi02c3VkcWZMTHpWVFhKR1FqM2Y1MGc1bGJjeElGaHRuNUxBeV9ORmlFMXlNM0tMY1NqdEtoNWNobHp4TTdybTJlRFpSU3ZYc1Z6QVVncUlNU0tEYzBRWkV6N1hIN1d3SmJzZlBWTEd4UHprN3EtWXhvaWVmUy1rR2dCcUpOa29OOG5XOFRmc1I5azFyeDFsdg",
-   "title": "RBA cashes in on gold rally, selling nearly half its reserves for $7.2 billion - Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORUxpUkdRczcwc0NiS3JPUC1JeEFFRWxiVndWa3pfRjNIMUZmTm9ET29BRllxMG5LN2NiVTdCbnNRaXBnMVhpejVsb2czT3AyMi02c3VkcWZMTHpWVFhKR1FqM2Y1MGc1bGJjeElGaHRuNUxBeV9ORmlFMXlNM0tMY1NqdEtoNWNobHp4TTdybTJlRFpSU3ZYc1Z6QVVncUlNU0tEYzBRWkV6N1hIN1d3SmJzZlBWTEd4UHprN3EtWXhvaWVmUy1rR2dCcUpOa29OOG5XOFRmc1I5azFyeDFsdg?oc=5",
-   "date": "Tue, 15 Dec 2026 01:24:00 GMT",
-   "source": "Proactive financial news"
-  },
-  {
    "id": "CBMilAFBVV95cUxPc1RoYVFYaVkxYV9fSmZhaWxDcmtSOHA3ckhFRnlkX2x5WEt6S3pHVjVsYVdqN053TkpMbXowdVFoUzVsaFYzR3lkQ29Bd3MxUkdfRVVZNjBFRS1UQ2VFUGxBc0Nia1NBazlUZWZpazRvT2hVNWtCRmVnWUdFcDR3Y2gxVEY1VVVycHdwY3hHUGRSRU010gGaAUFVX3lxTFBzc08wbDdkY3VKTEtFVUpzQV9pMy1qOFZCQjcyTmFDcHo3NkJrNEo5aGhuV2hIbjJucDJZWVA5UmdRYjRkWTNHekJOb1RSZFh3dWpTWWtITXlBT0ZlenRrUVc2aWdJN3o3M182YmhXeDMwX21WamR4NWFFUVZ5cVBzaTZXczl1X01PaVJqeFYwYm94M21PbjlwcHc",
    "title": "Why has Australia sold half of its gold reserves? - Al Jazeera",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1RoYVFYaVkxYV9fSmZhaWxDcmtSOHA3ckhFRnlkX2x5WEt6S3pHVjVsYVdqN053TkpMbXowdVFoUzVsaFYzR3lkQ29Bd3MxUkdfRVVZNjBFRS1UQ2VFUGxBc0Nia1NBazlUZWZpazRvT2hVNWtCRmVnWUdFcDR3Y2gxVEY1VVVycHdwY3hHUGRSRU010gGaAUFVX3lxTFBzc08wbDdkY3VKTEtFVUpzQV9pMy1qOFZCQjcyTmFDcHo3NkJrNEo5aGhuV2hIbjJucDJZWVA5UmdRYjRkWTNHekJOb1RSZFh3dWpTWWtITXlBT0ZlenRrUVc2aWdJN3o3M182YmhXeDMwX21WamR4NWFFUVZ5cVBzaTZXczl1X01PaVJqeFYwYm94M21PbjlwcHc?oc=5",
    "date": "Wed, 16 Dec 2026 15:57:01 GMT",
    "source": "Al Jazeera"
-  },
-  {
-   "id": "CBMiYkFVX3lxTE1uZF9oYXpwMVlKUmhlam12dGRaNThiYndiLS12eFlCLUZ2Q1ZQLVJoZG8xam40T0FMTWJhZGtibGlaU0lZVmhpWnpiWDlfSjN5Z3pBLS04M0N5b00yMjI2a0Z3",
-   "title": "Australia’s RBA sells 36 tonnes of gold for AUD 7.2 billion - CEO Magazyn",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uZF9oYXpwMVlKUmhlam12dGRaNThiYndiLS12eFlCLUZ2Q1ZQLVJoZG8xam40T0FMTWJhZGtibGlaU0lZVmhpWnpiWDlfSjN5Z3pBLS04M0N5b00yMjI2a0Z3?oc=5",
-   "date": "Thu, 17 Dec 2026 01:41:41 GMT",
-   "source": "CEO Magazyn"
-  },
-  {
-   "id": "CBMitgFBVV95cUxQQTN5YWlJU0FiWTd0d3d6TW84Ri1qTXdwakhHc0U5YjQ1U09NNmhlblM5czVlbG9rM1pGdzVndTlfWjd4ZklHdEhENkFOaDVpU3ZOUjJUZURMYUk0OTduVUVWamVYUmZVWjVxOFZZYURoWUtYbXJ3SUxZU0hja0x0WWlYVXlLcmFPbm15ZXc0TkNZWExnTVh4MFdhQnpRcVlfd25WWnR1LTBFaVZVZjRGNUlJRjhGZw",
-   "title": "RBA Note Warns of AI Spillover as US Rout Hits Australian Stocks - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQTN5YWlJU0FiWTd0d3d6TW84Ri1qTXdwakhHc0U5YjQ1U09NNmhlblM5czVlbG9rM1pGdzVndTlfWjd4ZklHdEhENkFOaDVpU3ZOUjJUZURMYUk0OTduVUVWamVYUmZVWjVxOFZZYURoWUtYbXJ3SUxZU0hja0x0WWlYVXlLcmFPbm15ZXc0TkNZWExnTVh4MFdhQnpRcVlfd25WWnR1LTBFaVZVZjRGNUlJRjhGZw?oc=5",
-   "date": "Fri, 11 Dec 2026 00:30:00 GMT",
-   "source": "Bloomberg"
-  },
-  {
-   "id": "CBMilAFBVV95cUxPc1RoYVFYaVkxYV9fSmZhaWxDcmtSOHA3ckhFRnlkX2x5WEt6S3pHVjVsYVdqN053TkpMbXowdVFoUzVsaFYzR3lkQ29Bd3MxUkdfRVVZNjBFRS1UQ2VFUGxBc0Nia1NBazlUZWZpazRvT2hVNWtCRmVnWUdFcDR3Y2gxVEY1VVVycHdwY3hHUGRSRU010gGaAUFVX3lxTFBzc08wbDdkY3VKTEtFVUpzQV9pMy1qOFZCQjcyTmFDcHo3NkJrNEo5aGhuV2hIbjJucDJZWVA5UmdRYjRkWTNHekJOb1RSZFh3dWpTWWtITXlBT0ZlenRrUVc2aWdJN3o3M182YmhXeDMwX21WamR4NWFFUVZ5cVBzaTZXczl1X01PaVJqeFYwYm94M21PbjlwcHc",
-   "title": "Why has Australia sold half of its gold reserves? - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1RoYVFYaVkxYV9fSmZhaWxDcmtSOHA3ckhFRnlkX2x5WEt6S3pHVjVsYVdqN053TkpMbXowdVFoUzVsaFYzR3lkQ29Bd3MxUkdfRVVZNjBFRS1UQ2VFUGxBc0Nia1NBazlUZWZpazRvT2hVNWtCRmVnWUdFcDR3Y2gxVEY1VVVycHdwY3hHUGRSRU010gGaAUFVX3lxTFBzc08wbDdkY3VKTEtFVUpzQV9pMy1qOFZCQjcyTmFDcHo3NkJrNEo5aGhuV2hIbjJucDJZWVA5UmdRYjRkWTNHekJOb1RSZFh3dWpTWWtITXlBT0ZlenRrUVc2aWdJN3o3M182YmhXeDMwX21WamR4NWFFUVZ5cVBzaTZXczl1X01PaVJqeFYwYm94M21PbjlwcHc?oc=5",
-   "date": "Wed, 16 Dec 2026 15:57:01 GMT",
-   "source": "Al Jazeera"
-  },
-  {
-   "id": "CBMirwFBVV95cUxQdnNjc21lSHZ3enljQ0dVR0NzM05sb2VXUTZveFp4bjBoNGRveDVQTHJBdWxja0x6VV9HbUZ4c0RJLS1ZMW9EVUFHOVFESzNkTzNQc25vRnByWDUweHNqMlh5RTNlazE5M0NxZy05ZVdZc3pILWItbV9YSGVxMnNHV0NLTXRuTzdRLWJrYjNnMWhTeDJVbkoyUGtTbFNtUVdNR0RER2ZDT0dETTd6eGJV",
-   "title": "RBA Gold Sale: What the 10% Reserve Target Means for Central Bank Demand - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdnNjc21lSHZ3enljQ0dVR0NzM05sb2VXUTZveFp4bjBoNGRveDVQTHJBdWxja0x6VV9HbUZ4c0RJLS1ZMW9EVUFHOVFESzNkTzNQc25vRnByWDUweHNqMlh5RTNlazE5M0NxZy05ZVdZc3pILWItbV9YSGVxMnNHV0NLTXRuTzdRLWJrYjNnMWhTeDJVbkoyUGtTbFNtUVdNR0RER2ZDT0dETTd6eGJV?oc=5",
-   "date": "Wed, 16 Dec 2026 18:24:53 GMT",
-   "source": "Around Prague"
   },
   {
    "id": "CBMixAFBVV95cUxPdkxDMW1kdXJEVXQ1M0h2cHh1Si1MTjVqd2V3cWFTWVNkVlN1MHVtb2pNNHZPMWZndmFKRDJacWM0b0tmcmFTTUhEbjlCQXFKX0g0a1FHX1N3d1NqTk1yMXRpNXRkR29IY0oyREt3cTRMb1ZVT1FTNnhlQlZXM0U2RWk4VXpZVHN5dzVacmJ6R0dYWVkwTjZPMjY0N3hnYmtnQjZXcnlaUkY1MERrMTBFekY2dkRQSjN2eFo3dl9ENy1tSHJw",
@@ -1408,6 +1366,34 @@
    "source": "TradingView"
   },
   {
+   "id": "CBMiYkFVX3lxTE1uZF9oYXpwMVlKUmhlam12dGRaNThiYndiLS12eFlCLUZ2Q1ZQLVJoZG8xam40T0FMTWJhZGtibGlaU0lZVmhpWnpiWDlfSjN5Z3pBLS04M0N5b00yMjI2a0Z3",
+   "title": "Australia’s RBA sells 36 tonnes of gold for AUD 7.2 billion - CEO Magazyn",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uZF9oYXpwMVlKUmhlam12dGRaNThiYndiLS12eFlCLUZ2Q1ZQLVJoZG8xam40T0FMTWJhZGtibGlaU0lZVmhpWnpiWDlfSjN5Z3pBLS04M0N5b00yMjI2a0Z3?oc=5",
+   "date": "Thu, 17 Dec 2026 01:41:41 GMT",
+   "source": "CEO Magazyn"
+  },
+  {
+   "id": "CBMirwFBVV95cUxQdnNjc21lSHZ3enljQ0dVR0NzM05sb2VXUTZveFp4bjBoNGRveDVQTHJBdWxja0x6VV9HbUZ4c0RJLS1ZMW9EVUFHOVFESzNkTzNQc25vRnByWDUweHNqMlh5RTNlazE5M0NxZy05ZVdZc3pILWItbV9YSGVxMnNHV0NLTXRuTzdRLWJrYjNnMWhTeDJVbkoyUGtTbFNtUVdNR0RER2ZDT0dETTd6eGJV",
+   "title": "RBA Gold Sale: What the 10% Reserve Target Means for Central Bank Demand - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdnNjc21lSHZ3enljQ0dVR0NzM05sb2VXUTZveFp4bjBoNGRveDVQTHJBdWxja0x6VV9HbUZ4c0RJLS1ZMW9EVUFHOVFESzNkTzNQc25vRnByWDUweHNqMlh5RTNlazE5M0NxZy05ZVdZc3pILWItbV9YSGVxMnNHV0NLTXRuTzdRLWJrYjNnMWhTeDJVbkoyUGtTbFNtUVdNR0RER2ZDT0dETTd6eGJV?oc=5",
+   "date": "Wed, 16 Dec 2026 18:24:53 GMT",
+   "source": "Around Prague"
+  },
+  {
+   "id": "CBMitgFBVV95cUxQQTN5YWlJU0FiWTd0d3d6TW84Ri1qTXdwakhHc0U5YjQ1U09NNmhlblM5czVlbG9rM1pGdzVndTlfWjd4ZklHdEhENkFOaDVpU3ZOUjJUZURMYUk0OTduVUVWamVYUmZVWjVxOFZZYURoWUtYbXJ3SUxZU0hja0x0WWlYVXlLcmFPbm15ZXc0TkNZWExnTVh4MFdhQnpRcVlfd25WWnR1LTBFaVZVZjRGNUlJRjhGZw",
+   "title": "RBA Note Warns of AI Spillover as US Rout Hits Australian Stocks - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQTN5YWlJU0FiWTd0d3d6TW84Ri1qTXdwakhHc0U5YjQ1U09NNmhlblM5czVlbG9rM1pGdzVndTlfWjd4ZklHdEhENkFOaDVpU3ZOUjJUZURMYUk0OTduVUVWamVYUmZVWjVxOFZZYURoWUtYbXJ3SUxZU0hja0x0WWlYVXlLcmFPbm15ZXc0TkNZWExnTVh4MFdhQnpRcVlfd25WWnR1LTBFaVZVZjRGNUlJRjhGZw?oc=5",
+   "date": "Fri, 11 Dec 2026 00:30:00 GMT",
+   "source": "Bloomberg"
+  },
+  {
+   "id": "CBMi4AFBVV95cUxORUxpUkdRczcwc0NiS3JPUC1JeEFFRWxiVndWa3pfRjNIMUZmTm9ET29BRllxMG5LN2NiVTdCbnNRaXBnMVhpejVsb2czT3AyMi02c3VkcWZMTHpWVFhKR1FqM2Y1MGc1bGJjeElGaHRuNUxBeV9ORmlFMXlNM0tMY1NqdEtoNWNobHp4TTdybTJlRFpSU3ZYc1Z6QVVncUlNU0tEYzBRWkV6N1hIN1d3SmJzZlBWTEd4UHprN3EtWXhvaWVmUy1rR2dCcUpOa29OOG5XOFRmc1I5azFyeDFsdg",
+   "title": "RBA cashes in on gold rally, selling nearly half its reserves for $7.2 billion - Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORUxpUkdRczcwc0NiS3JPUC1JeEFFRWxiVndWa3pfRjNIMUZmTm9ET29BRllxMG5LN2NiVTdCbnNRaXBnMVhpejVsb2czT3AyMi02c3VkcWZMTHpWVFhKR1FqM2Y1MGc1bGJjeElGaHRuNUxBeV9ORmlFMXlNM0tMY1NqdEtoNWNobHp4TTdybTJlRFpSU3ZYc1Z6QVVncUlNU0tEYzBRWkV6N1hIN1d3SmJzZlBWTEd4UHprN3EtWXhvaWVmUy1rR2dCcUpOa29OOG5XOFRmc1I5azFyeDFsdg?oc=5",
+   "date": "Tue, 15 Dec 2026 01:24:00 GMT",
+   "source": "Proactive financial news"
+  },
+  {
    "id": "CBMiogFBVV95cUxQUVVhaF9hYnRidDh3Y18taW9FR0RacU85U1VEaGdqTEhzMkV0YUczMGpRNkI0WE5scUdTNUtQWk5Ud1ZZTmdFMjVGUDBMLVYtd09rd2dYRXQ0MHE1LTl4Q1V6LUNhdl8yVzNsNWZxTmFKMHlsTndrVTJlMWhMcndDbnZ2U3gyczd4a2VXcTNWbWNuNGFpRUs5S0ZneXNEd1RoMFE",
    "title": "Why did the RBA sell its gold? About 36 tonnes, nearly half, to make Australia's reserves safer - Nacionale",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUVVhaF9hYnRidDh3Y18taW9FR0RacU85U1VEaGdqTEhzMkV0YUczMGpRNkI0WE5scUdTNUtQWk5Ud1ZZTmdFMjVGUDBMLVYtd09rd2dYRXQ0MHE1LTl4Q1V6LUNhdl8yVzNsNWZxTmFKMHlsTndrVTJlMWhMcndDbnZ2U3gyczd4a2VXcTNWbWNuNGFpRUs5S0ZneXNEd1RoMFE?oc=5",
@@ -1415,32 +1401,11 @@
    "source": "Nacionale"
   },
   {
-   "id": "CBMilgFBVV95cUxONnYxYnNxSXhOaXhCcERGTWxGdTJkVGpKWVYxSHRuTnVjLXdWaTVhMFg5QjVaalpma3B0a2xsNzQ1OVRkR0VNQ25WRXJPVFRlOWl5ejhXQzNjbXpQU3drZHMxRzZpY213VWZ5TlR4YzB5Q1AyazZwOWQtZFNLRWI5RHJsT3EzYlJKZk5vQTlLeE5aQ3dzNmc",
-   "title": "RBA dumps half its gold. Should ASX gold investors worry? - The Motley Fool Australia",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONnYxYnNxSXhOaXhCcERGTWxGdTJkVGpKWVYxSHRuTnVjLXdWaTVhMFg5QjVaalpma3B0a2xsNzQ1OVRkR0VNQ25WRXJPVFRlOWl5ejhXQzNjbXpQU3drZHMxRzZpY213VWZ5TlR4YzB5Q1AyazZwOWQtZFNLRWI5RHJsT3EzYlJKZk5vQTlLeE5aQ3dzNmc?oc=5",
-   "date": "Wed, 16 Dec 2026 02:45:23 GMT",
-   "source": "The Motley Fool Australia"
-  },
-  {
    "id": "CBMiowFBVV95cUxNT0NyOFpFUEtERnplZDNLTVprQ0RHNXhVZjhvbWdESUVrZ01qeDdNSnQ4cjdBRTVsczB1bGNJZnhfUmo2S3FCX3VDSXFhVFZ5VXNRbnBGb25wQVNYSm9NX2Y1d0FoQkhHUnhLMHdSblpvanIwck9WR1hYbVZaTWtXUVk2QnNmdVZrVTRYc3l4TkJKSW9UazRSM1pqSlJzZ1ZNejhN",
    "title": "Australia shares gain ahead of RBA rate decision - marketscreener.com",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT0NyOFpFUEtERnplZDNLTVprQ0RHNXhVZjhvbWdESUVrZ01qeDdNSnQ4cjdBRTVsczB1bGNJZnhfUmo2S3FCX3VDSXFhVFZ5VXNRbnBGb25wQVNYSm9NX2Y1d0FoQkhHUnhLMHdSblpvanIwck9WR1hYbVZaTWtXUVk2QnNmdVZrVTRYc3l4TkJKSW9UazRSM1pqSlJzZ1ZNejhN?oc=5",
-   "date": "Tue, 08 Dec 2026 00:25:16 GMT",
+   "date": "Mon, 07 Dec 2026 08:00:00 GMT",
    "source": "marketscreener.com"
-  },
-  {
-   "id": "CBMiuAFBVV95cUxNZDlxNHpaeXZvQ3I5QlpfTkpUcnQxci1Qd3owUWd6V2l6N3Y0TlIzRDF6b205T0tzclNJVUltV29tazVlM0JUU1A4QTZMZ05Yb1BacVh6VVg1MFRpYkdPUFpRQ01oT280ZGVYUmZjNnBvVU5MWlYzX2lvQ1poTkQ0YWcwcmY2eGljYWhQRG1ralNqRWFjZWttWE5CZHpsNnRuY0xqc3MxWEUwYjFBdFVoa2l3ZzdVMGdp0gG-AUFVX3lxTE9oaWIzVi1ZempZcEtNclJYekM2YXdfOVN4NUc4RnJxVzlhMlFCWnljaVNBdzVNYXNJQkxuV1dxeUpjbTRUQUNNTGplV3F3WUVfaVBjeWJLcXhjdTVFaTZhMWJaLWZQY2UwUnhYWmRxVXB3MGdNTGI3WU1XcjdiV2w0aGZocV9qcXE2Q2JfNzNLR1lPRDlLVkdUR19USGF5WkpqcEtvYUZJai10REZkeF9JdzVOam1lLTlzX0VwV1E",
-   "title": "Australian shares edge lower as miners retreat, RBA decision looms - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZDlxNHpaeXZvQ3I5QlpfTkpUcnQxci1Qd3owUWd6V2l6N3Y0TlIzRDF6b205T0tzclNJVUltV29tazVlM0JUU1A4QTZMZ05Yb1BacVh6VVg1MFRpYkdPUFpRQ01oT280ZGVYUmZjNnBvVU5MWlYzX2lvQ1poTkQ0YWcwcmY2eGljYWhQRG1ralNqRWFjZWttWE5CZHpsNnRuY0xqc3MxWEUwYjFBdFVoa2l3ZzdVMGdp0gG-AUFVX3lxTE9oaWIzVi1ZempZcEtNclJYekM2YXdfOVN4NUc4RnJxVzlhMlFCWnljaVNBdzVNYXNJQkxuV1dxeUpjbTRUQUNNTGplV3F3WUVfaVBjeWJLcXhjdTVFaTZhMWJaLWZQY2UwUnhYWmRxVXB3MGdNTGI3WU1XcjdiV2w0aGZocV9qcXE2Q2JfNzNLR1lPRDlLVkdUR19USGF5WkpqcEtvYUZJai10REZkeF9JdzVOam1lLTlzX0VwV1E?oc=5",
-   "date": "Mon, 02 Nov 2026 08:00:00 GMT",
-   "source": "Livemint"
-  },
-  {
-   "id": "CBMizwFBVV95cUxOcnpkUWRBMERxdVFVb1RJRDRpckJURWloZUhveV9oLTh2alBvM0VXUFNzOTBLWFRBR3RhcTEybTV1Zmo2TkpwcnJZd18tSTFHRjRMU2R3aTI0ZzRYLVUzUXBMZGlNa1F6ejZnNHRBTkhva0xRMFJXa3cyV3hHOFlVLUZtY2ZEQ2NqZEFSOUdWWWNGc2l1ejZXSDBXM1QyQnU1SVQ4UXA0V0FZM19JcktUOHAwendWZlNFSTFkX1p2dmF0VXhYV0lhX2k1TktsN0XSAdQBQVVfeXFMT1YwM1YxdWRiODJkVzNBWTRfRVBUN0JKNEhrZkpfYy1SNkxuMDFkQXYtRFczdHlaZUZ5b0NzY21TYk1rNUNBdUFzQ1JDck5JcVljNzNuV1NRWGtaZm9LQWdrMXpRWjRkaXlsQThtc0dBeUpKVURIeEs4dnE3LWJUTkl3U0NGVnoxb2k4V2MyZ0lacXU4VzBlVjJaN1pBSXZjVzc3aTNKeU9rNVMxeTUwUTFMaHhmYWR4clhhUHdrMF9lZWVzcjNQQ25PRTRvOHhRbzJhdlE",
-   "title": "RBA, Black Box, Tata Steel: Jatin Gedia shares 3 stock ideas for today - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcnpkUWRBMERxdVFVb1RJRDRpckJURWloZUhveV9oLTh2alBvM0VXUFNzOTBLWFRBR3RhcTEybTV1Zmo2TkpwcnJZd18tSTFHRjRMU2R3aTI0ZzRYLVUzUXBMZGlNa1F6ejZnNHRBTkhva0xRMFJXa3cyV3hHOFlVLUZtY2ZEQ2NqZEFSOUdWWWNGc2l1ejZXSDBXM1QyQnU1SVQ4UXA0V0FZM19JcktUOHAwendWZlNFSTFkX1p2dmF0VXhYV0lhX2k1TktsN0XSAdQBQVVfeXFMT1YwM1YxdWRiODJkVzNBWTRfRVBUN0JKNEhrZkpfYy1SNkxuMDFkQXYtRFczdHlaZUZ5b0NzY21TYk1rNUNBdUFzQ1JDck5JcVljNzNuV1NRWGtaZm9LQWdrMXpRWjRkaXlsQThtc0dBeUpKVURIeEs4dnE3LWJUTkl3U0NGVnoxb2k4V2MyZ0lacXU4VzBlVjJaN1pBSXZjVzc3aTNKeU9rNVMxeTUwUTFMaHhmYWR4clhhUHdrMF9lZWVzcjNQQ25PRTRvOHhRbzJhdlE?oc=5",
-   "date": "Thu, 08 Oct 2026 07:00:00 GMT",
-   "source": "Business Standard"
   }
  ],
  "announcements": [
@@ -1583,6 +1548,7 @@
  "reports": [],
  "data_flags": [
   "DCF is a range, not a target; sensitive to growth & discount rate",
+  "EPS CAGR not available",
   "EV/FCF n/a (free cash flow negative, near zero or missing)",
   "Historical P/E not computable",
   "Only 4 years of statements available",

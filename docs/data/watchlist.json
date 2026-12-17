@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:33+05:30",
+ "updated": "2026-12-17T20:20+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
@@ -24,7 +24,7 @@
    "upside": -87.8,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-17T17:33+05:30"
+   "updated": "2026-12-17T20:18+05:30"
   },
   {
    "symbol": "AEQUS",
@@ -49,7 +49,7 @@
    "upside": null,
    "red_flags": 2,
    "results": null,
-   "updated": "2026-12-17T17:33+05:30"
+   "updated": "2026-12-17T20:18+05:30"
   },
   {
    "symbol": "MOTILALOFS",
@@ -74,7 +74,7 @@
    "upside": null,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-17T17:33+05:30"
+   "updated": "2026-12-17T20:18+05:30"
   },
   {
    "symbol": "HDFCBANK",
@@ -99,7 +99,7 @@
    "upside": 244.4,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-17T17:33+05:30"
+   "updated": "2026-12-17T20:19+05:30"
   },
   {
    "symbol": "RBA",
@@ -124,7 +124,7 @@
    "upside": -115.0,
    "red_flags": 3,
    "results": null,
-   "updated": "2026-12-17T17:33+05:30"
+   "updated": "2026-12-17T20:20+05:30"
   },
   {
    "symbol": "RKFORGE",
@@ -149,7 +149,7 @@
    "upside": null,
    "red_flags": 4,
    "results": null,
-   "updated": "2026-12-17T17:33+05:30"
+   "updated": "2026-12-17T20:20+05:30"
   }
  ]
 }

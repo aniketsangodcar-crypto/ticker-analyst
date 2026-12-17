@@ -1,6 +1,6 @@
 {
  "symbol": "AEQUS",
- "updated": "2026-12-17T03:29+05:30",
+ "updated": "2026-12-17T16:28+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
@@ -215,17 +215,17 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 43.6,
-  "macd": -2.25,
-  "macd_signal": -1.73,
-  "macd_histogram": -0.52,
-  "atr": 8.79,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 228.43,
+  "rsi14": 48.9,
+  "macd": -2.46,
+  "macd_signal": -1.96,
+  "macd_histogram": -0.5,
+  "atr": 9.21,
+  "dma50": 236.53,
+  "dma200": 211.66,
   "high_52w": 294.7,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.26,
+  "pct_from_52w_high": -22.5,
+  "volume_vs_avg": 0.46,
   "trend": "sideways",
   "darvas": {
    "status": "forming",
@@ -236,20 +236,29 @@
     "date": "2026-10-15",
     "type": "breakdown",
     "level": 260.6,
-    "bars_ago": 41
+    "bars_ago": 42
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   246.0,
+   256.2,
+   271.21
+  ],
+  "support_zones": [
+   215.0,
+   211.66,
+   196.5
+  ],
   "swing": {
    "setup": "wait",
-   "note": ""
+   "note": "Trigger 7.7% away",
+   "entry": 247.23,
+   "stop": 228.81,
+   "target": 284.07,
+   "risk_pct": 7.5,
+   "next_resistance": 256.20001220703125
   },
   "chart": [
-   {
-    "d": "2025-12-11",
-    "c": 151.43
-   },
    {
     "d": "2025-12-12",
     "c": 147.05
@@ -1244,7 +1253,11 @@
    },
    {
     "d": "2026-12-16",
-    "c": NaN
+    "c": 219.48
+   },
+   {
+    "d": "2026-12-17",
+    "c": 228.43
    }
   ]
  },
@@ -1332,6 +1345,20 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMipAJBVV95cUxPSmsxWU04ZVg1aGdmVW5lT2JUQUs1Smphd0d6MThNU2NxcEN0ZE85TmxjZml1c2hJSDdpck9la0JjNjVfN2Rid1NoT1psNnFBbFRMaTlZY3Nld3lPb09wWVlLRWZ0bW1GR2tnOEJJTXB6OENEb0oxTUloakhfdU5KTm5aOS1JSERyYWFqTXo2SjNOTHYzSlp0U1pQcFZKS1FfMUxUY2xfZF9TN0s1NnNvcUNvUjM5NjExUnhNX0haa0x5aVhDQl9JNjhEb2xPWmw0RHVPNWVJYzJwVHhPcVk5REVzTEZIWDhvZ1hpeU4zZldLaHAtNzBfYjk5ZlBTb0ZyMzVDdWVZVk5oSHExbUllZ2xxMWJ5YzhkVDA2eTRKeDU1UjBm",
+   "title": "AEQUS LTD. Share Price Today Up 5% - Equitymaster",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPSmsxWU04ZVg1aGdmVW5lT2JUQUs1Smphd0d6MThNU2NxcEN0ZE85TmxjZml1c2hJSDdpck9la0JjNjVfN2Rid1NoT1psNnFBbFRMaTlZY3Nld3lPb09wWVlLRWZ0bW1GR2tnOEJJTXB6OENEb0oxTUloakhfdU5KTm5aOS1JSERyYWFqTXo2SjNOTHYzSlp0U1pQcFZKS1FfMUxUY2xfZF9TN0s1NnNvcUNvUjM5NjExUnhNX0haa0x5aVhDQl9JNjhEb2xPWmw0RHVPNWVJYzJwVHhPcVk5REVzTEZIWDhvZ1hpeU4zZldLaHAtNzBfYjk5ZlBTb0ZyMzVDdWVZVk5oSHExbUllZ2xxMWJ5YzhkVDA2eTRKeDU1UjBm?oc=5",
+   "date": "Wed, 02 Dec 2026 08:00:00 GMT",
+   "source": "Equitymaster"
+  },
+  {
+   "id": "CBMi0wFBVV95cUxQS3NySjYyN2ZvX2pwd3oyeG1VUW9sWGpZbFgyY1djUVhqZFVXdUM5cnozaGkxQUtpODJyd1Y5MnBkSTBTd0g3LXExX3lWTTVlc3hDcFl6R3FwTWswYkg3RHE1cGNWVUhjVndpaWlVeGNMQmlnNUQwMkd3TDRpRFd3Wk9mSWRxQjJJclZXeTVqOFR5Qm1DdVFIVXRSQndIckVrRHRvOFI3X0kwQnlKZ01lN3FlZFBLMTNNTjF3eGNPa2dzQVRaTWdMWFRWS2syU3czdVNF0gHaAUFVX3lxTE81d3N3b2lXU0ZfMTZpbXQ3QUF5cXNTdzhZSDJfdk9Ud0xxSC1CQWNJeGhHc0szVlNmcVFha1ZEUzZxenB4dWZ1SktxYkx6eVRUeGpZdDNmTkVSS1VzZXNqS3d5RnVuZUVmb3BJbVBhM2pBNWNpeEt6cXh3V0RXSVRsOXNyRzl2S1kxemo0VkpiTDdRMEg2NmhZMWFzTzZuR0FyeWZZeE04dmY2TFpqYmYtaFk3akdIYnlpUWpiN3R0ZHh6MG1JS09CZlh6VDVnLXU4Y1pzZzdWbDJ3",
+   "title": "Aequs’ Q2 loss narrows marginally to ₹52.2 crore; order book at $1.1 billion - BusinessLine",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS3NySjYyN2ZvX2pwd3oyeG1VUW9sWGpZbFgyY1djUVhqZFVXdUM5cnozaGkxQUtpODJyd1Y5MnBkSTBTd0g3LXExX3lWTTVlc3hDcFl6R3FwTWswYkg3RHE1cGNWVUhjVndpaWlVeGNMQmlnNUQwMkd3TDRpRFd3Wk9mSWRxQjJJclZXeTVqOFR5Qm1DdVFIVXRSQndIckVrRHRvOFI3X0kwQnlKZ01lN3FlZFBLMTNNTjF3eGNPa2dzQVRaTWdMWFRWS2syU3czdVNF0gHaAUFVX3lxTE81d3N3b2lXU0ZfMTZpbXQ3QUF5cXNTdzhZSDJfdk9Ud0xxSC1CQWNJeGhHc0szVlNmcVFha1ZEUzZxenB4dWZ1SktxYkx6eVRUeGpZdDNmTkVSS1VzZXNqS3d5RnVuZUVmb3BJbVBhM2pBNWNpeEt6cXh3V0RXSVRsOXNyRzl2S1kxemo0VkpiTDdRMEg2NmhZMWFzTzZuR0FyeWZZeE04dmY2TFpqYmYtaFk3akdIYnlpUWpiN3R0ZHh6MG1JS09CZlh6VDVnLXU4Y1pzZzdWbDJ3?oc=5",
+   "date": "Mon, 26 Oct 2026 07:00:00 GMT",
+   "source": "BusinessLine"
+  },
   {
    "id": "CBMijwFBVV95cUxOVGxac2VNWlpEblZfdXFOX1dZVVQ0d29tNWlBSFhNN0tBbVNqck43UlotUVVOdVlYXzFuV0l2SUYtWDQ2ZmJzRnBnT3ZfRFFFNFotNjhNQVFEZ01HQmxjZnhaWmxObVhMQTZzMFhQeWRqYms0QjhDdnZaMXpEdEVYWkFuOEZEUkF3eWRrTUlmVQ",
    "title": "Aequs Share Price Decline Despite New Long-Term Safran Deals For Airbus And Boeing Components - Kotak Neo",

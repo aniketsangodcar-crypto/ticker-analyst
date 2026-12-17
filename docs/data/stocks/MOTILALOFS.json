@@ -1,6 +1,6 @@
 {
  "symbol": "MOTILALOFS",
- "updated": "2026-12-17T03:31+05:30",
+ "updated": "2026-12-17T16:29+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Motilal Oswal Financial Services Limited",
@@ -200,46 +200,48 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 72.2,
-  "macd": 48.09,
-  "macd_signal": 47.13,
-  "macd_histogram": 0.96,
-  "atr": 41.3,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 1286.7,
+  "rsi14": 63.4,
+  "macd": 42.75,
+  "macd_signal": 45.61,
+  "macd_histogram": -2.86,
+  "atr": 44.53,
+  "dma50": 1134.45,
+  "dma200": 939.04,
   "high_52w": 1330.0,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.68,
-  "trend": "sideways",
+  "pct_from_52w_high": -3.3,
+  "volume_vs_avg": 2.0,
+  "trend": "up",
   "darvas": {
-   "status": "fresh breakout",
-   "top": 1277.8,
+   "status": "forming",
+   "top": null,
    "bottom": null,
    "days_in_box": null,
    "last_break": {
     "date": "2026-12-09",
     "type": "breakout",
     "level": 1277.8,
-    "bars_ago": 5
+    "bars_ago": 6
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   1330.0
+  ],
+  "support_zones": [
+   1200.7,
+   1134.45,
+   993.2
+  ],
   "swing": {
    "setup": "wait",
-   "note": "Trigger nan% away",
-   "entry": 1284.19,
-   "stop": 1201.59,
-   "target": 1449.39,
-   "risk_pct": 6.4,
+   "note": "Trigger 3.4% away",
+   "entry": 1336.65,
+   "stop": 1247.59,
+   "target": 1514.77,
+   "risk_pct": 6.7,
    "next_resistance": null
   },
   "chart": [
-   {
-    "d": "2025-12-11",
-    "c": 832.5
-   },
    {
     "d": "2025-12-12",
     "c": 864.55
@@ -1234,7 +1236,11 @@
    },
    {
     "d": "2026-12-16",
-    "c": NaN
+    "c": 1257.1
+   },
+   {
+    "d": "2026-12-17",
+    "c": 1286.7
    }
   ]
  },
@@ -1318,6 +1324,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMihgJBVV95cUxNeklPcDJIOFBnU1RUQmxhWWZQR3NZbUVLNlJmN1dRRnZsbEN4cnNRLUxVWEFEWUFhb0ZWQ20yOG1aaXR3VG1FUkxuaHZDdUg5Wjh0bEVVSE9ZeVdQR2xscnk2TEVYaXVwQ2RRY1pRaXV4TkNob1h5bTNVVWhXWU4wamswZWxIT2IwUWt0eDA3RWlzdndhUlhpSUZubFBIS1Q2dWRfUGpEMVZmRHdTRjNQdlBoVFdvZVB3RWI0eUE4WlNaeXBEZ2hzUVRVcXQyUF9Vc0FqOGc5bVJoU2gyNXd1RmxnNThSQ0hsQmtHS3BSamdVSFM5VVYzbURTRmx1WFRETlRFYm930gGLAkFVX3lxTE9GWFQ1NmFpX1FUWmZPVlB3aThfTjh4WHE3SXdvbm9PbUNscndjZTQ5S3hmTldVVk5zaml4bTNOTkFYLW1GZjJfUVcyQVprSWtzSUpZOHZKcmJ2clJXelo2SmY0eUpVcmJ0QURwS0tTS0I0bjZhNzV4OE9OeVJmOGZObnkydWdEVjQ0aE9DUTBTTGVnbTNkc2tKYUJ1eXRCZ1hCaTdGa3BXaDlvR3FZUkZmWFE4Z2YzZXBDZF9QSEF5eEIwMjlZTW9FdU1Ud3pJTkRHcEg3bjFDNHVCbXpNTVZNXzNNYXR4SHY0TXFKamNUemZCMEtRZXlObG1tRWowR3A4VU9WLUxrN2tjRQ",
+   "title": "Motilal Oswal Financial Services (NSE:MOTILALOFS) Is Paying Out A Larger Dividend Than Last Year - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNeklPcDJIOFBnU1RUQmxhWWZQR3NZbUVLNlJmN1dRRnZsbEN4cnNRLUxVWEFEWUFhb0ZWQ20yOG1aaXR3VG1FUkxuaHZDdUg5Wjh0bEVVSE9ZeVdQR2xscnk2TEVYaXVwQ2RRY1pRaXV4TkNob1h5bTNVVWhXWU4wamswZWxIT2IwUWt0eDA3RWlzdndhUlhpSUZubFBIS1Q2dWRfUGpEMVZmRHdTRjNQdlBoVFdvZVB3RWI0eUE4WlNaeXBEZ2hzUVRVcXQyUF9Vc0FqOGc5bVJoU2gyNXd1RmxnNThSQ0hsQmtHS3BSamdVSFM5VVYzbURTRmx1WFRETlRFYm930gGLAkFVX3lxTE9GWFQ1NmFpX1FUWmZPVlB3aThfTjh4WHE3SXdvbm9PbUNscndjZTQ5S3hmTldVVk5zaml4bTNOTkFYLW1GZjJfUVcyQVprSWtzSUpZOHZKcmJ2clJXelo2SmY0eUpVcmJ0QURwS0tTS0I0bjZhNzV4OE9OeVJmOGZObnkydWdEVjQ0aE9DUTBTTGVnbTNkc2tKYUJ1eXRCZ1hCaTdGa3BXaDlvR3FZUkZmWFE4Z2YzZXBDZF9QSEF5eEIwMjlZTW9FdU1Ud3pJTkRHcEg3bjFDNHVCbXpNTVZNXzNNYXR4SHY0TXFKamNUemZCMEtRZXlObG1tRWowR3A4VU9WLUxrN2tjRQ?oc=5",
+   "date": "Fri, 30 Jan 2026 08:00:00 GMT",
+   "source": "Simply Wall St"
+  },
   {
    "id": "CBMi6AFBVV95cUxPdVdlZWc1OVlfejIwQ3ZDdngzY083eHVwUEhNY2M4TVBxcExBaS1ZeXoybHZwbDhhcTAzaEpqRGlBLUR2NkJxb0h5dG1RZGwyejNqdHVKeHFmTDkxdUF0X0x6SjFtaVBFc2tOV2Z6TjA3NEdaNjZIZmFzMjFMQlYtNkNsZXlsV0hQVS1XNk5LR3cyaWdBVVZrZU00V1ZOUzV1TmRmS050YU1PdHotN3FuNlhNRXdwdnZFbXdmRW44UF9zWUh1NUtrcmV2Xy1LQm9vYjRpbURlTTZMOWYzVW5pWjFKb2lCNmFZ",
    "title": "Motilal Oswal Financial Services Limited Reports Earnings Results for the First Quarter Ended June 30, 2026 - marketscreener.com",

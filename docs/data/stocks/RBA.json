@@ -1,6 +1,6 @@
 {
  "symbol": "RBA",
- "updated": "2026-12-17T03:34+05:30",
+ "updated": "2026-12-17T16:32+05:30",
  "added": "2026-12-14",
  "info": {
   "name": "Restaurant Brands Asia Limited",
@@ -223,46 +223,50 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 58.0,
-  "macd": 1.63,
-  "macd_signal": 1.01,
-  "macd_histogram": 0.62,
-  "atr": 3.47,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 94.94,
+  "rsi14": 54.9,
+  "macd": 1.4,
+  "macd_signal": 1.05,
+  "macd_histogram": 0.34,
+  "atr": 3.65,
+  "dma50": 91.36,
+  "dma200": 79.37,
   "high_52w": 111.15,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.73,
-  "trend": "sideways",
+  "pct_from_52w_high": -14.6,
+  "volume_vs_avg": 0.46,
+  "trend": "up",
   "darvas": {
    "status": "in box",
    "top": 101.0,
    "bottom": 85.5,
-   "days_in_box": 26,
+   "days_in_box": 27,
    "last_break": {
     "date": "2026-09-18",
     "type": "breakdown",
     "level": 95.17,
-    "bars_ago": 59
+    "bars_ago": 60
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   97.0,
+   101.0,
+   111.15
+  ],
+  "support_zones": [
+   91.36,
+   89.5,
+   85.5
+  ],
   "swing": {
    "setup": "wait",
-   "note": "Trigger nan% away",
+   "note": "Trigger 6.4% away",
    "entry": 101.5,
-   "stop": 94.56,
-   "target": 115.38,
-   "risk_pct": 6.8,
-   "next_resistance": null
+   "stop": 94.2,
+   "target": 116.1,
+   "risk_pct": 7.2,
+   "next_resistance": 101.0
   },
   "chart": [
-   {
-    "d": "2025-12-11",
-    "c": 64.89
-   },
    {
     "d": "2025-12-12",
     "c": 67.91
@@ -1257,7 +1261,11 @@
    },
    {
     "d": "2026-12-16",
-    "c": NaN
+    "c": 93.03
+   },
+   {
+    "d": "2026-12-17",
+    "c": 94.94
    }
   ]
  },
@@ -1350,6 +1358,27 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMilAFBVV95cUxPc1RoYVFYaVkxYV9fSmZhaWxDcmtSOHA3ckhFRnlkX2x5WEt6S3pHVjVsYVdqN053TkpMbXowdVFoUzVsaFYzR3lkQ29Bd3MxUkdfRVVZNjBFRS1UQ2VFUGxBc0Nia1NBazlUZWZpazRvT2hVNWtCRmVnWUdFcDR3Y2gxVEY1VVVycHdwY3hHUGRSRU010gGaAUFVX3lxTFBzc08wbDdkY3VKTEtFVUpzQV9pMy1qOFZCQjcyTmFDcHo3NkJrNEo5aGhuV2hIbjJucDJZWVA5UmdRYjRkWTNHekJOb1RSZFh3dWpTWWtITXlBT0ZlenRrUVc2aWdJN3o3M182YmhXeDMwX21WamR4NWFFUVZ5cVBzaTZXczl1X01PaVJqeFYwYm94M21PbjlwcHc",
+   "title": "Why has Australia sold half of its gold reserves? - Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1RoYVFYaVkxYV9fSmZhaWxDcmtSOHA3ckhFRnlkX2x5WEt6S3pHVjVsYVdqN053TkpMbXowdVFoUzVsaFYzR3lkQ29Bd3MxUkdfRVVZNjBFRS1UQ2VFUGxBc0Nia1NBazlUZWZpazRvT2hVNWtCRmVnWUdFcDR3Y2gxVEY1VVVycHdwY3hHUGRSRU010gGaAUFVX3lxTFBzc08wbDdkY3VKTEtFVUpzQV9pMy1qOFZCQjcyTmFDcHo3NkJrNEo5aGhuV2hIbjJucDJZWVA5UmdRYjRkWTNHekJOb1RSZFh3dWpTWWtITXlBT0ZlenRrUVc2aWdJN3o3M182YmhXeDMwX21WamR4NWFFUVZ5cVBzaTZXczl1X01PaVJqeFYwYm94M21PbjlwcHc?oc=5",
+   "date": "Wed, 16 Dec 2026 15:57:01 GMT",
+   "source": "Al Jazeera"
+  },
+  {
+   "id": "CBMiYkFVX3lxTE1uZF9oYXpwMVlKUmhlam12dGRaNThiYndiLS12eFlCLUZ2Q1ZQLVJoZG8xam40T0FMTWJhZGtibGlaU0lZVmhpWnpiWDlfSjN5Z3pBLS04M0N5b00yMjI2a0Z3",
+   "title": "Australia’s RBA sells 36 tonnes of gold for AUD 7.2 billion - CEO Magazyn",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uZF9oYXpwMVlKUmhlam12dGRaNThiYndiLS12eFlCLUZ2Q1ZQLVJoZG8xam40T0FMTWJhZGtibGlaU0lZVmhpWnpiWDlfSjN5Z3pBLS04M0N5b00yMjI2a0Z3?oc=5",
+   "date": "Thu, 17 Dec 2026 01:41:41 GMT",
+   "source": "CEO Magazyn"
+  },
+  {
+   "id": "CBMitgFBVV95cUxQQTN5YWlJU0FiWTd0d3d6TW84Ri1qTXdwakhHc0U5YjQ1U09NNmhlblM5czVlbG9rM1pGdzVndTlfWjd4ZklHdEhENkFOaDVpU3ZOUjJUZURMYUk0OTduVUVWamVYUmZVWjVxOFZZYURoWUtYbXJ3SUxZU0hja0x0WWlYVXlLcmFPbm15ZXc0TkNZWExnTVh4MFdhQnpRcVlfd25WWnR1LTBFaVZVZjRGNUlJRjhGZw",
+   "title": "RBA Note Warns of AI Spillover as US Rout Hits Australian Stocks - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQTN5YWlJU0FiWTd0d3d6TW84Ri1qTXdwakhHc0U5YjQ1U09NNmhlblM5czVlbG9rM1pGdzVndTlfWjd4ZklHdEhENkFOaDVpU3ZOUjJUZURMYUk0OTduVUVWamVYUmZVWjVxOFZZYURoWUtYbXJ3SUxZU0hja0x0WWlYVXlLcmFPbm15ZXc0TkNZWExnTVh4MFdhQnpRcVlfd25WWnR1LTBFaVZVZjRGNUlJRjhGZw?oc=5",
+   "date": "Fri, 11 Dec 2026 00:30:00 GMT",
+   "source": "Bloomberg"
+  },
   {
    "id": "CBMilAFBVV95cUxPc1RoYVFYaVkxYV9fSmZhaWxDcmtSOHA3ckhFRnlkX2x5WEt6S3pHVjVsYVdqN053TkpMbXowdVFoUzVsaFYzR3lkQ29Bd3MxUkdfRVVZNjBFRS1UQ2VFUGxBc0Nia1NBazlUZWZpazRvT2hVNWtCRmVnWUdFcDR3Y2gxVEY1VVVycHdwY3hHUGRSRU010gGaAUFVX3lxTFBzc08wbDdkY3VKTEtFVUpzQV9pMy1qOFZCQjcyTmFDcHo3NkJrNEo5aGhuV2hIbjJucDJZWVA5UmdRYjRkWTNHekJOb1RSZFh3dWpTWWtITXlBT0ZlenRrUVc2aWdJN3o3M182YmhXeDMwX21WamR4NWFFUVZ5cVBzaTZXczl1X01PaVJqeFYwYm94M21PbjlwcHc",
    "title": "Why has Australia sold half of its gold reserves? - Al Jazeera",

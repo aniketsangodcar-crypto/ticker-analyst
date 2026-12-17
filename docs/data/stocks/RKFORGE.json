@@ -1,6 +1,6 @@
 {
  "symbol": "RKFORGE",
- "updated": "2026-12-17T03:35+05:30",
+ "updated": "2026-12-17T16:34+05:30",
  "added": "2026-12-16",
  "info": {
   "name": "Ramkrishna Forgings Limited",
@@ -215,18 +215,18 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 77.6,
-  "macd": 36.32,
-  "macd_signal": 30.91,
-  "macd_histogram": 5.41,
-  "atr": 28.88,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 925.1,
+  "rsi14": 77.2,
+  "macd": 43.44,
+  "macd_signal": 33.97,
+  "macd_histogram": 9.48,
+  "atr": 29.56,
+  "dma50": 744.28,
+  "dma200": 642.63,
   "high_52w": 930.9,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.99,
-  "trend": "sideways",
+  "pct_from_52w_high": -0.6,
+  "volume_vs_avg": 0.88,
+  "trend": "up",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -236,20 +236,27 @@
     "date": "2026-12-01",
     "type": "breakout",
     "level": 804.0,
-    "bars_ago": 11
+    "bars_ago": 12
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   930.9
+  ],
+  "support_zones": [
+   735.05,
+   713.35,
+   689.45
+  ],
   "swing": {
    "setup": "wait",
-   "note": ""
+   "note": "Trigger 0.6% away",
+   "entry": 935.55,
+   "stop": 876.43,
+   "target": 1053.79,
+   "risk_pct": 6.3,
+   "next_resistance": null
   },
   "chart": [
-   {
-    "d": "2025-12-11",
-    "c": 519.4
-   },
    {
     "d": "2025-12-12",
     "c": 516.15
@@ -1244,7 +1251,11 @@
    },
    {
     "d": "2026-12-16",
-    "c": NaN
+    "c": 906.65
+   },
+   {
+    "d": "2026-12-17",
+    "c": 925.1
    }
   ]
  },
@@ -1344,6 +1355,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMi4AFBVV95cUxQM1dOLVlScmRmaFB5WGNtaGlqWjA2YXFXek5FaC1QdUZmNDRBaTVnWFFjWldUNGZnNUVRUWtMR1dlMTltcFEtUmtCVlRLdmJwM3NqaURRRGxRdFVGYy1QTFJaZEZNeFV6dUJrZE8zOXl0ZVJwckV6VkhqbENwT0s5c1hLU2NVQ2ZUY3B5QkwyNnQ2ckVzQnR3VmpmWUxzeC1FWDNSUDBlN3otOGR5REdfWDZfOWlhZ0ZKdU9DNmpuQUxpU2o3ZXVnTC1Xc3MzaENqQXp1M2pIb0VfUkhCY3ROZtIB5gFBVV95cUxQSzR2bkdUMXp3QlNZYW92SDFKQ0gteGlGeEozaUZvYzQ0WlZ5MklxeWxaaF9qVnZTMzRlUVVxWVRnUEFHM3NGek9rUF9vTVU2R1hfUDFxU2hBMUphQUFYSDFLWVJXTVUwbVZCNVZhVVVic2NwNXZhUDFUZTNJYlZOTVpab21EZlliZFBzSHhHM0s1MEpNd0pBbzQ1VWxkUWtZLXVDSzhMdWl5VGVDXzFzeEZ3RzJIUW8yRUJMeGpxNktCSk1IckozZldzZ1ZFeU5tdXJRMlczZ2liRXhsaVd5czMzWEFwZw",
+   "title": "Be Sure To Check Out Ramkrishna Forgings Limited (NSE:RKFORGE) Before It Goes Ex-Dividend - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM1dOLVlScmRmaFB5WGNtaGlqWjA2YXFXek5FaC1QdUZmNDRBaTVnWFFjWldUNGZnNUVRUWtMR1dlMTltcFEtUmtCVlRLdmJwM3NqaURRRGxRdFVGYy1QTFJaZEZNeFV6dUJrZE8zOXl0ZVJwckV6VkhqbENwT0s5c1hLU2NVQ2ZUY3B5QkwyNnQ2ckVzQnR3VmpmWUxzeC1FWDNSUDBlN3otOGR5REdfWDZfOWlhZ0ZKdU9DNmpuQUxpU2o3ZXVnTC1Xc3MzaENqQXp1M2pIb0VfUkhCY3ROZtIB5gFBVV95cUxQSzR2bkdUMXp3QlNZYW92SDFKQ0gteGlGeEozaUZvYzQ0WlZ5MklxeWxaaF9qVnZTMzRlUVVxWVRnUEFHM3NGek9rUF9vTVU2R1hfUDFxU2hBMUphQUFYSDFLWVJXTVUwbVZCNVZhVVVic2NwNXZhUDFUZTNJYlZOTVpab21EZlliZFBzSHhHM0s1MEpNd0pBbzQ1VWxkUWtZLXVDSzhMdWl5VGVDXzFzeEZ3RzJIUW8yRUJMeGpxNktCSk1IckozZldzZ1ZFeU5tdXJRMlczZ2liRXhsaVd5czMzWEFwZw?oc=5",
+   "date": "Mon, 02 Nov 2026 08:00:00 GMT",
+   "source": "Simply Wall St"
+  },
   {
    "id": "CBMi6AFBVV95cUxNSjE4Z2xiSTVITU1PaUdQNjRHV21HR1dTdWhRZEZ0bDJRWUNLTnZmVmVLRzQ4TTRsb2tITDJ5Tm9lSlE5VU1yYkFMMkFBYjNLWGFsWkhiekh4VE5fWWpqTU4tTlc4cXhDLU5hNkFsZ0MzVkgzdmg3SnNRR3c3b2dsNkt1cVluT003VGpGajBOUFBCejdTQW8tMkJXN2h4UTlocWVSakZ0MmFRWUlIbWY4LWdISnlScnZtNFNSWGtHT1hscXVyU2ROVGtTU1dhSS01YUtJNDB6aUpLdkNCVFR4cmpNUlI0ZUdf",
    "title": "Ramkrishna Forgings Limited Announces Execution of Power Purchase Agreement and Share Subscription and Shareholders Agreements with Ampin C&I Power Forty-Two Private Limited and Ampin C&I Power Private Limited - marketscreener.com",

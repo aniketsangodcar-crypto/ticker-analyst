@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-17T03:32+05:30",
+ "updated": "2026-12-17T16:30+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -208,18 +208,18 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 66.5,
-  "macd": 26.03,
-  "macd_signal": 28.59,
-  "macd_histogram": -2.56,
-  "atr": 15.5,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 877.5,
+  "rsi14": 66.9,
+  "macd": 24.62,
+  "macd_signal": 27.71,
+  "macd_histogram": -3.09,
+  "atr": 16.21,
+  "dma50": 784.3,
+  "dma200": 773.68,
   "high_52w": 1006.4,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.55,
-  "trend": "sideways",
+  "pct_from_52w_high": -12.8,
+  "volume_vs_avg": 0.87,
+  "trend": "up",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -229,20 +229,27 @@
     "date": "2026-10-26",
     "type": "breakdown",
     "level": 690.5,
-    "bars_ago": 35
+    "bars_ago": 36
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   994.0
+  ],
+  "support_zones": [
+   846.0,
+   784.3,
+   762.25
+  ],
   "swing": {
    "setup": "wait",
-   "note": ""
+   "note": "Trigger 13.3% away",
+   "entry": 998.97,
+   "stop": 966.54,
+   "target": 1063.83,
+   "risk_pct": 3.2,
+   "next_resistance": null
   },
   "chart": [
-   {
-    "d": "2025-12-11",
-    "c": 1000.3
-   },
    {
     "d": "2025-12-12",
     "c": 1001.5
@@ -1237,7 +1244,11 @@
    },
    {
     "d": "2026-12-16",
-    "c": NaN
+    "c": 879.0
+   },
+   {
+    "d": "2026-12-17",
+    "c": 877.5
    }
   ]
  },
@@ -1315,6 +1326,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMizgFBVV95cUxON1J2c3VVM1p4RnpremxWa2lndHdlZ1pxYXdwcXBTZ0J1YzNaU1ZxSzhyNGNQNjBheDd2dDk1S0hUQ1JibmduYzQwbTU3dDRYUW9UNHEzWVh6akVPcHlRRjlPMzZ0clQ5V3BoaGR3Ry1vaTV6dndaMTNjSlhsRjZPakszLUdnZlJ6RWF0WmlxOUgwQkZBY2FGcXBQMkE2d0s2NEppdFNRMkVURzdXWUdqckRCMFYyaDBzV1VsQ21BNjA3YWNXajVMLU9LeTUzQdIB0wFBVV95cUxPa0xGeEZzNWNMTldJckY0dWo1MUkzYkJtZnFqWWtHekNOOFVDZjNIc0xIaXlWME9wQ3hZSEFNbFd6TEYyMmJrYlA2T1BqQ0pfWG5HbE9ROEI0UEFKcmdVdlVmS2ZVNE1HMWNUcTlBNmF3YVpac0pPX2R0ZWRkRV9RUmlqaHp6dEZycmhJRW5JX1l1YS1idHJQQmRPd3k4MktNUHZCQXp4VVVyeDdiT2t2b1J6aFBlNUhTWVVVX1JxYklOTW9fMmh3YnBnNmJPdUQ2RmFN",
+   "title": "HDFC Bank (NSEI:HDFCBANK) Stock Looks Pricey Following Its 30% Five Year Return - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON1J2c3VVM1p4RnpremxWa2lndHdlZ1pxYXdwcXBTZ0J1YzNaU1ZxSzhyNGNQNjBheDd2dDk1S0hUQ1JibmduYzQwbTU3dDRYUW9UNHEzWVh6akVPcHlRRjlPMzZ0clQ5V3BoaGR3Ry1vaTV6dndaMTNjSlhsRjZPakszLUdnZlJ6RWF0WmlxOUgwQkZBY2FGcXBQMkE2d0s2NEppdFNRMkVURzdXWUdqckRCMFYyaDBzV1VsQ21BNjA3YWNXajVMLU9LeTUzQdIB0wFBVV95cUxPa0xGeEZzNWNMTldJckY0dWo1MUkzYkJtZnFqWWtHekNOOFVDZjNIc0xIaXlWME9wQ3hZSEFNbFd6TEYyMmJrYlA2T1BqQ0pfWG5HbE9ROEI0UEFKcmdVdlVmS2ZVNE1HMWNUcTlBNmF3YVpac0pPX2R0ZWRkRV9RUmlqaHp6dEZycmhJRW5JX1l1YS1idHJQQmRPd3k4MktNUHZCQXp4VVVyeDdiT2t2b1J6aFBlNUhTWVVVX1JxYklOTW9fMmh3YnBnNmJPdUQ2RmFN?oc=5",
+   "date": "Wed, 16 Dec 2026 23:16:45 GMT",
+   "source": "Simply Wall St"
+  },
   {
    "id": "CBMiW0FVX3lxTE5XTzhGSUFMZ1NyVWthWVk2cEZ3RHZQc0VuT3BxQTBWM3B2V2hIQTBBOENtV0loTTBwXy0tczFvQXEwZlRLTlVhS2hmSkdJb3hFX3JlSlJBTU1weTg",
    "title": "HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",

@@ -1,6 +1,6 @@
 {
  "symbol": "MOTILALOFS",
- "updated": "2026-12-18T00:15+05:30",
+ "updated": "2026-12-18T16:03+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Motilal Oswal Financial Services Limited",
@@ -200,18 +200,18 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 58.8,
-  "macd": 44.05,
-  "macd_signal": 45.87,
-  "macd_histogram": -1.82,
-  "atr": 44.53,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 1316.7,
+  "rsi14": 67.3,
+  "macd": 43.63,
+  "macd_signal": 45.21,
+  "macd_histogram": -1.58,
+  "atr": 44.35,
+  "dma50": 1139.16,
+  "dma200": 941.9,
   "high_52w": 1330.0,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 2.0,
-  "trend": "sideways",
+  "pct_from_52w_high": -1.0,
+  "volume_vs_avg": 0.8,
+  "trend": "up",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -221,20 +221,27 @@
     "date": "2026-12-09",
     "type": "breakout",
     "level": 1277.8,
-    "bars_ago": 6
+    "bars_ago": 7
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   1330.0
+  ],
+  "support_zones": [
+   1200.7,
+   1139.16,
+   993.2
+  ],
   "swing": {
    "setup": "wait",
-   "note": ""
+   "note": "Trigger 1.0% away",
+   "entry": 1336.65,
+   "stop": 1247.95,
+   "target": 1514.05,
+   "risk_pct": 6.6,
+   "next_resistance": null
   },
   "chart": [
-   {
-    "d": "2025-12-12",
-    "c": 864.55
-   },
    {
     "d": "2025-12-15",
     "c": 843.75
@@ -1229,7 +1236,11 @@
    },
    {
     "d": "2026-12-17",
-    "c": NaN
+    "c": 1286.7
+   },
+   {
+    "d": "2026-12-18",
+    "c": 1316.7
    }
   ]
  },
@@ -1313,6 +1324,20 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMiZkFVX3lxTFBMUk9GTnNwOW5uZGlfOVl2RnFyY3RVcUZGRUFDY0tlbDRSVUhlTW5tMjE2TEtnUHlCbWpza1NQTVdkd09NTEFzaVVZT1hWNW9TRWxlSHphSlEzbTY5UW5ZS2t1TFA3UQ",
+   "title": "Motilal Oswal Financial Services Ltd - Equitypandit",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMUk9GTnNwOW5uZGlfOVl2RnFyY3RVcUZGRUFDY0tlbDRSVUhlTW5tMjE2TEtnUHlCbWpza1NQTVdkd09NTEFzaVVZT1hWNW9TRWxlSHphSlEzbTY5UW5ZS2t1TFA3UQ?oc=5",
+   "date": "Sat, 06 Sep 2025 20:47:14 GMT",
+   "source": "Equitypandit"
+  },
+  {
+   "id": "CBMihAJBVV95cUxPZXJZOUJ0X05MaWM2TGs5SWhlTWFxUndnZG5uN29CWHQ2RDY2SVVuNjFuYndKSENMX0pjaS1CM08zOTNlanNRVk0ySzFsSDBocGFod3l4d2p0SkNuNW0yNlplYWlTX0VyMWRyQVMtRnZNcEljckF2RXdySnotbXptRDdfUWx5SmJJY0hiell0VGxMYjJlRGUtOFJwbHFUZ2FNcUZGVkVBUTByRTdxbVhOMEtBZ2JaTXpFWlExV29sOEtFNmxBa29hYUwxcDJSVEtpaUdiUkVhX0IyWmdoSV9aNzNIeWRkREtJdVpCRmExLWRtYnc3a2ZhZ3l3UU9qNE9FZV9QaA",
+   "title": "Motilal Oswal Q1 FY27 Results: Why MOTILALOFS Shares Fell Despite Record Profit - Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZXJZOUJ0X05MaWM2TGs5SWhlTWFxUndnZG5uN29CWHQ2RDY2SVVuNjFuYndKSENMX0pjaS1CM08zOTNlanNRVk0ySzFsSDBocGFod3l4d2p0SkNuNW0yNlplYWlTX0VyMWRyQVMtRnZNcEljckF2RXdySnotbXptRDdfUWx5SmJJY0hiell0VGxMYjJlRGUtOFJwbHFUZ2FNcUZGVkVBUTByRTdxbVhOMEtBZ2JaTXpFWlExV29sOEtFNmxBa29hYUwxcDJSVEtpaUdiUkVhX0IyWmdoSV9aNzNIeWRkREtJdVpCRmExLWRtYnc3a2ZhZ3l3UU9qNE9FZV9QaA?oc=5",
+   "date": "Fri, 24 Jul 2026 07:00:00 GMT",
+   "source": "Kalkine India"
+  },
   {
    "id": "CBMimAFBVV95cUxPcDVheHpJeVRzVnlxZHVUOUI1cktPOFpYU2pRbmJ6TEFPamRZY3JJU2RXR0VaYmtwMzhJWUpXcXlTczVrcW8xLWIzUDhSRWFMNDF4dnZWTkdUSC1nWHZmX2gtWmhiTjlINHU5ZVdjbTNRbS14UUFSMTJ6TXJfTEg0UUc1WF9XZ3ZtQllPcDJaS0t1TFA1LXVzUw",
    "title": "Motilal Oswal Financial Services Share Price Rises 4.81% - Univest",

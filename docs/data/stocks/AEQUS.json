@@ -1,6 +1,6 @@
 {
  "symbol": "AEQUS",
- "updated": "2026-12-18T00:12+05:30",
+ "updated": "2026-12-18T16:02+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
@@ -215,17 +215,17 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 41.4,
-  "macd": -2.78,
-  "macd_signal": -2.02,
-  "macd_histogram": -0.76,
-  "atr": 9.21,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 230.49,
+  "rsi14": 50.5,
+  "macd": -2.01,
+  "macd_signal": -1.97,
+  "macd_histogram": -0.04,
+  "atr": 8.97,
+  "dma50": 235.42,
+  "dma200": 212.1,
   "high_52w": 294.7,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.46,
+  "pct_from_52w_high": -21.8,
+  "volume_vs_avg": 0.44,
   "trend": "sideways",
   "darvas": {
    "status": "forming",
@@ -236,20 +236,29 @@
     "date": "2026-10-15",
     "type": "breakdown",
     "level": 260.6,
-    "bars_ago": 42
+    "bars_ago": 43
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   246.0,
+   256.2,
+   271.21
+  ],
+  "support_zones": [
+   212.1,
+   196.5,
+   176.53
+  ],
   "swing": {
    "setup": "wait",
-   "note": ""
+   "note": "Trigger 6.7% away",
+   "entry": 247.23,
+   "stop": 229.3,
+   "target": 283.09,
+   "risk_pct": 7.3,
+   "next_resistance": 256.20001220703125
   },
   "chart": [
-   {
-    "d": "2025-12-12",
-    "c": 147.05
-   },
    {
     "d": "2025-12-15",
     "c": 140.75
@@ -1244,7 +1253,11 @@
    },
    {
     "d": "2026-12-17",
-    "c": NaN
+    "c": 228.43
+   },
+   {
+    "d": "2026-12-18",
+    "c": 230.49
    }
   ]
  },

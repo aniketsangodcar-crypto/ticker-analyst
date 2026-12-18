@@ -1,6 +1,6 @@
 {
  "symbol": "MOLBIO",
- "updated": "2026-12-18T00:09+05:30",
+ "updated": "2026-12-18T16:02+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Molbio Diagnostics Limited",
@@ -225,35 +225,43 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 50.8,
-  "macd": 11.2,
-  "macd_signal": 15.89,
-  "macd_histogram": -4.69,
-  "atr": 60.01,
-  "dma50": NaN,
+  "close": 1414.5,
+  "rsi14": 47.5,
+  "macd": 6.15,
+  "macd_signal": 13.66,
+  "macd_histogram": -7.51,
+  "atr": 54.22,
+  "dma50": 1418.05,
   "dma200": null,
   "high_52w": 1686.8,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.86,
+  "pct_from_52w_high": -16.1,
+  "volume_vs_avg": 0.18,
   "trend": "sideways",
   "darvas": {
    "status": "in box",
    "top": 1673.7,
    "bottom": 1228.5,
-   "days_in_box": 34,
+   "days_in_box": 35,
    "last_break": null
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   1527.5,
+   1580.0,
+   1673.7
+  ],
+  "support_zones": [
+   1386.7,
+   1228.5,
+   1035.2
+  ],
   "swing": {
    "setup": "wait",
-   "note": "Trigger nan% away",
+   "note": "Trigger 18.3% away",
    "entry": 1682.07,
-   "stop": 1562.06,
-   "target": 1922.09,
-   "risk_pct": 7.1,
-   "next_resistance": null
+   "stop": 1573.63,
+   "target": 1898.95,
+   "risk_pct": 6.4,
+   "next_resistance": 1580.0
   },
   "chart": [
    {
@@ -590,7 +598,11 @@
    },
    {
     "d": "2026-12-17",
-    "c": NaN
+    "c": 1437.0
+   },
+   {
+    "d": "2026-12-18",
+    "c": 1414.5
    }
   ]
  },
@@ -667,6 +679,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMimgFBVV95cUxOekdLQW1zV2pZWkRsRzN3Vm42R0d5ZmdXX3FNTFRJTldzWjZBRUFlN0M2Mm0yVFRyN3N5cGRCVWhQZm93UGNIYTRMdVN5bS1HcU9kS1NvUGVsNHFBVUdfMTdKVlVjb1lPdVBzYXMxTHpVdzZNS3VEZ081bzVoa0syT2pMZWVhMm9hU1NHWTNFbGRPVzJJX3lfcEt3",
+   "title": "Molbio Diagnostics Balance Sheets, Financial Statements - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOekdLQW1zV2pZWkRsRzN3Vm42R0d5ZmdXX3FNTFRJTldzWjZBRUFlN0M2Mm0yVFRyN3N5cGRCVWhQZm93UGNIYTRMdVN5bS1HcU9kS1NvUGVsNHFBVUdfMTdKVlVjb1lPdVBzYXMxTHpVdzZNS3VEZ081bzVoa0syT2pMZWVhMm9hU1NHWTNFbGRPVzJJX3lfcEt3?oc=5",
+   "date": "Thu, 17 Dec 2026 18:30:18 GMT",
+   "source": "The Economic Times"
+  },
   {
    "id": "CBMibkFVX3lxTFBNNXZWdWRSTEdkTFZlal93QXdseVI1bm5BT0R2WVhlRHl3cG53QTktUHRLejBhOVZjNjZJZ0hmV1pzQXQ1eFhMOWFENHZOVVppd192SGJwOUNHeTFvaGFRc1VubWpQNUc0VWVpY0N3",
    "title": "MOLBIO DIAGNOSTICS LTD Share Price - Upstox",

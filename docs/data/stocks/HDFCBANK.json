@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-18T00:15+05:30",
+ "updated": "2026-12-18T16:04+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -208,18 +208,18 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 67.8,
-  "macd": 25.47,
-  "macd_signal": 27.88,
-  "macd_histogram": -2.41,
-  "atr": 16.21,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 876.45,
+  "rsi14": 66.3,
+  "macd": 23.59,
+  "macd_signal": 26.89,
+  "macd_histogram": -3.29,
+  "atr": 16.13,
+  "dma50": 787.6,
+  "dma200": 773.51,
   "high_52w": 1006.4,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.87,
-  "trend": "sideways",
+  "pct_from_52w_high": -12.9,
+  "volume_vs_avg": 0.84,
+  "trend": "up",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -229,20 +229,27 @@
     "date": "2026-10-26",
     "type": "breakdown",
     "level": 690.5,
-    "bars_ago": 36
+    "bars_ago": 37
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   994.0
+  ],
+  "support_zones": [
+   846.0,
+   787.6,
+   762.25
+  ],
   "swing": {
    "setup": "wait",
-   "note": ""
+   "note": "Trigger 13.4% away",
+   "entry": 998.97,
+   "stop": 966.71,
+   "target": 1063.49,
+   "risk_pct": 3.2,
+   "next_resistance": null
   },
   "chart": [
-   {
-    "d": "2025-12-12",
-    "c": 1001.5
-   },
    {
     "d": "2025-12-15",
     "c": 996.1
@@ -1237,7 +1244,11 @@
    },
    {
     "d": "2026-12-17",
-    "c": NaN
+    "c": 877.5
+   },
+   {
+    "d": "2026-12-18",
+    "c": 876.45
    }
   ]
  },
@@ -1314,6 +1325,20 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMiiwFBVV95cUxNRVVnR1pBZDg5dUVvcHRkZjdJSWV2SElyVXNLbVc4TEs4UV9VNEZmN0dzQnZXWk1jd0tRQlBwRkZESHdxc1A3cFd1UmRvcENkWFdrQ1dLeXJYdXpzV2U4WEVvSTZIVmR5cEF3SE1sbmFFdE1uaGNPMnpWS2ZPM2IybWlVZlBMdmdHMkpF",
+   "title": "HDFC Bank Limited - ADR Key Financial Ratios – Valuation, Profitability & More - Value Research",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRVVnR1pBZDg5dUVvcHRkZjdJSWV2SElyVXNLbVc4TEs4UV9VNEZmN0dzQnZXWk1jd0tRQlBwRkZESHdxc1A3cFd1UmRvcENkWFdrQ1dLeXJYdXpzV2U4WEVvSTZIVmR5cEF3SE1sbmFFdE1uaGNPMnpWS2ZPM2IybWlVZlBMdmdHMkpF?oc=5",
+   "date": "Tue, 15 Dec 2026 14:44:00 GMT",
+   "source": "Value Research"
+  },
+  {
+   "id": "CBMiUEFVX3lxTE5OR1M3THRtTERvWDhiSGhfemR6Q0xDSUQwMVFpZlNFMWh6LU1FV1RnZGlONW82UTFHVkw3bGtfVkZDRWMtSHVtYzB3QmdXSzJI",
+   "title": "HDFC Bank Limited (HDB) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OR1M3THRtTERvWDhiSGhfemR6Q0xDSUQwMVFpZlNFMWh6LU1FV1RnZGlONW82UTFHVkw3bGtfVkZDRWMtSHVtYzB3QmdXSzJI?oc=5",
+   "date": "Wed, 16 Dec 2026 23:30:10 GMT",
+   "source": "Yahoo! Finance Canada"
+  },
   {
    "id": "CBMiW0FVX3lxTE5XTzhGSUFMZ1NyVWthWVk2cEZ3RHZQc0VuT3BxQTBWM3B2V2hIQTBBOENtV0loTTBwXy0tczFvQXEwZlRLTlVhS2hmSkdJb3hFX3JlSlJBTU1weTg",
    "title": "HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",

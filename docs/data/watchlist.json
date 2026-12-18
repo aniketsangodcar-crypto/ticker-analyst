@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:28+05:30",
+ "updated": "2026-12-19T00:00+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
@@ -18,13 +18,13 @@
     "health": 5,
     "dividend": 0
    },
-   "verdict": "A technologically superior diagnostics player priced at an unsustainable valuation multiple amid high tender concentration: AVOID.",
-   "pe": 106.4,
+   "verdict": "HOLD-WATCH",
+   "pe": 104.8,
    "fair_value": 176.0,
-   "upside": -87.8,
+   "upside": -87.6,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-18T21:26+05:30"
+   "updated": "2026-12-18T23:53+05:30"
   },
   {
    "symbol": "AEQUS",
@@ -43,13 +43,13 @@
     "health": 2,
     "dividend": 0
    },
-   "verdict": "With negative returns on capital, heavy cash burn, and loss-making operations, this stock is an AVOID.",
+   "verdict": "Numbers only — AI call failed this run.",
    "pe": null,
    "fair_value": null,
    "upside": null,
    "red_flags": 2,
    "results": null,
-   "updated": "2026-12-18T21:26+05:30"
+   "updated": "2026-12-18T23:55+05:30"
   },
   {
    "symbol": "MOTILALOFS",
@@ -63,18 +63,18 @@
    "trigger": 1336.65,
    "snowflake": {
     "value": 3,
-    "future": 4,
-    "past": 4,
+    "future": 5,
+    "past": 2,
     "health": 2,
     "dividend": 0
    },
-   "verdict": "Rapid top-line expansion is counterbalanced by heavy cash burn and equity market cyclicality, warranting a HOLD-WATCH.",
-   "pe": 29.2,
+   "verdict": "Earnings growth is offset by poor cash conversion and cyclicality, making this a HOLD-WATCH.",
+   "pe": 29.9,
    "fair_value": null,
    "upside": null,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-18T21:26+05:30"
+   "updated": "2026-12-18T23:57+05:30"
   },
   {
    "symbol": "HDFCBANK",
@@ -93,13 +93,13 @@
     "health": 3,
     "dividend": 3
    },
-   "verdict": "Solid balance sheet metrics and steady cash flows make this a compelling long-term compounder, despite near-term margin headwinds. HOLD-WATCH",
+   "verdict": "HOLD-WATCH",
    "pe": 19.2,
-   "fair_value": 3027.0,
-   "upside": 245.0,
+   "fair_value": 3026.0,
+   "upside": 245.3,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-18T21:28+05:30"
+   "updated": "2026-12-18T23:58+05:30"
   },
   {
    "symbol": "RBA",
@@ -121,10 +121,10 @@
    "verdict": "AVOID",
    "pe": null,
    "fair_value": -14.0,
-   "upside": -114.7,
+   "upside": -114.9,
    "red_flags": 3,
    "results": null,
-   "updated": "2026-12-18T21:28+05:30"
+   "updated": "2026-12-18T23:59+05:30"
   },
   {
    "symbol": "RKFORGE",
@@ -137,19 +137,19 @@
    "setup": "wait",
    "trigger": 935.55,
    "snowflake": {
-    "value": 3,
+    "value": 1,
     "future": 3,
     "past": 4,
     "health": 0,
     "dividend": 0
    },
-   "verdict": "AVOID",
+   "verdict": "The stock trades at a rich P/E of 91.1 with weak free cash flow and low capital efficiency. AVOID.",
    "pe": 91.1,
    "fair_value": null,
    "upside": null,
    "red_flags": 4,
    "results": null,
-   "updated": "2026-12-18T21:28+05:30"
+   "updated": "2026-12-19T00:00+05:30"
   }
  ]
 }

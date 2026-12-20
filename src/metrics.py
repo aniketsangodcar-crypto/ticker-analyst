@@ -315,9 +315,66 @@ def snowflake(q):
             "health": clamp(health), "dividend": dividend}
 
 
+# ---------- Phase 2 (20 Dec 2026): sector-appropriate fair value (replaces the one-size FCF DCF) ----------
+def fair_value(info, fin, q10=None):
+    """Routes banks/NBFCs to P/B-ROE, AMCs/brokers to P/E vs history, pharma/FMCG/IT/telecom/defence to P/E bands,
+    cyclicals to mid-cycle earnings, the rest to a capped FCF DCF. HDFC Bank showed Rs 3,026 vs Rs 876 from a DCF."""
+    from src import valuation as V
+    shares = info.get("shares_out") or _last(fin["shares"])
+    bvps = (_last(fin["equity"]) / shares) if _last(fin["equity"]) and shares else None
+    roe_hist = [ni / e for ni, e in zip(fin["net_income"], fin["equity"]) if ni is not None and e and e > 0]
+    fcf = [f for _, f in fcf_series(fin)]
+    nd = (_last(fin["total_debt"]) or 0) - (_last(fin["cash"]) or 0)
+    px, fpe = info.get("price"), info.get("forward_pe")
+    out = V.fair_value({
+        "price": px, "sector": info.get("sector"), "industry": info.get("industry"), "name": info.get("name"),
+        "bvps": bvps, "roe_hist": roe_hist, "roe": roe_hist[-1] if roe_hist else None, "beta": info.get("beta"),
+        "eps": _last(fin["eps"]), "fwd_eps": (px / fpe) if px and fpe and fpe > 0 else None,
+        "eps_hist": [e for e in fin["eps"] if e is not None], "fcf_hist": fcf, "shares": shares, "net_debt": nd,
+        "rev_cagr": growth_record(fin["years"], fin["revenue"])["cagr"],
+        "rev_growth": growth_record(fin["years"], fin["revenue"])["cagr"],
+        "eps_growth": growth_record(fin["years"], fin["eps"])["cagr"],
+        "pe_hist_median": (q10 or {}).get("pe_hist_median"),
+        "street": {"mean": info.get("target_mean"), "lo": info.get("target_low"), "hi": info.get("target_high"),
+                   "n": info.get("analysts")}})
+    f = out.get("fair") or {}
+    # keep the keys the page and Telegram digest already read (bear/base/bull/upside_base/flags)
+    if out.get("meaningful"):
+        out.update({"bear": f["bear"], "base": f["base"], "bull": f["bull"], "upside_base": out.get("upside_base_pct")})
+    out.update({"price": px,
+                "flags": ([f"Not meaningful: {out['reason']}"] if not out.get("meaningful") else []) +
+                         [f"UNVERIFIED: {u}" for u in out.get("unverified", [])] + list(out.get("flags") or [])})
+    return out
+
+
+# ---------- deterministic pass/fail for the numeric questions (feeds Wave's Quality pillar) ----------
+def checks(q, info):
+    """q4-q10 pass/fail from the numbers only. None = not answerable (not counted). q1-q3 are qualitative."""
+    fin_co = any(k in f"{info.get('sector') or ''} {info.get('industry') or ''}".lower()
+                 for k in ("bank", "financ", "nbfc", "insurance", "capital markets"))
+    g, r, b, c, a, v = q["q4"], q["q5"], q["q6"], q["q7"], q["q8"], q["q10"]
+    res = {
+        "q4": None if g.get("revenue_cagr") is None else bool(g.get("consistent") or (g["revenue_cagr"] or 0) >= 10),
+        "q5": None if r.get("beats") is None else bool(r["beats"]),
+        "q6": None if fin_co or b.get("verdict") is None else b["verdict"] in ("net cash", "safe"),
+        "q7": None if fin_co or c.get("fcf_conversion") is None else c["fcf_conversion"] >= 70,
+        "q8": None if a.get("pledge_pct") is None else a["pledge_pct"] < 5,
+        "q9": None,
+        "q10": None if v.get("verdict") is None else v["verdict"] != "rich vs history",
+    }
+    alloc = (q.get("q9") or {}).get("uses_pct_of_cfo") or {}
+    if alloc:
+        res["q9"] = (alloc.get("acquisitions") or 0) < 50 and (alloc.get("buybacks") or 0) + (alloc.get("dividends") or 0) + \
+            (alloc.get("capex") or 0) + (alloc.get("debt_repaid") or 0) > 0
+    answered = [x for x in res.values() if x is not None]
+    return {"items": res, "passed": sum(1 for x in answered if x), "answered": len(answered)}
+
+
 def analyse_numbers(info, fin, red_flags=None):
     q = {"q4": q4_growth(fin), "q5": q5_roic(info, fin), "q6": q6_balance(fin), "q7": q7_cash(fin),
          "q8": q8_insiders(info, red_flags), "q9": q9_allocation(fin), "q10": q10_valuation(info, fin),
-         "cost_per_100": cost_per_100(fin), "dcf": dcf(info, fin), "dividend_yield": info.get("dividend_yield")}
+         "cost_per_100": cost_per_100(fin), "dividend_yield": info.get("dividend_yield")}
+    q["dcf"] = fair_value(info, fin, q["q10"])     # key kept as "dcf" for the page; content is the sector model
+    q["checks"] = checks(q, info)
     q["snowflake"] = snowflake(q)
     return q

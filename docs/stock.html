@@ -10,6 +10,11 @@
 <script>
 const Q=["How does it make money?","What is its moat and pricing power?","Is its industry growing over the next 5 years?","Are 5-year revenue and EPS growing consistently?","Is ROIC beating its cost of capital?","How safe is the balance sheet?","Does net income turn into free cash flow?","Are executives aligned with shareholders?","How smartly does management spend excess cash?","Is the valuation cheap vs history? #1 bear risk?"];
 const SEG=["#257de0","#f47230","#00b894","#f2a600","#6a4ce2","#008a17","#ee7fac","#ec4647"];
+function wv(v){if(!v)return '<b>Verdict: INSUFFICIENT DATA</b> <span class="muted">(Wave verdict not loaded yet)</span>';
+ const c={BUY:"#1b8a5a",ACCUMULATE:"#2f9e6f","CORE-HOLD":"#2b6cb0",WATCH:"#b7791f","EXTENDED-WAIT":"#c05621",AVOID:"#c53030"}[v.verdict]||"#666";
+ const p=v.plan;return `<div><b style="color:${c};font-size:18px">${esc(v.verdict)}</b> <span class="muted">· one verdict from the Wave confluence engine${v.source?` (session ${esc(v.source.session_date)})`:""}</span></div>
+ <div class="muted">${esc(v.reason||"")}${(v.caps||[]).length?" · "+esc(v.caps.join("; ")):""}</div>
+ ${p?`<div style="margin-top:4px">Entry ₹${p.entry} (${esc(p.entry_type)}) · stop ₹${p.stop} · T1 ₹${p.target1} · T2 ₹${p.target2} · risk ${p.risk_pct}% · invalid below ₹${p.invalidation}</div>`:'<div style="margin-top:4px"><b>No buy plan</b> for this verdict.</div>'}`;}
 function pass(i,n){const m={4:n.q4.consistent,5:n.q5.beats,6:["net cash","safe"].includes(n.q6.verdict)?true:n.q6.verdict==="stretched"?false:null,
  7:n.q7.verdict==="strong"?true:n.q7.verdict==="weak"?false:null,8:n.q8.aligned,10:n.q10.verdict==="cheap vs history"?true:n.q10.verdict==="rich vs history"?false:null};
  const v=m[i];return v===true?'<span class="tag t-good">Pass</span>':v===false?'<span class="tag t-bad">Fail</span>':'<span class="tag t-grey">Judge</span>'}
@@ -27,7 +32,7 @@ function draw(r){
  <nav class="tabs">${[["ov","Overview"],["qs","10 Questions"],["unit","Cost per unit"],["val","Valuation"],["past","Past"],["health","Health"],["peers","Peers"],["tech","Breakout"],["reports","Reports"],["flags","Red flags"],["news","News"]].map(([k,l],j)=>`<a href="#${k}" class="${j?"":"on"}">${l}</a>`).join("")}</nav>
 
  <section id="ov" class="card"><div class="verdict"><div>${bigFlake(n.snowflake)}</div>
-  <div class="bb"><div class="bull">🐂 <b>Bull case.</b> ${unv(a.bull)}</div><div class="bear">🐻 <b>Bear case.</b> ${unv(a.bear)}</div><div class="final">⚖️ ${unv(a.verdict)}</div></div></div></section>
+  <div class="bb"><div class="bull">🐂 <b>Bull case.</b> ${unv(a.bull)}</div><div class="bear">🐻 <b>Bear case.</b> ${unv(a.bear)}</div><div class="final">${wv(r.verdict)}<div class="muted" style="margin-top:4px">AI view (explanation only): ${unv(a.verdict)}</div></div></div></div></section>
 
  <section id="qs"><h2>10 questions a skeptical investor asks</h2><p class="muted">Two sentences each, hard numbers. Pass/Fail is computed from the data, not the AI.</p>
   <div class="card">${Q.map((q,j)=>`<div class="q"><div class="i">${j+1}</div><div><div class="t">${q}</div><div class="a">${unv(a["q"+(j+1)])}</div></div>${pass(j+1,n)}</div>`).join("")}</div></section>
@@ -41,7 +46,7 @@ function draw(r){
    ${(n.cost_per_100.flags||[]).map(f=>`<p class="muted">${esc(f)}</p>`).join("")}</div></div></section>
 
  <section id="val"><h2>Valuation</h2><div class="grid2">
-  <div class="card"><h3>Fair-value range (DCF)</h3><div id="dcf" class="chart"></div><p class="muted">Growth used ${n.dcf.growth_used??"–"}% fading to 5%, discount ${n.dcf.discount_rate??"–"}%. Base case ${n.dcf.upside_base>0?"+":""}${n.dcf.upside_base??"–"}% vs price.</p></div>
+  <div class="card"><h3>Fair-value range (${esc(n.dcf.method_label||"model")})</h3><div id="dcf" class="chart"></div><p class="muted">${n.dcf.inputs?esc(Object.entries(n.dcf.inputs).filter(([,x])=>x!=null).map(([k,x])=>k.replace(/_/g," ")+" "+(Array.isArray(x)?x.join("/"):x)).join(" · ")):""}${n.dcf.upside_base!=null?` · base case ${n.dcf.upside_base>0?"+":""}${n.dcf.upside_base}% vs price`:""}${n.dcf.street?` · street ₹${n.dcf.street.mean} (${n.dcf.street.gap_pct>0?"+":""}${n.dcf.street.gap_pct}%, ${n.dcf.street.n||0} analysts)`:""}</p></div>
   <div class="card"><h3>P/E vs its own history</h3><div id="pe" class="chart"></div><div class="kv"><span>P/E now</span><span>${n.q10.pe??"–"}</span><span>5y median P/E</span><span>${n.q10.pe_hist_median??"–"}</span><span>EV / FCF now</span><span>${n.q10.ev_fcf??"–"}</span><span>Median EV / FCF</span><span>${n.q10.ev_fcf_hist_median??"–"}</span></div></div></div></section>
 
  <section id="past"><h2>Past performance</h2><div class="grid2">

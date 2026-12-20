@@ -112,6 +112,9 @@ def fetch(symbol: str) -> dict:
             "shares_out": _clean(info.get("sharesOutstanding")),
             "employees": info.get("fullTimeEmployees"),
             "website": info.get("website", ""),
+            # street consensus for "valuation vs street" (Phase 2)
+            "target_mean": _clean(info.get("targetMeanPrice")), "target_low": _clean(info.get("targetLowPrice")),
+            "target_high": _clean(info.get("targetHighPrice")), "analysts": info.get("numberOfAnalystOpinions"),
         },
         "fin": fin,
         "quarterly": qfin,

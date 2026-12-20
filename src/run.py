@@ -7,7 +7,7 @@ import sys
 import traceback
 from datetime import datetime, timezone, timedelta
 
-from . import ai, config, data, metrics, nse, technicals
+from . import ai, config, data, metrics, nse, technicals, wave
 from .telegram import esc, send, commands as tg_commands
 
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -133,6 +133,8 @@ def analyse_one(entry, st, notify=True):
         "red_flags": flags, "results_date": results, "insiders": insiders, "news": news,
         "announcements": (anns or [])[:15], "reports": prev.get("reports", []), "data_flags": sorted(set(data_flags)),
     }
+    record["verdict"] = wave.verdict_for(sym)
+    _gate_plan(record)
     save(config.STOCK_DIR / f"{sym}.json", record)
     st["status"][sym] = {"darvas": tech.get("darvas", {}).get("status"), "close": tech.get("close"),
                          "setup": tech.get("swing", {}).get("setup")}
@@ -141,13 +143,27 @@ def analyse_one(entry, st, notify=True):
     return summary(record)
 
 
+def _gate_plan(rec):
+    """Phase 2: an AVOID (or no-data) verdict gets no buy-above plan anywhere - page, index or Telegram."""
+    v = rec.get("verdict") or {}
+    sw = (rec.get("technicals") or {}).get("swing")
+    if sw is not None and not wave.allows_plan(v):
+        rec["technicals"]["swing"] = {"setup": "avoid", "note": f"Verdict {v.get('verdict')}: no buy plan "
+                                      f"({'; '.join(v.get('caps') or [])[:140] or v.get('reason', '')})"}
+
+
 def summary(r):
     t, a = r["technicals"], r["answers"]
+    v = wave.verdict_for(r["symbol"])
     return {"symbol": r["symbol"], "name": r["info"]["name"], "sector": r["info"]["sector"], "added": r.get("added"),
             "price": t.get("close"), "pct_from_52w_high": t.get("pct_from_52w_high"),
             "darvas": (t.get("darvas") or {}).get("status"), "setup": (t.get("swing") or {}).get("setup"),
-            "trigger": (t.get("swing") or {}).get("entry"), "snowflake": r["numbers"]["snowflake"],
-            "verdict": a.get("verdict", ""), "pe": r["numbers"]["q10"]["pe"],
+            "trigger": (t.get("swing") or {}).get("entry") if wave.allows_plan(v) else None,
+            "snowflake": r["numbers"]["snowflake"],
+            "verdict": v["verdict"], "verdict_reason": v.get("reason"), "verdict_caps": v.get("caps"),
+            "verdict_plan": v.get("plan"), "verdict_source": v.get("source"), "ai_view": a.get("verdict", ""),
+            "checks": {k: r["numbers"].get("checks", {}).get(k) for k in ("passed", "answered")},
+            "valuation_method": r["numbers"]["dcf"].get("method_label"), "pe": r["numbers"]["q10"]["pe"],
             "fair_value": r["numbers"]["dcf"].get("base"), "upside": r["numbers"]["dcf"].get("upside_base"),
             "red_flags": len(r["red_flags"]), "results": (r.get("results_date") or {}).get("date"),
             "updated": r["updated"]}
@@ -166,7 +182,7 @@ def digest(r):
         lines += ["", "<b>Of every ₹100 of sales</b>"] + [f"• {esc(x['label'])}: ₹{x['per_100']}" for x in c100]
     dcf = n["dcf"]
     if "base" in dcf:
-        lines += ["", f"<b>Fair value (DCF)</b> ₹{dcf['bear']:,.0f} / ₹{dcf['base']:,.0f} / ₹{dcf['bull']:,.0f} (bear/base/bull) — base {dcf['upside_base']}% vs price"]
+        lines += ["", f"<b>Fair value ({esc(dcf.get('method_label', 'model'))})</b> ₹{dcf['bear']:,.0f} / ₹{dcf['base']:,.0f} / ₹{dcf['bull']:,.0f} (bear/base/bull) — base {dcf['upside_base']}% vs price"]
     lines += ["", f"<b>📦 Box:</b> {esc(t.get('darvas', {}).get('status'))}  <b>Trend:</b> {esc(t.get('trend'))}",
               f"<b>Breakout zones:</b> {', '.join(f'₹{x}' for x in t.get('breakout_zones', [])) or 'n/a'}",
               f"<b>Support:</b> {', '.join(f'₹{x}' for x in t.get('support_zones', [])) or 'n/a'}"]
@@ -222,8 +238,11 @@ def cmd_scan():
             hist = yf.Ticker(f"{sym}.NS").history(period="2y", interval="1d", auto_adjust=False)
             tech = technicals.analyse(hist)
             prev = st["status"].get(sym, {})
-            check_breakout(sym, rec, tech, prev, st)
             rec["technicals"] = tech
+            rec["verdict"] = wave.verdict_for(sym)
+            _gate_plan(rec)
+            tech = rec["technicals"]
+            check_breakout(sym, rec, tech, prev, st)
             st["status"][sym] = {"darvas": tech["darvas"]["status"], "close": tech["close"], "setup": tech["swing"]["setup"]}
         except Exception:  # noqa: BLE001
             traceback.print_exc()
@@ -240,16 +259,17 @@ def cmd_scan():
 def check_breakout(sym, rec, tech, prev, st):
     name, today = rec["info"]["name"], now().date().isoformat()
     sw, box, close = tech["swing"], tech["darvas"], tech["close"]
-    if box["status"] == "fresh breakout" and prev.get("darvas") != "fresh breakout" and once(st, f"bo:{sym}:{today}"):
+    ok = wave.allows_plan(rec.get("verdict"))    # AVOID / no data: breakout alerts would be a buy signal in disguise
+    if ok and box["status"] == "fresh breakout" and prev.get("darvas") != "fresh breakout" and once(st, f"bo:{sym}:{today}"):
         send(f"🚀 <b>{esc(name)} ({sym}) broke out of its Darvas box</b>\nClose ₹{close} above box top ₹{box['top']} · "
              f"volume {tech.get('volume_vs_avg')}x avg\nPlan: entry ₹{sw.get('entry')} · SL ₹{sw.get('stop')} · T ₹{sw.get('target')}{link(sym)}")
     elif box["status"] == "breakdown" and prev.get("darvas") != "breakdown" and once(st, f"bd:{sym}:{today}"):
         send(f"⚠️ <b>{esc(name)} ({sym}) broke DOWN out of its box</b> — close ₹{close}. Exit/avoid longs.{link(sym)}")
     for z in tech["breakout_zones"][:1]:
         pc = prev.get("close")
-        if pc and pc < z * 0.985 <= close and once(st, f"near:{sym}:{z}:{today}"):
+        if ok and pc and pc < z * 0.985 <= close and once(st, f"near:{sym}:{z}:{today}"):
             send(f"👀 <b>{esc(name)} ({sym})</b> is {round((z / close - 1) * 100, 1)}% from breakout zone ₹{z} (close ₹{close}).{link(sym)}")
-    if sw.get("setup") == "ready" and prev.get("setup") != "ready" and once(st, f"ready:{sym}:{today}"):
+    if ok and sw.get("setup") == "ready" and prev.get("setup") != "ready" and once(st, f"ready:{sym}:{today}"):
         send(f"✅ <b>Swing setup ready: {esc(name)} ({sym})</b>\n{esc(sw['note'])}\nBuy &gt; ₹{sw['entry']} · SL ₹{sw['stop']} · "
              f"T ₹{sw['target']} ({sw['risk_pct']}% risk){link(sym)}")
 

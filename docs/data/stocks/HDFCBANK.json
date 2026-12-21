@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-20T12:58+05:30",
+ "updated": "2026-12-21T17:20+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -300,17 +300,17 @@
   }
  },
  "technicals": {
-  "close": 876.45,
-  "rsi14": 66.3,
-  "macd": 23.59,
-  "macd_signal": 26.89,
-  "macd_histogram": -3.29,
-  "atr": 16.13,
-  "dma50": 787.6,
-  "dma200": 773.51,
+  "close": 868.45,
+  "rsi14": 61.6,
+  "macd": 21.88,
+  "macd_signal": 25.88,
+  "macd_histogram": -4.01,
+  "atr": 15.89,
+  "dma50": 790.91,
+  "dma200": 773.31,
   "high_52w": 1006.4,
-  "pct_from_52w_high": -12.9,
-  "volume_vs_avg": 0.7,
+  "pct_from_52w_high": -13.7,
+  "volume_vs_avg": 0.55,
   "trend": "up",
   "darvas": {
    "status": "forming",
@@ -321,7 +321,7 @@
     "date": "2026-10-26",
     "type": "breakdown",
     "level": 690.5,
-    "bars_ago": 37
+    "bars_ago": 38
    }
   },
   "breakout_zones": [
@@ -329,7 +329,7 @@
   ],
   "support_zones": [
    846.0,
-   787.6,
+   790.91,
    762.25
   ],
   "swing": {
@@ -337,10 +337,6 @@
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 11% < 15%)"
   },
   "chart": [
-   {
-    "d": "2025-12-15",
-    "c": 996.1
-   },
    {
     "d": "2025-12-16",
     "c": 994.3
@@ -1336,6 +1332,10 @@
    {
     "d": "2026-12-18",
     "c": 876.45
+   },
+   {
+    "d": "2026-12-21",
+    "c": 868.45
    }
   ]
  },
@@ -1411,13 +1411,24 @@
   }
  ],
  "red_flags": [],
- "results_date": null,
+ "results_date": {
+  "date": "2027-01-16",
+  "purpose": "Board Meeting Intimation HDFC BANK LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to in",
+  "days_away": 26
+ },
  "insiders": {
   "buy_cr": 0.0,
   "sell_cr": 0.0,
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMiW0FVX3lxTE1WdkJlRjNJZE9HNjlMcXd2U25qbnUtMFhSRXRscVA3UW9nRElrZ0oxTWdEaENMS1J1YWNsU2xUTG9uMV9GZkhaeU0zcmtoV1B1RjA1bExTNE1sNDA",
+   "title": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WdkJlRjNJZE9HNjlMcXd2U25qbnUtMFhSRXRscVA3UW9nRElrZ0oxTWdEaENMS1J1YWNsU2xUTG9uMV9GZkhaeU0zcmtoV1B1RjA1bExTNE1sNDA?oc=5",
+   "date": "Fri, 18 Dec 2026 10:09:20 GMT",
+   "source": "Yahoo Finance Singapore"
+  },
   {
    "id": "CBMiW0FVX3lxTE92ODBqenF6TWh5YVliRVRGZzVDSVZLMXB4Q2hzMUlqbWtqdi1MenQtaFgtek5iWTBySkhzajNCa19GRkFseGttdmlEQVZ1dm5yb2pOb3J2TkpVWkE",
    "title": "HDFC Bank Limited (HDFCBANK.BO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -1628,7 +1639,7 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 876.45,
+  "price": 873.55,
   "dots": [
    -2,
    -1,
@@ -1648,7 +1659,7 @@
   "invalidation": null,
   "source": {
    "session_date": "2026-12-18",
-   "built_at": "2026-12-20T12:43+05:30",
+   "built_at": "2026-12-21T15:19+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

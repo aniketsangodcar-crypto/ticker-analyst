@@ -1,6 +1,6 @@
 {
  "symbol": "MOLBIO",
- "updated": "2026-12-20T12:53+05:30",
+ "updated": "2026-12-21T17:17+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Molbio Diagnostics Limited",
@@ -255,23 +255,23 @@
   }
  },
  "technicals": {
-  "close": 1414.5,
-  "rsi14": 47.5,
-  "macd": 6.15,
-  "macd_signal": 13.66,
-  "macd_histogram": -7.51,
-  "atr": 54.22,
-  "dma50": 1418.05,
+  "close": 1406.4,
+  "rsi14": 46.4,
+  "macd": 2.86,
+  "macd_signal": 11.5,
+  "macd_histogram": -8.64,
+  "atr": 53.15,
+  "dma50": 1415.29,
   "dma200": null,
   "high_52w": 1686.8,
-  "pct_from_52w_high": -16.1,
-  "volume_vs_avg": 0.18,
+  "pct_from_52w_high": -16.6,
+  "volume_vs_avg": 0.09,
   "trend": "sideways",
   "darvas": {
    "status": "in box",
    "top": 1673.7,
    "bottom": 1228.5,
-   "days_in_box": 35,
+   "days_in_box": 36,
    "last_break": null
   },
   "breakout_zones": [
@@ -628,6 +628,10 @@
    {
     "d": "2026-12-18",
     "c": 1414.5
+   },
+   {
+    "d": "2026-12-21",
+    "c": 1406.4
    }
   ]
  },
@@ -705,6 +709,20 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMijAFBVV95cUxORjlQR01qT0czRnRtd2xUZE9EY0puMTdsNk5LcHdib2hBLUVvcHg4NFVmWGZPN0JXTVVjQ2dfRGMxZjhKYVV0TnBMbFVBT2E3UmhWdHBIMFFsUjFpRl9OS2JubEVXZkREVWR1eVp4SjEyNlQwVlpqNTNLTEZIWUI4eGJ5aXlNYVlrNE9fVA",
+   "title": "Molbio Diagnostics Ltd (MOLBIO) Share Price - Business Today",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORjlQR01qT0czRnRtd2xUZE9EY0puMTdsNk5LcHdib2hBLUVvcHg4NFVmWGZPN0JXTVVjQ2dfRGMxZjhKYVV0TnBMbFVBT2E3UmhWdHBIMFFsUjFpRl9OS2JubEVXZkREVWR1eVp4SjEyNlQwVlpqNTNLTEZIWUI4eGJ5aXlNYVlrNE9fVA?oc=5",
+   "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+   "source": "Business Today"
+  },
+  {
+   "id": "CBMixAFBVV95cUxPcV95Slo2eWF0OUduSHVuTEpzNjZqcnlBY0lIam9jMEstLXB3QjNjTFJvNEVsMTZHY0dRbjlFSGdWbUt1eGJvRnJ3NlJGZmlnVkpUZmNBWUMzdTZXN20ya3djLWowV0FCcnMydDZWT1dFQW4wak45YnJ4RlYwYXBrNUhaQ04tN0lTcnpXWUJuTXlOaWtXaGJVR21zcjc3Wmxqd3RoMVIwSkMxckJ2ZmNDSzZISGUzTTE1SXF4VXEwUENfeXk1",
+   "title": "Molbio Diagnostics sees corrected stake exit disclosure by India Business Excellence Fund - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcV95Slo2eWF0OUduSHVuTEpzNjZqcnlBY0lIam9jMEstLXB3QjNjTFJvNEVsMTZHY0dRbjlFSGdWbUt1eGJvRnJ3NlJGZmlnVkpUZmNBWUMzdTZXN20ya3djLWowV0FCcnMydDZWT1dFQW4wak45YnJ4RlYwYXBrNUhaQ04tN0lTcnpXWUJuTXlOaWtXaGJVR21zcjc3Wmxqd3RoMVIwSkMxckJ2ZmNDSzZISGUzTTE1SXF4VXEwUENfeXk1?oc=5",
+   "date": "Sat, 19 Dec 2026 17:56:15 GMT",
+   "source": "scanx.trade"
+  },
   {
    "id": "CBMibkFVX3lxTFBNNXZWdWRSTEdkTFZlal93QXdseVI1bm5BT0R2WVhlRHl3cG53QTktUHRLejBhOVZjNjZJZ0hmV1pzQXQ1eFhMOWFENHZOVVppd192SGJwOUNHeTFvaGFRc1VubWpQNUc0VWVpY0N3",
    "title": "MOLBIO DIAGNOSTICS LTD Share Price - Upstox",

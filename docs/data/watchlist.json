@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20T13:02+05:30",
+ "updated": "2026-12-21T17:23+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
    "name": "Molbio Diagnostics Limited",
    "sector": "Healthcare",
    "added": "2026-12-12",
-   "price": 1414.5,
-   "pct_from_52w_high": -16.1,
+   "price": 1406.4,
+   "pct_from_52w_high": -16.6,
    "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
@@ -36,15 +36,15 @@
    "upside": null,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-20T12:53+05:30"
+   "updated": "2026-12-21T17:17+05:30"
   },
   {
    "symbol": "AEQUS",
    "name": "Aequs Limited",
    "sector": "Industrials",
    "added": "2026-12-12",
-   "price": 230.49,
-   "pct_from_52w_high": -21.8,
+   "price": 237.97,
+   "pct_from_52w_high": -19.3,
    "darvas": "forming",
    "setup": "avoid",
    "trigger": null,
@@ -56,14 +56,14 @@
     "dividend": 0
    },
    "verdict": "INSUFFICIENT DATA",
-   "verdict_reason": "Gate ? · RSI 50 · Wave unclear",
+   "verdict_reason": "Gate ? · RSI 50 · Wave wave 3/5",
    "verdict_caps": [
     "fundamentals insufficient: insufficient data: ROE, growth, market cap unavailable"
    ],
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-18",
-    "built_at": "2026-12-20T12:43+05:30",
+    "built_at": "2026-12-21T15:19+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Unprofitable operations and heavy ongoing cash bleed outweigh the attractive aerospace order book. AVOID.",
@@ -77,15 +77,15 @@
    "upside": null,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-20T12:54+05:30"
+   "updated": "2026-12-21T17:18+05:30"
   },
   {
    "symbol": "MOTILALOFS",
    "name": "Motilal Oswal Financial Services Limited",
    "sector": "Financial Services",
    "added": "2026-12-12",
-   "price": 1316.7,
-   "pct_from_52w_high": -1.0,
+   "price": 1309.0,
+   "pct_from_52w_high": -1.6,
    "darvas": "forming",
    "setup": "wait",
    "trigger": 1336.65,
@@ -100,22 +100,22 @@
    "verdict_reason": "Gate ✓ · RSI 67 · Wave wave 1/5 · Value -51%",
    "verdict_caps": [],
    "verdict_plan": {
-    "entry": 1316.7,
+    "entry": 1309.4,
     "entry_type": "buy at the next open (limit 1% above close)",
-    "stop": 1228.0,
-    "target1": 1494.1,
-    "target2": 1582.8,
+    "stop": 1223.83,
+    "target1": 1480.54,
+    "target2": 1566.11,
     "target2_basis": "3R",
-    "risk_pct": 6.7,
-    "size_hint_qty": 56,
-    "size_hint_value": 73735,
+    "risk_pct": 6.5,
+    "size_hint_qty": 57,
+    "size_hint_value": 74636,
     "size_basis": "1% of Rs 500,000 at risk, max 15% per stock",
     "invalidation": 886.75,
     "invalidation_basis": "wave count"
    },
    "verdict_source": {
     "session_date": "2026-12-18",
-    "built_at": "2026-12-20T12:43+05:30",
+    "built_at": "2026-12-21T15:19+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Trading at a high 29.9x earnings with negative operational cash flow and a model fair value of ₹820, this cyclical broker requires patience. HOLD-WATCH",
@@ -129,15 +129,15 @@
    "upside": -37.7,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-20T12:56+05:30"
+   "updated": "2026-12-21T17:19+05:30"
   },
   {
    "symbol": "HDFCBANK",
    "name": "HDFC Bank Limited",
    "sector": "Financial Services",
    "added": "2026-12-13",
-   "price": 876.45,
-   "pct_from_52w_high": -12.9,
+   "price": 868.45,
+   "pct_from_52w_high": -13.7,
    "darvas": "forming",
    "setup": "avoid",
    "trigger": null,
@@ -156,7 +156,7 @@
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-18",
-    "built_at": "2026-12-20T12:43+05:30",
+    "built_at": "2026-12-21T15:19+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Valuation aligns with history but leaves little margin of safety while post-merger profitability remains depressed; HOLD-WATCH.",
@@ -169,16 +169,16 @@
    "fair_value": 380.0,
    "upside": -56.6,
    "red_flags": 0,
-   "results": null,
-   "updated": "2026-12-20T12:58+05:30"
+   "results": "2027-01-16",
+   "updated": "2026-12-21T17:20+05:30"
   },
   {
    "symbol": "RBA",
    "name": "Restaurant Brands Asia Limited",
    "sector": "Consumer Cyclical",
    "added": "2026-12-14",
-   "price": 93.75,
-   "pct_from_52w_high": -15.7,
+   "price": 91.92,
+   "pct_from_52w_high": -17.3,
    "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
@@ -197,7 +197,7 @@
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-18",
-    "built_at": "2026-12-20T12:43+05:30",
+    "built_at": "2026-12-21T15:19+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Given heavy indebtedness, negative returns on capital, and ongoing losses, this stock is an AVOID.",
@@ -211,15 +211,15 @@
    "upside": null,
    "red_flags": 2,
    "results": null,
-   "updated": "2026-12-20T13:00+05:30"
+   "updated": "2026-12-21T17:22+05:30"
   },
   {
    "symbol": "RKFORGE",
    "name": "Ramkrishna Forgings Limited",
    "sector": "Industrials",
    "added": "2026-12-16",
-   "price": 924.7,
-   "pct_from_52w_high": -0.7,
+   "price": 908.05,
+   "pct_from_52w_high": -2.5,
    "darvas": "forming",
    "setup": "avoid",
    "trigger": null,
@@ -231,14 +231,14 @@
     "dividend": 0
    },
    "verdict": "AVOID",
-   "verdict_reason": "Gate ✗ · RSI 77 · Wave wave 1/5 · Value -43%",
+   "verdict_reason": "Gate ✗ · RSI 77 · Wave wave 1/5 · Value -42%",
    "verdict_caps": [
     "quality veto: fails gate: ROE 6% < 15%"
    ],
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-18",
-    "built_at": "2026-12-20T12:43+05:30",
+    "built_at": "2026-12-21T15:19+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "With a high 90.7x P/E, weak 3.6% ROIC, and elevated leverage of 3.95x net debt to EBITDA, the risk-reward is poor; AVOID.",
@@ -252,7 +252,7 @@
    "upside": -41.2,
    "red_flags": 3,
    "results": null,
-   "updated": "2026-12-20T13:02+05:30"
+   "updated": "2026-12-21T17:23+05:30"
   }
  ]
 }

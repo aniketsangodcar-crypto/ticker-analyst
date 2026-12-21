@@ -1,6 +1,6 @@
 {
  "symbol": "RBA",
- "updated": "2026-12-20T13:00+05:30",
+ "updated": "2026-12-21T17:22+05:30",
  "added": "2026-12-14",
  "info": {
   "name": "Restaurant Brands Asia Limited",
@@ -273,37 +273,37 @@
   }
  },
  "technicals": {
-  "close": 93.75,
-  "rsi14": 52.2,
-  "macd": 1.26,
-  "macd_signal": 1.1,
-  "macd_histogram": 0.17,
-  "atr": 3.63,
-  "dma50": 91.33,
-  "dma200": 79.52,
+  "close": 91.92,
+  "rsi14": 48.3,
+  "macd": 1.0,
+  "macd_signal": 1.08,
+  "macd_histogram": -0.08,
+  "atr": 3.67,
+  "dma50": 91.25,
+  "dma200": 79.67,
   "high_52w": 111.15,
-  "pct_from_52w_high": -15.7,
-  "volume_vs_avg": 0.44,
+  "pct_from_52w_high": -17.3,
+  "volume_vs_avg": 0.75,
   "trend": "up",
   "darvas": {
    "status": "in box",
    "top": 101.0,
    "bottom": 85.5,
-   "days_in_box": 28,
+   "days_in_box": 29,
    "last_break": {
     "date": "2026-09-18",
     "type": "breakdown",
     "level": 95.17,
-    "bars_ago": 61
+    "bars_ago": 62
    }
   },
   "breakout_zones": [
+   93.93,
    97.0,
-   101.0,
-   111.15
+   99.45
   ],
   "support_zones": [
-   91.33,
+   91.25,
    89.5,
    85.5
   ],
@@ -312,10 +312,6 @@
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE -13% < 15%; D/E 1.2x too high)"
   },
   "chart": [
-   {
-    "d": "2025-12-15",
-    "c": 65.81
-   },
    {
     "d": "2025-12-16",
     "c": 63.98
@@ -1311,6 +1307,10 @@
    {
     "d": "2026-12-18",
     "c": 93.75
+   },
+   {
+    "d": "2026-12-21",
+    "c": 91.92
    }
   ]
  },
@@ -1398,6 +1398,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMiugFBVV95cUxOeUtMSVgycXItVldCek5hNktGbS1MOXBrRzZzb2syNG5JU3VHT1ZqandWdkNFLThRZW41WHdNcHRUUkVWNmZEaTJ0LXZaZmI5dm5IUEg1UUFLUVIyTTZrRk9Eb3lDZUxROTRpUDlrTERoa2pEaTFIdFhwQjk3RzZCT1FUdjRPMVNjZjRJS3dscUJkZXYzcV80b280OVo3NldQZTR4cXpCdnhkRXpPZExFRTJLU2lCSGZMNmc",
+   "title": "Australia shares gain ahead of RBA rate decision - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeUtMSVgycXItVldCek5hNktGbS1MOXBrRzZzb2syNG5JU3VHT1ZqandWdkNFLThRZW41WHdNcHRUUkVWNmZEaTJ0LXZaZmI5dm5IUEg1UUFLUVIyTTZrRk9Eb3lDZUxROTRpUDlrTERoa2pEaTFIdFhwQjk3RzZCT1FUdjRPMVNjZjRJS3dscUJkZXYzcV80b280OVo3NldQZTR4cXpCdnhkRXpPZExFRTJLU2lCSGZMNmc?oc=5",
+   "date": "Tue, 08 Dec 2026 00:24:00 GMT",
+   "source": "TradingView"
+  },
   {
    "id": "CBMilAFBVV95cUxPc1RoYVFYaVkxYV9fSmZhaWxDcmtSOHA3ckhFRnlkX2x5WEt6S3pHVjVsYVdqN053TkpMbXowdVFoUzVsaFYzR3lkQ29Bd3MxUkdfRVVZNjBFRS1UQ2VFUGxBc0Nia1NBazlUZWZpazRvT2hVNWtCRmVnWUdFcDR3Y2gxVEY1VVVycHdwY3hHUGRSRU010gGaAUFVX3lxTFBzc08wbDdkY3VKTEtFVUpzQV9pMy1qOFZCQjcyTmFDcHo3NkJrNEo5aGhuV2hIbjJucDJZWVA5UmdRYjRkWTNHekJOb1RSZFh3dWpTWWtITXlBT0ZlenRrUVc2aWdJN3o3M182YmhXeDMwX21WamR4NWFFUVZ5cVBzaTZXczl1X01PaVJqeFYwYm94M21PbjlwcHc",
    "title": "Why has Australia sold half of its gold reserves? - Al Jazeera",
@@ -1592,7 +1599,31 @@
    "red_flags": []
   }
  ],
- "reports": [],
+ "reports": [
+  {
+   "date": "21-Dec-2026 12:16:15",
+   "subject": "Press Release",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_21122026121453_Finalupload.pdf",
+   "debrief": {
+    "headline": "Burger King India launches Marvel-themed King Jr. Fun Box to drive family footfalls.",
+    "key_numbers": [
+     "Net debt stands at ₹1,773.5 crore",
+     "Net debt to EBITDA is stretched at 4.94x",
+     "Interest cover remains negative at -0.1x",
+     "FY26 EPS is negative at ₹-3.19"
+    ],
+    "unit_metrics": [],
+    "guidance": "none given",
+    "changes": "The company introduced a new kids meal combo with licensed Marvel toys to tap the family dining segment.",
+    "red_flags": [
+     "No commercial metrics, licensing costs, or margin expectations disclosed for the promotion",
+     "Company remains unprofitable with heavy net debt of ₹1,773.5 crore"
+    ],
+    "impact": "neutral",
+    "action": "Look past the promotional gimmick and stay sidelined given ongoing losses and high balance sheet leverage."
+   }
+  }
+ ],
  "data_flags": [
   "EV/FCF n/a (free cash flow negative, near zero or missing)",
   "Historical P/E not computable",
@@ -1607,7 +1638,7 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 93.75,
+  "price": 91.6,
   "dots": [
    -2,
    -1,
@@ -1627,7 +1658,7 @@
   "invalidation": null,
   "source": {
    "session_date": "2026-12-18",
-   "built_at": "2026-12-20T12:43+05:30",
+   "built_at": "2026-12-21T15:19+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

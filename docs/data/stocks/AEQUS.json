@@ -1,6 +1,6 @@
 {
  "symbol": "AEQUS",
- "updated": "2026-12-20T12:54+05:30",
+ "updated": "2026-12-21T17:18+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
@@ -259,18 +259,18 @@
   }
  },
  "technicals": {
-  "close": 230.49,
-  "rsi14": 50.5,
-  "macd": -2.01,
-  "macd_signal": -1.97,
-  "macd_histogram": -0.04,
-  "atr": 8.97,
-  "dma50": 235.42,
-  "dma200": 212.1,
+  "close": 237.97,
+  "rsi14": 55.8,
+  "macd": -1.04,
+  "macd_signal": -1.79,
+  "macd_histogram": 0.74,
+  "atr": 9.49,
+  "dma50": 234.41,
+  "dma200": 212.57,
   "high_52w": 294.7,
-  "pct_from_52w_high": -21.8,
-  "volume_vs_avg": 0.44,
-  "trend": "sideways",
+  "pct_from_52w_high": -19.3,
+  "volume_vs_avg": 1.61,
+  "trend": "up",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -280,7 +280,7 @@
     "date": "2026-10-15",
     "type": "breakdown",
     "level": 260.6,
-    "bars_ago": 43
+    "bars_ago": 44
    }
   },
   "breakout_zones": [
@@ -289,19 +289,15 @@
    271.21
   ],
   "support_zones": [
-   212.1,
-   196.5,
-   176.53
+   234.41,
+   216.62,
+   212.57
   ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict INSUFFICIENT DATA: no buy plan (fundamentals insufficient: insufficient data: ROE, growth, market cap unavailable)"
   },
   "chart": [
-   {
-    "d": "2025-12-15",
-    "c": 140.75
-   },
    {
     "d": "2025-12-16",
     "c": 139.99
@@ -1297,6 +1293,10 @@
    {
     "d": "2026-12-18",
     "c": 230.49
+   },
+   {
+    "d": "2026-12-21",
+    "c": 237.97
    }
   ]
  },
@@ -1380,6 +1380,27 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMiaEFVX3lxTE91R09fZlNZZjFpM1d2VlJ5WXBUVV93NUhfblZYMjZ3LUZ6TC1TSWRDWEJtalJMWVlwSXdvd0RVeWJBaEgwdWRSNG1sUThUNTBnck1qaC1ZU0R1QmthNVFmclN3MmFoWTFj",
+   "title": "Aequs Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91R09fZlNZZjFpM1d2VlJ5WXBUVV93NUhfblZYMjZ3LUZ6TC1TSWRDWEJtalJMWVlwSXdvd0RVeWJBaEgwdWRSNG1sUThUNTBnck1qaC1ZU0R1QmthNVFmclN3MmFoWTFj?oc=5",
+   "date": "Mon, 21 Dec 2026 08:56:27 GMT",
+   "source": "NDTV Profit"
+  },
+  {
+   "id": "CBMiYkFVX3lxTFBwb0FNUHpWUWhEU3U0VTBEZzI3azdsUFJlYzB6ek16eTQ0SFJGcWM0N3JIMUlyVmlVandmOTZaVjQ1ZlY2TGI0T1ZNbG9MZE1lVl9uWW83UWVZU3BBRWVfWk5n",
+   "title": "AEQUS LIMITED Share Price - Upstox",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwb0FNUHpWUWhEU3U0VTBEZzI3azdsUFJlYzB6ek16eTQ0SFJGcWM0N3JIMUlyVmlVandmOTZaVjQ1ZlY2TGI0T1ZNbG9MZE1lVl9uWW83UWVZU3BBRWVfWk5n?oc=5",
+   "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+   "source": "Upstox"
+  },
+  {
+   "id": "CBMiuAFBVV95cUxNeW0yU2pBdnVBVDdCX0dqTnZkZk9TZFF4Sjk2VXVCdHUtTnd4OUhHVlZWcExTbUlwakZSZXZCbmplLXJBMWVoSElZN3lFS2pwMXVDaGVCX3U0UEplNGhkWVNZbm1wZnVMVVBzYWxoM3VlSDhmVE05X0djMlh2dlZwWFl0NkVMMnJPdFNoa2hrekpXSlk4S3pfSXRibkp2Y21qZHh4VW5FWkgzWF84RjlFdWtHM1NVSEJp",
+   "title": "Aequs revenue rises 55% in Q1FY27 as operational EBITDA triples - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeW0yU2pBdnVBVDdCX0dqTnZkZk9TZFF4Sjk2VXVCdHUtTnd4OUhHVlZWcExTbUlwakZSZXZCbmplLXJBMWVoSElZN3lFS2pwMXVDaGVCX3U0UEplNGhkWVNZbm1wZnVMVVBzYWxoM3VlSDhmVE05X0djMlh2dlZwWFl0NkVMMnJPdFNoa2hrekpXSlk4S3pfSXRibkp2Y21qZHh4VW5FWkgzWF84RjlFdWtHM1NVSEJp?oc=5",
+   "date": "Sun, 20 Dec 2026 08:27:45 GMT",
+   "source": "scanx.trade"
+  },
   {
    "id": "CBMivwFBVV95cUxOVWR4OVZDazNiM0k0X29ERmNWSklZZzlISERZSm93TWxzR0ttaXlIS2lmNmIzR2cwaXMyWThpcjVEWFlGMHc4MXFSM29oSDBmclNqNjRXS1VHWTZhTFhBUy0yWWRHZUpiaDBsc19WVkJCZWRBQ19CR2JwdlFOZXU0Z3B6aVdDVjFUeUV5SGtoSksxYk52UFNpeG5IX2EzcDlZWDdWUXdsOEtaaXhISDFfaXF1Sm5aVDd4QnB4VkEtWQ",
    "title": "Aequs Ltd gets sanction for subsidiary amalgamation; capital rises - scanx.trade",
@@ -1615,27 +1636,27 @@
  ],
  "verdict": {
   "verdict": "INSUFFICIENT DATA",
-  "price": 230.49,
+  "price": 237.95,
   "dots": [
    0,
    0,
-   0,
-   0,
+   1,
+   1,
    0
   ],
-  "positive": 0,
-  "reason": "Gate ? · RSI 50 · Wave unclear",
+  "positive": 2,
+  "reason": "Gate ? · RSI 50 · Wave wave 3/5",
   "caps": [
    "fundamentals insufficient: insufficient data: ROE, growth, market cap unavailable"
   ],
   "plan": null,
   "change": null,
   "fund_asof": "2026-12-16",
-  "wave": null,
+  "wave": "up wave 3 of 5 (early, below the wave-1 top)",
   "invalidation": null,
   "source": {
    "session_date": "2026-12-18",
-   "built_at": "2026-12-20T12:43+05:30",
+   "built_at": "2026-12-21T15:19+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

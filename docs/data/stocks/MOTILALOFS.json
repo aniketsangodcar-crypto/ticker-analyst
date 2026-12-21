@@ -1,6 +1,6 @@
 {
  "symbol": "MOTILALOFS",
- "updated": "2026-12-20T12:56+05:30",
+ "updated": "2026-12-21T17:19+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Motilal Oswal Financial Services Limited",
@@ -295,17 +295,17 @@
   }
  },
  "technicals": {
-  "close": 1316.7,
-  "rsi14": 67.3,
-  "macd": 43.63,
-  "macd_signal": 45.21,
-  "macd_histogram": -1.58,
-  "atr": 44.35,
-  "dma50": 1139.16,
-  "dma200": 941.9,
+  "close": 1309.0,
+  "rsi14": 65.4,
+  "macd": 43.21,
+  "macd_signal": 44.81,
+  "macd_histogram": -1.6,
+  "atr": 42.79,
+  "dma50": 1143.99,
+  "dma200": 944.78,
   "high_52w": 1330.0,
-  "pct_from_52w_high": -1.0,
-  "volume_vs_avg": 0.75,
+  "pct_from_52w_high": -1.6,
+  "volume_vs_avg": 0.64,
   "trend": "up",
   "darvas": {
    "status": "forming",
@@ -316,7 +316,7 @@
     "date": "2026-12-09",
     "type": "breakout",
     "level": 1277.8,
-    "bars_ago": 7
+    "bars_ago": 8
    }
   },
   "breakout_zones": [
@@ -324,23 +324,19 @@
   ],
   "support_zones": [
    1200.7,
-   1139.16,
+   1143.99,
    993.2
   ],
   "swing": {
    "setup": "wait",
-   "note": "Trigger 1.0% away",
+   "note": "Trigger 1.6% away",
    "entry": 1336.65,
-   "stop": 1247.95,
-   "target": 1514.05,
-   "risk_pct": 6.6,
+   "stop": 1251.08,
+   "target": 1507.79,
+   "risk_pct": 6.4,
    "next_resistance": null
   },
   "chart": [
-   {
-    "d": "2025-12-15",
-    "c": 843.75
-   },
    {
     "d": "2025-12-16",
     "c": 833.65
@@ -1336,6 +1332,10 @@
    {
     "d": "2026-12-18",
     "c": 1316.7
+   },
+   {
+    "d": "2026-12-21",
+    "c": 1309.0
    }
   ]
  },
@@ -1425,6 +1425,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMigwFBVV95cUxPaTlJNGFBVE1jLW1BZGpUNVFJNVJxV3I5RnRyNEFCenp5NVhJaDZCbC04T04zd2I0Zm81U0tUd01HS1dnR0xWTEFTY2M5UlV3MmN5Y2VwQnBwbTU3TVE2ZXdncHN1OGNlWUhyeTJHMENCUFBrRG1FZHRPT2FFRU9VOXdWYw",
+   "title": "Motilal Oswal Financial Services Limited Stock Price Prediction: Today, Tomorrow, Next Week (MOTILALOFS/INR) - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaTlJNGFBVE1jLW1BZGpUNVFJNVJxV3I5RnRyNEFCenp5NVhJaDZCbC04T04zd2I0Zm81U0tUd01HS1dnR0xWTEFTY2M5UlV3MmN5Y2VwQnBwbTU3TVE2ZXdncHN1OGNlWUhyeTJHMENCUFBrRG1FZHRPT2FFRU9VOXdWYw?oc=5",
+   "date": "Sun, 20 Dec 2026 14:40:38 GMT",
+   "source": "Traders Union"
+  },
   {
    "id": "CBMitwFBVV95cUxQVk5tQjJZckFicXJXN21zRl9QSXpsQ0kzYXNlTWFPMUNUUVBNRm9oNGQyQjdGUDN0cFFSS2t4anYtSFJCTV9sMXd2VzB5aTBwZjZ4dnhjNEh2Y0hJZFhITzBSRjRRSFpMQ0wtMUVFc0MySkYzWEFUTkFvMUFVWUx6UjJZRGMwdm9HRkNfNWJLb1RWUm0zTlZoLURITUtJeDlqeWNtekx1Vms1dHUtNDNTRHhRd1BhU1E",
    "title": "Motilal Oswal Financial Services (NSEI:MOTILALOFS) Stock Forecast & Analyst Predictions - Simply Wall St",
@@ -1660,7 +1667,7 @@
  ],
  "verdict": {
   "verdict": "BUY",
-  "price": 1316.7,
+  "price": 1309.4,
   "dots": [
    1,
    -1,
@@ -1672,15 +1679,15 @@
   "reason": "Gate ✓ · RSI 67 · Wave wave 1/5 · Value -51%",
   "caps": [],
   "plan": {
-   "entry": 1316.7,
+   "entry": 1309.4,
    "entry_type": "buy at the next open (limit 1% above close)",
-   "stop": 1228.0,
-   "target1": 1494.1,
-   "target2": 1582.8,
+   "stop": 1223.83,
+   "target1": 1480.54,
+   "target2": 1566.11,
    "target2_basis": "3R",
-   "risk_pct": 6.7,
-   "size_hint_qty": 56,
-   "size_hint_value": 73735,
+   "risk_pct": 6.5,
+   "size_hint_qty": 57,
+   "size_hint_value": 74636,
    "size_basis": "1% of Rs 500,000 at risk, max 15% per stock",
    "invalidation": 886.75,
    "invalidation_basis": "wave count"
@@ -1691,7 +1698,7 @@
   "invalidation": 886.75,
   "source": {
    "session_date": "2026-12-18",
-   "built_at": "2026-12-20T12:43+05:30",
+   "built_at": "2026-12-21T15:19+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

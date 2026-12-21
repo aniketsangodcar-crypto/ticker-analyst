@@ -1,6 +1,6 @@
 {
  "symbol": "RKFORGE",
- "updated": "2026-12-20T13:02+05:30",
+ "updated": "2026-12-21T17:23+05:30",
  "added": "2026-12-16",
  "info": {
   "name": "Ramkrishna Forgings Limited",
@@ -306,17 +306,17 @@
   }
  },
  "technicals": {
-  "close": 924.7,
-  "rsi14": 77.0,
-  "macd": 45.81,
-  "macd_signal": 36.33,
-  "macd_histogram": 9.48,
-  "atr": 30.07,
-  "dma50": 748.12,
-  "dma200": 644.54,
+  "close": 908.05,
+  "rsi14": 71.1,
+  "macd": 45.82,
+  "macd_signal": 38.23,
+  "macd_histogram": 7.59,
+  "atr": 29.34,
+  "dma50": 751.96,
+  "dma200": 646.36,
   "high_52w": 930.9,
-  "pct_from_52w_high": -0.7,
-  "volume_vs_avg": 0.69,
+  "pct_from_52w_high": -2.5,
+  "volume_vs_avg": 0.73,
   "trend": "up",
   "darvas": {
    "status": "forming",
@@ -327,14 +327,14 @@
     "date": "2026-12-01",
     "type": "breakout",
     "level": 804.0,
-    "bars_ago": 13
+    "bars_ago": 14
    }
   },
   "breakout_zones": [
    930.9
   ],
   "support_zones": [
-   748.12,
+   751.96,
    735.05,
    713.35
   ],
@@ -343,10 +343,6 @@
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 6% < 15%)"
   },
   "chart": [
-   {
-    "d": "2025-12-15",
-    "c": 520.55
-   },
    {
     "d": "2025-12-16",
     "c": 514.95
@@ -1342,6 +1338,10 @@
    {
     "d": "2026-12-18",
     "c": 924.7
+   },
+   {
+    "d": "2026-12-21",
+    "c": 908.05
    }
   ]
  },
@@ -1434,6 +1434,20 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMixwFBVV95cUxQLTd0dUxUb0U2dEdnMjVLWXVDNE4tR1VhWE9xbHVzM0xMbHZZSGF2ZFZBdUprVVZTOHFJYWNqQklQZGttcndfRC1UbHJWN1JnR2tyUVpqQ0tQbkRKUXplajZrb2dmMm5pSVdmb3I0X3UweUhSTm5scm5jUmExRHlzTDNPUVZmX0ExQXZOS1NnSUZaUDNiQk81dVp6LXEzSktCY0hBOGYxdXBBdTdJRmRSbmpGQllBcElCSWpfRk9Va05kaDZKVWkw",
+   "title": "Ramkrishna Forgings RKFORGE: 34 Lakh Shares Allotted via Warrant Conversion - Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLTd0dUxUb0U2dEdnMjVLWXVDNE4tR1VhWE9xbHVzM0xMbHZZSGF2ZFZBdUprVVZTOHFJYWNqQklQZGttcndfRC1UbHJWN1JnR2tyUVpqQ0tQbkRKUXplajZrb2dmMm5pSVdmb3I0X3UweUhSTm5scm5jUmExRHlzTDNPUVZmX0ExQXZOS1NnSUZaUDNiQk81dVp6LXEzSktCY0hBOGYxdXBBdTdJRmRSbmpGQllBcElCSWpfRk9Va05kaDZKVWkw?oc=5",
+   "date": "Thu, 24 Sep 2026 07:00:00 GMT",
+   "source": "Kalkine India"
+  },
+  {
+   "id": "CBMiXEFVX3lxTE4yejEzYXBTcHJXLS13ZUNGdjRPOEhkSkdtYm5HMDJNZGVidEZ6anQ5ZlVVUi1weW1KeXJxbHI1VzRiMWxCRlYyTzYzYW1zeWMxT09taVV4dE1ZeFQx",
+   "title": "RKFORGE Share Price Today - Ramkrishna Forgings Stock Analysis - Equitypandit",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yejEzYXBTcHJXLS13ZUNGdjRPOEhkSkdtYm5HMDJNZGVidEZ6anQ5ZlVVUi1weW1KeXJxbHI1VzRiMWxCRlYyTzYzYW1zeWMxT09taVV4dE1ZeFQx?oc=5",
+   "date": "Mon, 28 Apr 2025 06:40:43 GMT",
+   "source": "Equitypandit"
+  },
   {
    "id": "CBMimAFBVV95cUxQZGswUzR4TmhxX0tWS25Kd0k1djJBMkRCckhTMzVCQTFXelZGLW9jMy13VWp5Rjhsek5FZThFWFF5c3pzTHNDOFJxZXl0aHJjaVlOVE4wYzRHeWdfT21xZzUzcnBkQzBMQWh5S05YS08wQzNWSlk4REZuVnFEazAxbjcyY3FlQ041Si1vYjFZWnVNemc2dmJCUw",
    "title": "Ramkrishna Forgings Share Price Near 52-Week High Today - Univest",
@@ -1641,16 +1655,16 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 924.7,
+  "price": 908.2,
   "dots": [
    -2,
    -2,
    2,
-   2,
+   1,
    1
   ],
   "positive": 3,
-  "reason": "Gate ✗ · RSI 77 · Wave wave 1/5 · Value -43%",
+  "reason": "Gate ✗ · RSI 77 · Wave wave 1/5 · Value -42%",
   "caps": [
    "quality veto: fails gate: ROE 6% < 15%"
   ],
@@ -1661,7 +1675,7 @@
   "invalidation": null,
   "source": {
    "session_date": "2026-12-18",
-   "built_at": "2026-12-20T12:43+05:30",
+   "built_at": "2026-12-21T15:19+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

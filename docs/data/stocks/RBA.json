@@ -1,17 +1,17 @@
 {
  "symbol": "RBA",
- "updated": "2026-12-22T00:56+05:30",
+ "updated": "2026-12-22T03:25+05:30",
  "added": "2026-12-14",
  "info": {
   "name": "Restaurant Brands Asia Limited",
   "sector": "Consumer Cyclical",
   "industry": "Restaurants",
   "summary": "Restaurant Brands Asia Limited, together with its subsidiaries, operates quick service restaurant chains in India and Indonesia. It develops, establishes, operates, and franchises restaurants under the Burger King brand in India, as well as Burger King and POPEYES brands in Indonesia. The company was formerly known as Burger King India Limited and changed its name to Restaurant Brands Asia Limited in February 2022. Restaurant Brands Asia Limited was incorporated in 2013 and is based in Mumbai, India.",
-  "price": 93.31,
-  "market_cap": 66457952256.0,
+  "price": 91.92,
+  "market_cap": 65467957248.0,
   "beta": 0.419,
   "pe": null,
-  "forward_pe": 153.91086,
+  "forward_pe": 151.61812,
   "yahoo_insiders_pct": 0.47597,
   "promoter_pct": null,
   "institutions_pct": 0.28331,
@@ -152,12 +152,11 @@
   "q8": {
    "insider_pct": null,
    "institution_pct": 28.3,
-   "pledge_pct": null,
+   "pledge_pct": 40.0,
    "aligned": null,
    "flags": [
     "Promoter shareholding not verified from an NSE shareholding-pattern source",
-    "Yahoo insider ownership is not a substitute for Indian promoter shareholding",
-    "Promoter pledge not verified"
+    "Yahoo insider ownership is not a substitute for Indian promoter shareholding"
    ]
   },
   "q9": {
@@ -246,10 +245,10 @@
     "lo": 88.0,
     "hi": 125.0,
     "n": 10,
-    "gap_pct": 18.7
+    "gap_pct": 20.5
    },
    "unverified": [],
-   "price": 93.31
+   "price": 91.92
   },
   "checks": {
    "items": {
@@ -257,12 +256,12 @@
     "q5": false,
     "q6": false,
     "q7": null,
-    "q8": null,
+    "q8": false,
     "q9": false,
     "q10": null
    },
    "passed": 1,
-   "answered": 4
+   "answered": 5
   },
   "snowflake": {
    "value": 3,
@@ -1307,33 +1306,34 @@
   ]
  },
  "answers": {
-  "q1": "The company earns money by running Burger King fast-food outlets in India and Indonesia, alongside Popeyes in Indonesia. Detailed segment splits are UNVERIFIED: not reported separately in the provided data.",
-  "q2": "It has brand recognition via Burger King, but pricing power is weak in a hyper-competitive value-focused quick service restaurant market. This is evident from persistent operating losses, losing ₹6.6 on every ₹100 earned in 2026.",
-  "q3": "The Indian quick service restaurant sector is projected to grow around UNVERIFIED: 10-12% annually over the next five years. Growth is supported by rapid urbanisation and dining-out trends.",
-  "q4": "Revenue grew at an 11.2% CAGR from ₹2,054.3 crore in 2023 to ₹2,822.6 crore in 2026. However, EPS remained consistently negative over this period, losing ₹187.1 crore in 2026.",
-  "q5": "No, ROIC was -0.4% in 2026 against a WACC of 9.0%, resulting in a negative spread of -9.4%. The company has persistently destroyed shareholder capital over the last four years.",
-  "q6": "The balance sheet is heavily stretched with Net Debt of ₹1,773.5 crore against a cash buffer of only ₹193.5 crore. Net Debt to EBITDA is high at 4.94x, and interest coverage is negative at -0.1x.",
-  "q7": "No, the company has posted continuous net losses totaling over ₹840 crore across four years. Free cash flow has been volatile and turned negative at -₹69.5 crore in 2026.",
-  "q8": "Institutions hold 28.3% of the company, but Indian promoter holding is UNVERIFIED:. Recent reports show an entity pledged a 14.84% stake to fund acquisition debt, raising governance concerns.",
-  "q9": "Capital allocation is weak as the company outspent operating cash flow of ₹1,123.5 crore on heavy capex of ₹1,283.8 crore and ₹775.9 crore in acquisitions. This aggressive expansion without profitability has piled on heavy debt.",
-  "q10": "Valuation multiples like P/E and EV/FCF are negative and not meaningful due to persistent losses and negative cash flows. The top bear risk is insolvency or severe dilution from high debt of ₹1,967.0 crore amid failing profits.",
+  "q1": "It makes money by operating quick service restaurants under the Burger King brand in India and Burger King and Popeyes brands in Indonesia. Specific segment revenue percentages are not provided in the data.",
+  "q2": "It has limited pricing power due to intense competition in the quick service restaurant sector, resulting in negative returns and continuing losses. Its moat relies on exclusive master franchise rights for Burger King in India and Indonesia.",
+  "q3": "Industry growth rate figures for the next five years are not provided in the data. UNVERIFIED: Quick service restaurant demand in India is generally expected to grow at double digits driven by urbanisation.",
+  "q4": "Revenue grew from ₹2,054.3 crore in 2023 to ₹2,822.6 crore in 2026, but EPS figures are not consistently growing as the company remains unprofitable.",
+  "q5": "No, ROIC is -0.4% against a cost of capital of 9.0%, resulting in a negative spread of -9.4%.",
+  "q6": "The balance sheet is stretched with a net debt of ₹1,773.5 crore, cash of ₹193.5 crore, and a high net debt to EBITDA of 4.94.",
+  "q7": "No, net income remains deeply negative, ranging from -₹221.2 crore in 2023 to -₹187.1 crore in 2026, while free cash flow has fluctuated and remains negative in recent periods.",
+  "q8": "Institutional holding stands at 28.3%, but promoter shareholding details and pledge percentages are flagged as unverified from standard Indian shareholding sources.",
+  "q9": "Over the past 4 years, total cash flow from operations of ₹1,123.5 crore was insufficient to cover heavy capital expenditures of ₹1,283.8 crore and acquisitions of ₹775.9 crore.",
+  "q10": "Valuation ratios like P/E and EV/FCF are not meaningful because the company has negative earnings and negative free cash flows. The primary bear risk is the heavy net debt burden of ₹1,773.5 crore outpacing operating cash generation.",
   "unit_economics": [
    {
-    "metric": "Cost per ₹100 of Revenue",
-    "value": "₹106.60",
-    "plain": "For every ₹100 in sales, the company spends ₹54.1 on food ingredients, ₹32.7 on staff and operations, and ₹20.5 on depreciation and interest, losing ₹6.6.",
+    "metric": "Raw material cost per ₹100 of revenue",
+    "value": "₹54.10",
+    "plain": "They spend ₹54.10 on raw materials and direct costs for every ₹100 of revenue generated.",
     "source": "computed"
    }
   ],
-  "industry_metric": "Cost per Transaction / Average Order Value",
-  "bull": "Aggressive store network expansion and Popeyes rollouts could deliver operational leverage if store-level economics turn profitable.",
-  "bear": "High net debt of ₹1,773.5 crore combined with persistent net losses leaves zero margin for error in an inflationary environment.",
-  "verdict": "Given heavy indebtedness, negative returns on capital, and ongoing losses, this stock is an AVOID.",
-  "peer_note": "Direct costs at 54.1% of sales are slightly higher than Devyani's 52.2% and Sapphire's 50.8%, while its Net Debt/EBITDA of 4.94x is worse than both peers.",
+  "industry_metric": "Raw material / direct cost per ₹100 of revenue",
+  "bull": "Expanding store footprints and brand collaborations like the Avengers Doomsday tie-up can drive higher customer engagement in the family segment.",
+  "bear": "High net debt of ₹1,773.5 crore and persistent negative free cash flows continue to weigh heavily on financial stability.",
+  "verdict": "The heavy debt load and lack of profitability make this an AVOID.",
+  "peer_note": "RBA spends ₹54.10 on direct costs per ₹100 of revenue, compared to Devyani International at ₹52.20 and Sapphire Foods at ₹50.80.",
   "flags": [
-   "Promoter shareholding and pledge percentage not verified from official NSE data",
-   "Segment-wise revenue split between India and Indonesia not provided",
-   "Historical valuation multiples unavailable due to ongoing losses"
+   "Only 4 years of statements available",
+   "Promoter shareholding not verified from an NSE shareholding-pattern source",
+   "Historical P/E not computable",
+   "EV/FCF n/a due to negative free cash flow"
   ]
  },
  "peers": [
@@ -1373,6 +1373,11 @@
  ],
  "red_flags": [
   {
+   "type": "Promoter pledge",
+   "severity": "high",
+   "detail": "40.0% of promoter shares pledged"
+  },
+  {
    "type": "High leverage",
    "severity": "medium",
    "detail": "Net debt/EBITDA 4.94x"
@@ -1398,46 +1403,18 @@
    "source": "Quantisnow"
   },
   {
+   "id": "CBMiakFVX3lxTE1ieW5URXo1R25BTFpNQ1UxZmI2NHpTSi1Ja0ljd1FCckJRbjJLVEo5RUZyZWlyTmFfYWNCOFpURldPUl9tZkJhMlZOS1R5b3BFMXdRZWFhWWVaVTY2OEJsYTQzU3NKMDdjM2c",
+   "title": "Speech Managing Australia’s Official Reserve Assets - Reserve Bank of Australia",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ieW5URXo1R25BTFpNQ1UxZmI2NHpTSi1Ja0ljd1FCckJRbjJLVEo5RUZyZWlyTmFfYWNCOFpURldPUl9tZkJhMlZOS1R5b3BFMXdRZWFhWWVaVTY2OEJsYTQzU3NKMDdjM2c?oc=5",
+   "date": "Mon, 14 Dec 2026 22:30:00 GMT",
+   "source": "Reserve Bank of Australia"
+  },
+  {
    "id": "CBMiqgFBVV95cUxNSFpBNllDRWhNNGlBUTBNSWd5ZHFXMjVoQV82UUtDbGhlTTlpVDlPQTNYRmZiR2VDN0phZXcwdk9BSlozMjJ5SkRRLUM0bWN5SlpNWkJLYjdaTWtJSUJpOWw3WTNXcDlFUW16SWxYT05QWk4wZXJET0RkTUxUWE5sQWhLVzVzZW1FUEZFU3dlN0dBeHlCeFU3V1JBSGYtR0Z1ZWFET2diaXNXUQ",
    "title": "RB Global Chief Digital & Strat. Officer Dutt Acquires Rights - StockTitan",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFpBNllDRWhNNGlBUTBNSWd5ZHFXMjVoQV82UUtDbGhlTTlpVDlPQTNYRmZiR2VDN0phZXcwdk9BSlozMjJ5SkRRLUM0bWN5SlpNWkJLYjdaTWtJSUJpOWw3WTNXcDlFUW16SWxYT05QWk4wZXJET0RkTUxUWE5sQWhLVzVzZW1FUEZFU3dlN0dBeHlCeFU3V1JBSGYtR0Z1ZWFET2diaXNXUQ?oc=5",
    "date": "Mon, 21 Dec 2026 14:27:50 GMT",
    "source": "StockTitan"
-  },
-  {
-   "id": "CBMiugFBVV95cUxOeUtMSVgycXItVldCek5hNktGbS1MOXBrRzZzb2syNG5JU3VHT1ZqandWdkNFLThRZW41WHdNcHRUUkVWNmZEaTJ0LXZaZmI5dm5IUEg1UUFLUVIyTTZrRk9Eb3lDZUxROTRpUDlrTERoa2pEaTFIdFhwQjk3RzZCT1FUdjRPMVNjZjRJS3dscUJkZXYzcV80b280OVo3NldQZTR4cXpCdnhkRXpPZExFRTJLU2lCSGZMNmc",
-   "title": "Australia shares gain ahead of RBA rate decision - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeUtMSVgycXItVldCek5hNktGbS1MOXBrRzZzb2syNG5JU3VHT1ZqandWdkNFLThRZW41WHdNcHRUUkVWNmZEaTJ0LXZaZmI5dm5IUEg1UUFLUVIyTTZrRk9Eb3lDZUxROTRpUDlrTERoa2pEaTFIdFhwQjk3RzZCT1FUdjRPMVNjZjRJS3dscUJkZXYzcV80b280OVo3NldQZTR4cXpCdnhkRXpPZExFRTJLU2lCSGZMNmc?oc=5",
-   "date": "Tue, 08 Dec 2026 00:24:00 GMT",
-   "source": "TradingView"
-  },
-  {
-   "id": "CBMilAFBVV95cUxPc1RoYVFYaVkxYV9fSmZhaWxDcmtSOHA3ckhFRnlkX2x5WEt6S3pHVjVsYVdqN053TkpMbXowdVFoUzVsaFYzR3lkQ29Bd3MxUkdfRVVZNjBFRS1UQ2VFUGxBc0Nia1NBazlUZWZpazRvT2hVNWtCRmVnWUdFcDR3Y2gxVEY1VVVycHdwY3hHUGRSRU010gGaAUFVX3lxTFBzc08wbDdkY3VKTEtFVUpzQV9pMy1qOFZCQjcyTmFDcHo3NkJrNEo5aGhuV2hIbjJucDJZWVA5UmdRYjRkWTNHekJOb1RSZFh3dWpTWWtITXlBT0ZlenRrUVc2aWdJN3o3M182YmhXeDMwX21WamR4NWFFUVZ5cVBzaTZXczl1X01PaVJqeFYwYm94M21PbjlwcHc",
-   "title": "Why has Australia sold half of its gold reserves? - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1RoYVFYaVkxYV9fSmZhaWxDcmtSOHA3ckhFRnlkX2x5WEt6S3pHVjVsYVdqN053TkpMbXowdVFoUzVsaFYzR3lkQ29Bd3MxUkdfRVVZNjBFRS1UQ2VFUGxBc0Nia1NBazlUZWZpazRvT2hVNWtCRmVnWUdFcDR3Y2gxVEY1VVVycHdwY3hHUGRSRU010gGaAUFVX3lxTFBzc08wbDdkY3VKTEtFVUpzQV9pMy1qOFZCQjcyTmFDcHo3NkJrNEo5aGhuV2hIbjJucDJZWVA5UmdRYjRkWTNHekJOb1RSZFh3dWpTWWtITXlBT0ZlenRrUVc2aWdJN3o3M182YmhXeDMwX21WamR4NWFFUVZ5cVBzaTZXczl1X01PaVJqeFYwYm94M21PbjlwcHc?oc=5",
-   "date": "Wed, 16 Dec 2026 15:57:01 GMT",
-   "source": "Al Jazeera"
-  },
-  {
-   "id": "CBMirwFBVV95cUxQdnNjc21lSHZ3enljQ0dVR0NzM05sb2VXUTZveFp4bjBoNGRveDVQTHJBdWxja0x6VV9HbUZ4c0RJLS1ZMW9EVUFHOVFESzNkTzNQc25vRnByWDUweHNqMlh5RTNlazE5M0NxZy05ZVdZc3pILWItbV9YSGVxMnNHV0NLTXRuTzdRLWJrYjNnMWhTeDJVbkoyUGtTbFNtUVdNR0RER2ZDT0dETTd6eGJV",
-   "title": "RBA Gold Sale: What the 10% Reserve Target Means for Central Bank Demand - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdnNjc21lSHZ3enljQ0dVR0NzM05sb2VXUTZveFp4bjBoNGRveDVQTHJBdWxja0x6VV9HbUZ4c0RJLS1ZMW9EVUFHOVFESzNkTzNQc25vRnByWDUweHNqMlh5RTNlazE5M0NxZy05ZVdZc3pILWItbV9YSGVxMnNHV0NLTXRuTzdRLWJrYjNnMWhTeDJVbkoyUGtTbFNtUVdNR0RER2ZDT0dETTd6eGJV?oc=5",
-   "date": "Wed, 16 Dec 2026 18:24:53 GMT",
-   "source": "Around Prague"
-  },
-  {
-   "id": "CBMitgFBVV95cUxQQTN5YWlJU0FiWTd0d3d6TW84Ri1qTXdwakhHc0U5YjQ1U09NNmhlblM5czVlbG9rM1pGdzVndTlfWjd4ZklHdEhENkFOaDVpU3ZOUjJUZURMYUk0OTduVUVWamVYUmZVWjVxOFZZYURoWUtYbXJ3SUxZU0hja0x0WWlYVXlLcmFPbm15ZXc0TkNZWExnTVh4MFdhQnpRcVlfd25WWnR1LTBFaVZVZjRGNUlJRjhGZw",
-   "title": "RBA Note Warns of AI Spillover as US Rout Hits Australian Stocks - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQTN5YWlJU0FiWTd0d3d6TW84Ri1qTXdwakhHc0U5YjQ1U09NNmhlblM5czVlbG9rM1pGdzVndTlfWjd4ZklHdEhENkFOaDVpU3ZOUjJUZURMYUk0OTduVUVWamVYUmZVWjVxOFZZYURoWUtYbXJ3SUxZU0hja0x0WWlYVXlLcmFPbm15ZXc0TkNZWExnTVh4MFdhQnpRcVlfd25WWnR1LTBFaVZVZjRGNUlJRjhGZw?oc=5",
-   "date": "Thu, 10 Dec 2026 08:00:00 GMT",
-   "source": "Bloomberg"
-  },
-  {
-   "id": "CBMiuAFBVV95cUxNZDlxNHpaeXZvQ3I5QlpfTkpUcnQxci1Qd3owUWd6V2l6N3Y0TlIzRDF6b205T0tzclNJVUltV29tazVlM0JUU1A4QTZMZ05Yb1BacVh6VVg1MFRpYkdPUFpRQ01oT280ZGVYUmZjNnBvVU5MWlYzX2lvQ1poTkQ0YWcwcmY2eGljYWhQRG1ralNqRWFjZWttWE5CZHpsNnRuY0xqc3MxWEUwYjFBdFVoa2l3ZzdVMGdp0gG-AUFVX3lxTE9oaWIzVi1ZempZcEtNclJYekM2YXdfOVN4NUc4RnJxVzlhMlFCWnljaVNBdzVNYXNJQkxuV1dxeUpjbTRUQUNNTGplV3F3WUVfaVBjeWJLcXhjdTVFaTZhMWJaLWZQY2UwUnhYWmRxVXB3MGdNTGI3WU1XcjdiV2w0aGZocV9qcXE2Q2JfNzNLR1lPRDlLVkdUR19USGF5WkpqcEtvYUZJai10REZkeF9JdzVOam1lLTlzX0VwV1E",
-   "title": "Australian shares edge lower as miners retreat, RBA decision looms - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZDlxNHpaeXZvQ3I5QlpfTkpUcnQxci1Qd3owUWd6V2l6N3Y0TlIzRDF6b205T0tzclNJVUltV29tazVlM0JUU1A4QTZMZ05Yb1BacVh6VVg1MFRpYkdPUFpRQ01oT280ZGVYUmZjNnBvVU5MWlYzX2lvQ1poTkQ0YWcwcmY2eGljYWhQRG1ralNqRWFjZWttWE5CZHpsNnRuY0xqc3MxWEUwYjFBdFVoa2l3ZzdVMGdp0gG-AUFVX3lxTE9oaWIzVi1ZempZcEtNclJYekM2YXdfOVN4NUc4RnJxVzlhMlFCWnljaVNBdzVNYXNJQkxuV1dxeUpjbTRUQUNNTGplV3F3WUVfaVBjeWJLcXhjdTVFaTZhMWJaLWZQY2UwUnhYWmRxVXB3MGdNTGI3WU1XcjdiV2w0aGZocV9qcXE2Q2JfNzNLR1lPRDlLVkdUR19USGF5WkpqcEtvYUZJai10REZkeF9JdzVOam1lLTlzX0VwV1E?oc=5",
-   "date": "Mon, 02 Nov 2026 08:00:00 GMT",
-   "source": "Livemint"
   },
   {
    "id": "CBMizwFBVV95cUxOcnpkUWRBMERxdVFVb1RJRDRpckJURWloZUhveV9oLTh2alBvM0VXUFNzOTBLWFRBR3RhcTEybTV1Zmo2TkpwcnJZd18tSTFHRjRMU2R3aTI0ZzRYLVUzUXBMZGlNa1F6ejZnNHRBTkhva0xRMFJXa3cyV3hHOFlVLUZtY2ZEQ2NqZEFSOUdWWWNGc2l1ejZXSDBXM1QyQnU1SVQ4UXA0V0FZM19JcktUOHAwendWZlNFSTFkX1p2dmF0VXhYV0lhX2k1TktsN0XSAdQBQVVfeXFMT1YwM1YxdWRiODJkVzNBWTRfRVBUN0JKNEhrZkpfYy1SNkxuMDFkQXYtRFczdHlaZUZ5b0NzY21TYk1rNUNBdUFzQ1JDck5JcVljNzNuV1NRWGtaZm9LQWdrMXpRWjRkaXlsQThtc0dBeUpKVURIeEs4dnE3LWJUTkl3U0NGVnoxb2k4V2MyZ0lacXU4VzBlVjJaN1pBSXZjVzc3aTNKeU9rNVMxeTUwUTFMaHhmYWR4clhhUHdrMF9lZWVzcjNQQ25PRTRvOHhRbzJhdlE",
@@ -1447,11 +1424,18 @@
    "source": "Business Standard"
   },
   {
-   "id": "CBMiyAFBVV95cUxQRk9odWs4U1N4UDdIMW9WZWxkbmFldFhMV1d5SzU1RElIV21zRjRneE42UW91V0paQ0pHMUI2Z0kzZ2x1eUNYMzRsbUhXN2M1R3VOa3k0SmJpYWpZVHlGWXpIdHVtRjhDN3MxMDdJZUpmdDViMF9MZkdteE8wT09MVlZ3NHhLS2NLSHR0R0FONkJnaWVKdVBJc1UyYVY3VkdJQnJOak9QdlhqQ3NZclo5WUl2aEZrUktmaUg1UW5GaXB2TGVHZEVWaQ",
-   "title": "Lenexis pledges 14.84% RBA stake to fund INR 3,873 crore acquisition debt - scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRk9odWs4U1N4UDdIMW9WZWxkbmFldFhMV1d5SzU1RElIV21zRjRneE42UW91V0paQ0pHMUI2Z0kzZ2x1eUNYMzRsbUhXN2M1R3VOa3k0SmJpYWpZVHlGWXpIdHVtRjhDN3MxMDdJZUpmdDViMF9MZkdteE8wT09MVlZ3NHhLS2NLSHR0R0FONkJnaWVKdVBJc1UyYVY3VkdJQnJOak9QdlhqQ3NZclo5WUl2aEZrUktmaUg1UW5GaXB2TGVHZEVWaQ?oc=5",
-   "date": "Wed, 12 Aug 2026 13:42:21 GMT",
-   "source": "scanx.trade"
+   "id": "CBMiuAFBVV95cUxNZDlxNHpaeXZvQ3I5QlpfTkpUcnQxci1Qd3owUWd6V2l6N3Y0TlIzRDF6b205T0tzclNJVUltV29tazVlM0JUU1A4QTZMZ05Yb1BacVh6VVg1MFRpYkdPUFpRQ01oT280ZGVYUmZjNnBvVU5MWlYzX2lvQ1poTkQ0YWcwcmY2eGljYWhQRG1ralNqRWFjZWttWE5CZHpsNnRuY0xqc3MxWEUwYjFBdFVoa2l3ZzdVMGdp0gG-AUFVX3lxTE9oaWIzVi1ZempZcEtNclJYekM2YXdfOVN4NUc4RnJxVzlhMlFCWnljaVNBdzVNYXNJQkxuV1dxeUpjbTRUQUNNTGplV3F3WUVfaVBjeWJLcXhjdTVFaTZhMWJaLWZQY2UwUnhYWmRxVXB3MGdNTGI3WU1XcjdiV2w0aGZocV9qcXE2Q2JfNzNLR1lPRDlLVkdUR19USGF5WkpqcEtvYUZJai10REZkeF9JdzVOam1lLTlzX0VwV1E",
+   "title": "Australian shares edge lower as miners retreat, RBA decision looms - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZDlxNHpaeXZvQ3I5QlpfTkpUcnQxci1Qd3owUWd6V2l6N3Y0TlIzRDF6b205T0tzclNJVUltV29tazVlM0JUU1A4QTZMZ05Yb1BacVh6VVg1MFRpYkdPUFpRQ01oT280ZGVYUmZjNnBvVU5MWlYzX2lvQ1poTkQ0YWcwcmY2eGljYWhQRG1ralNqRWFjZWttWE5CZHpsNnRuY0xqc3MxWEUwYjFBdFVoa2l3ZzdVMGdp0gG-AUFVX3lxTE9oaWIzVi1ZempZcEtNclJYekM2YXdfOVN4NUc4RnJxVzlhMlFCWnljaVNBdzVNYXNJQkxuV1dxeUpjbTRUQUNNTGplV3F3WUVfaVBjeWJLcXhjdTVFaTZhMWJaLWZQY2UwUnhYWmRxVXB3MGdNTGI3WU1XcjdiV2w0aGZocV9qcXE2Q2JfNzNLR1lPRDlLVkdUR19USGF5WkpqcEtvYUZJai10REZkeF9JdzVOam1lLTlzX0VwV1E?oc=5",
+   "date": "Mon, 02 Nov 2026 08:00:00 GMT",
+   "source": "Livemint"
+  },
+  {
+   "id": "CBMitgFBVV95cUxQQTN5YWlJU0FiWTd0d3d6TW84Ri1qTXdwakhHc0U5YjQ1U09NNmhlblM5czVlbG9rM1pGdzVndTlfWjd4ZklHdEhENkFOaDVpU3ZOUjJUZURMYUk0OTduVUVWamVYUmZVWjVxOFZZYURoWUtYbXJ3SUxZU0hja0x0WWlYVXlLcmFPbm15ZXc0TkNZWExnTVh4MFdhQnpRcVlfd25WWnR1LTBFaVZVZjRGNUlJRjhGZw",
+   "title": "RBA Note Warns of AI Spillover as US Rout Hits Australian Stocks - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQTN5YWlJU0FiWTd0d3d6TW84Ri1qTXdwakhHc0U5YjQ1U09NNmhlblM5czVlbG9rM1pGdzVndTlfWjd4ZklHdEhENkFOaDVpU3ZOUjJUZURMYUk0OTduVUVWamVYUmZVWjVxOFZZYURoWUtYbXJ3SUxZU0hja0x0WWlYVXlLcmFPbm15ZXc0TkNZWExnTVh4MFdhQnpRcVlfd25WWnR1LTBFaVZVZjRGNUlJRjhGZw?oc=5",
+   "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+   "source": "Bloomberg.com"
   },
   {
    "id": "CBMiugFBVV95cUxOeUtMSVgycXItVldCek5hNktGbS1MOXBrRzZzb2syNG5JU3VHT1ZqandWdkNFLThRZW41WHdNcHRUUkVWNmZEaTJ0LXZaZmI5dm5IUEg1UUFLUVIyTTZrRk9Eb3lDZUxROTRpUDlrTERoa2pEaTFIdFhwQjk3RzZCT1FUdjRPMVNjZjRJS3dscUJkZXYzcV80b280OVo3NldQZTR4cXpCdnhkRXpPZExFRTJLU2lCSGZMNmc",
@@ -1461,14 +1445,23 @@
    "source": "TradingView"
   },
   {
-   "id": "CBMi4AFBVV95cUxORUxpUkdRczcwc0NiS3JPUC1JeEFFRWxiVndWa3pfRjNIMUZmTm9ET29BRllxMG5LN2NiVTdCbnNRaXBnMVhpejVsb2czT3AyMi02c3VkcWZMTHpWVFhKR1FqM2Y1MGc1bGJjeElGaHRuNUxBeV9ORmlFMXlNM0tMY1NqdEtoNWNobHp4TTdybTJlRFpSU3ZYc1Z6QVVncUlNU0tEYzBRWkV6N1hIN1d3SmJzZlBWTEd4UHprN3EtWXhvaWVmUy1rR2dCcUpOa29OOG5XOFRmc1I5azFyeDFsdg",
-   "title": "RBA cashes in on gold rally, selling nearly half its reserves for $7.2 billion - Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORUxpUkdRczcwc0NiS3JPUC1JeEFFRWxiVndWa3pfRjNIMUZmTm9ET29BRllxMG5LN2NiVTdCbnNRaXBnMVhpejVsb2czT3AyMi02c3VkcWZMTHpWVFhKR1FqM2Y1MGc1bGJjeElGaHRuNUxBeV9ORmlFMXlNM0tMY1NqdEtoNWNobHp4TTdybTJlRFpSU3ZYc1Z6QVVncUlNU0tEYzBRWkV6N1hIN1d3SmJzZlBWTEd4UHprN3EtWXhvaWVmUy1rR2dCcUpOa29OOG5XOFRmc1I5azFyeDFsdg?oc=5",
-   "date": "Tue, 15 Dec 2026 01:24:00 GMT",
-   "source": "Proactive financial news"
+   "id": "CBMiqwFBVV95cUxQcjN4RXhDRDVGeXVsclVWbk9YZXFsMTJES2dFc2tBNlVxakN2bWRTdGlGSFA0RmlLdVNGRFVHT3RVa0pxaHg5WmVCRmxTNW80UHEzTVY2VVhLVTRkR1lRc0oxYTN2NDZnOU53eFRIdDE4cnJSZnNXREx2ZkdyWHduMTM1ZkhpOGFxbUdrUENacWZLay1LREhtNFIzMmlUWThFR3ZlNkhmbGpPazQ",
+   "title": "Wall Street Analysts Believe RB Global (RBA) Could Rally 33.14%: Here's is How to Trade - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcjN4RXhDRDVGeXVsclVWbk9YZXFsMTJES2dFc2tBNlVxakN2bWRTdGlGSFA0RmlLdVNGRFVHT3RVa0pxaHg5WmVCRmxTNW80UHEzTVY2VVhLVTRkR1lRc0oxYTN2NDZnOU53eFRIdDE4cnJSZnNXREx2ZkdyWHduMTM1ZkhpOGFxbUdrUENacWZLay1LREhtNFIzMmlUWThFR3ZlNkhmbGpPazQ?oc=5",
+   "date": "Mon, 07 Dec 2026 08:00:00 GMT",
+   "source": "Nasdaq"
   }
  ],
  "announcements": [
+  {
+   "id": "106892406",
+   "date": "21-Dec-2026 12:16:15",
+   "subject": "Press Release",
+   "text": "Restaurant Brands Asia Limited has informed the Exchange regarding a press release dated December 21, 2026, titled \"Burger King® India Brings the Epic Marvel Universe to Kids and Families with the Avengers: Doomsday-Themed King Jr. Fun Box\".",
+   "url": "https://nsearchives.nseindia.in/corporate/RBA_21122026121453_Finalupload.pdf",
+   "investor_doc": true,
+   "red_flags": []
+  },
   {
    "id": "106886365",
    "date": "14-Dec-2026 17:04:58",
@@ -1594,15 +1587,6 @@
    "url": "https://nsearchives.nseindia.in/corporate/RBA_29102026173242_FinalUpload.pdf",
    "investor_doc": false,
    "red_flags": []
-  },
-  {
-   "id": "106834719",
-   "date": "29-Oct-2026 17:27:32",
-   "subject": "Change in Management",
-   "text": "Restaurant Brands Asia Limited has informed the Exchange about designating the officials of the Company as Senior Management Personnel.",
-   "url": "https://nsearchives.nseindia.in/corporate/RBA_29102026172656_FinalUpload.pdf",
-   "investor_doc": false,
-   "red_flags": []
   }
  ],
  "reports": [
@@ -1632,14 +1616,12 @@
  ],
  "data_flags": [
   "EV/FCF n/a (free cash flow negative, near zero or missing)",
+  "EV/FCF n/a due to negative free cash flow",
   "Historical P/E not computable",
-  "Historical valuation multiples unavailable due to ongoing losses",
   "Not meaningful: net debt (Rs 1,774 Cr) exceeds the value of projected cash flows",
+  "Only 4 years of statements available",
   "Only 4 years of statements available (Yahoo gives ~4); 5-year view not verifiable",
-  "Promoter pledge not verified",
-  "Promoter shareholding and pledge percentage not verified from official NSE data",
   "Promoter shareholding not verified from an NSE shareholding-pattern source",
-  "Segment-wise revenue split between India and Indonesia not provided",
   "Yahoo insider ownership is not a substitute for Indian promoter shareholding"
  ],
  "verdict": {
@@ -1664,7 +1646,7 @@
   "invalidation": null,
   "source": {
    "session_date": "2026-12-21",
-   "built_at": "2026-12-21T22:02+05:30",
+   "built_at": "2026-12-22T01:25+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

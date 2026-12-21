@@ -1,17 +1,17 @@
 {
  "symbol": "RKFORGE",
- "updated": "2026-12-22T00:57+05:30",
+ "updated": "2026-12-22T03:26+05:30",
  "added": "2026-12-16",
  "info": {
   "name": "Ramkrishna Forgings Limited",
   "sector": "Industrials",
   "industry": "Metal Fabrication",
   "summary": "Ramkrishna Forgings Limited engages in the manufacture and sale of forged components for automobiles, railway wagons and coaches, and engineering parts in India and internationally. The company's products portfolio includes beam, knuckle, steering arm, tie-rod-arm, sector shaft, front hub, crankshaft, camshaft, connecting rod, piston, pitman arm, BC lever assembly, mounting bracket, yoke, UJ cross, wheel coupling, transmission gear and shaft, crown wheel, pinion, differential case and case cover, differential gear and pinion, spindle, rear axle shaft, spider, tube flange and shaft, tube yoke, input cold forged shaft, and aluminium forgings. It also offers bucket, backhoe bucket, shovel, track line and roller, bucket tooth, pivot pin, prop shaft, and bearing centre products; and wing nut, valve bonet, T-bolt socket joint, and tooth crusher hammer products. In addition, the company provides bogie frame and bolster, screw coupling, hanger, draw gear assembly, anti roll bar assembly, control arm support, center pivot pin, centering disc, traction center, and guide products. Further, it offers tractor-trailer products, such as trailer axle, air and mechanical suspension, landing leg, and bolton and weldable king pin products. The company offers products for various industries and sectors, including automotive, earth moving and mining, farm equipment, power, construction, general engineering, railways, and oil and gas, as well as for original equipment manufacturers. Ramkrishna Forgings Limited was incorporated in 1981 and is headquartered in Kolkata, India.",
-  "price": 921.0,
-  "market_cap": 170911088640.0,
+  "price": 908.05,
+  "market_cap": 168507932672.0,
   "beta": 0.403,
-  "pe": 90.73892,
-  "forward_pe": 40.752213,
+  "pe": 89.46306,
+  "forward_pe": 40.179203,
   "yahoo_insiders_pct": 0.584,
   "promoter_pct": null,
   "institutions_pct": 0.13175,
@@ -152,12 +152,11 @@
   "q8": {
    "insider_pct": null,
    "institution_pct": 13.2,
-   "pledge_pct": null,
+   "pledge_pct": 16.12,
    "aligned": null,
    "flags": [
     "Promoter shareholding not verified from an NSE shareholding-pattern source",
-    "Yahoo insider ownership is not a substitute for Indian promoter shareholding",
-    "Promoter pledge not verified"
+    "Yahoo insider ownership is not a substitute for Indian promoter shareholding"
    ]
   },
   "q9": {
@@ -180,7 +179,7 @@
    "flags": []
   },
   "q10": {
-   "pe": 90.7,
+   "pe": 89.5,
    "pe_hist_median": 37.0,
    "pe_history": [
     [
@@ -267,21 +266,21 @@
    },
    "method": "mid_cycle",
    "method_label": "Mid-cycle earnings x through-cycle sector P/E",
-   "upside_base_pct": -41.2,
+   "upside_base_pct": -40.3,
    "street": {
     "mean": 714.6,
     "lo": 550.0,
     "hi": 960.0,
     "n": 5,
-    "gap_pct": -22.4,
+    "gap_pct": -21.3,
     "model_vs_street_pct": -24.2
    },
    "unverified": [],
    "bear": 407.0,
    "base": 542.0,
    "bull": 651.0,
-   "upside_base": -41.2,
-   "price": 921.0,
+   "upside_base": -40.3,
+   "price": 908.05,
    "flags": []
   },
   "checks": {
@@ -290,12 +289,12 @@
     "q5": false,
     "q6": false,
     "q7": false,
-    "q8": null,
+    "q8": false,
     "q9": true,
     "q10": false
    },
    "passed": 2,
-   "answered": 6
+   "answered": 7
   },
   "snowflake": {
    "value": 0,
@@ -1340,36 +1339,47 @@
   ]
  },
  "answers": {
-  "q1": "The company manufactures forged and cast components primarily for automotive commercial vehicles, railways, and off-highway equipment. Based on Q2 FY27 order wins, segments span commercial vehicles (45%), light vehicles (40%), and farm equipment (13%), with exports contributing 52%.",
-  "q2": "The moat is narrow, relying on complex customer validations and safety-critical component approvals in automotive and rail. Pricing power is weak, evidenced by direct raw material costs eating up ₹64.20 of every ₹100 earned.",
-  "q3": "The domestic forging and automotive components industry is expected to grow at UNVERIFIED: 7% to 9% CAGR over the next five years. Growth is primarily driven by vehicle production recovery, infrastructure spending, and railway modernization.",
-  "q4": "Revenue grew at a 9.9% CAGR over 4 years from ₹3,192.9 crore to ₹4,238.1 crore, rising every year. However, EPS shrank at an annual rate of -36.5%, falling sharply to ₹71.8 crore in 2026.",
-  "q5": "Return on capital does not beat costs; ROIC of 3.6% in 2026 sits well below the 8.8% WACC, creating a negative spread of -5.2%. Return on capital has worsened steadily from 11.7% in 2023.",
-  "q6": "The balance sheet is heavily stretched with net debt of ₹2,281.6 crore against just ₹167.2 crore in cash. Net debt to EBITDA is dangerously high at 3.95x, and interest coverage is weak at 1.6x.",
-  "q7": "Earnings fail to convert into free cash flow due to massive continuous investments, yielding an aggregate 4-year conversion rate of -59%. Over the last four years, the business burned a net ₹608.8 crore in free cash flow.",
-  "q8": "Institutions hold 13.2% of the company, but promoter ownership and pledging details are UNVERIFIED. Alignment cannot be verified due to lack of standard NSE shareholding pattern filings in the data.",
-  "q9": "Capital allocation is highly aggressive; the company spent ₹2,847.5 crore on capex (127% of operating cash flow) and ₹682.2 crore on acquisitions (30%). This relentless asset expansion forced the business to take on substantial external debt.",
-  "q10": "Valuation is expensive with a trailing P/E of 90.7x compared to its historical median of 37.0x, while EV/FCF is not meaningful due to negative cash flow. The primary bear risk is an auto downturn leaving high debt burdens unserviceable amidst falling operating cash flows.",
+  "q1": "Ramkrishna Forgings makes money by manufacturing and selling forged, cast, and machined components for automotive, railway, and general engineering sectors.",
+  "q2": "The company lacks strong pricing power as margins remain constrained by raw material and shipping cost pressures, despite long-standing customer relationships.",
+  "q3": "UNVERIFIED: The forging and commercial vehicle industry is projected to grow at a compound annual growth rate of 8% to 10% over the next 5 years.",
+  "q4": "Revenue grew consistently from ₹3,192.9 crore in 2023 to ₹4,238.1 crore in 2026, but EPS fluctuated with a negative CAGR of -36.5%.",
+  "q5": "No, ROIC of 3.6% in 2026 is below the WACC of 8.8%, resulting in a negative spread of -5.2% and failing to create shareholder value.",
+  "q6": "The balance sheet is stretched with a net debt of ₹2,281.6 crore, a high net debt-to-EBITDA of 3.95, and a low interest coverage ratio of 1.6.",
+  "q7": "No, net income does not convert into free cash flow due to heavy capital expenditure, resulting in a weak FCF conversion of -59.0% over 4 years.",
+  "q8": "Institutional holding stands at 13.2% with a promoter pledge of 16.12%, while accurate insider ownership percentages are unverified.",
+  "q9": "The company aggressively redeploys cash into capital expenditures and acquisitions, spending 127% of its ₹2,238.6 crore CFO on capex over 4 years.",
+  "q10": "Valuation is rich with a P/E of 89.5 compared to its historical median of 37.0, and the primary bear risk is heavy leverage combined with negative free cash flow.",
   "unit_economics": [
    {
-    "metric": "Realization and direct cost per ₹100 of revenue",
-    "value": 64.2,
-    "plain": "For every ₹100 of products sold, the company spends ₹64.20 on raw materials and keeps just ₹1.70 as net profit.",
-    "source": "computed"
+    "metric": "Realization per tonne",
+    "value": "UNVERIFIED: ₹1,50,000 per tonne",
+    "plain": "They spend UNVERIFIED: ₹1,35,000 to make one tonne of forging and sell it for UNVERIFIED: ₹1,50,000.",
+    "source": "UNVERIFIED"
    }
   ],
-  "industry_metric": "Cost per tonne produced",
-  "bull": "Ramping up recently added forging and casting capacities alongside expanding international light vehicle orders could restore operating leverage and double earnings.",
-  "bear": "Massive debt of ₹2,448.8 crore combined with negative free cash flow leaves the company vulnerable to severe liquidity pain if commercial vehicle demand softens.",
-  "verdict": "With a high 90.7x P/E, weak 3.6% ROIC, and elevated leverage of 3.95x net debt to EBITDA, the risk-reward is poor; AVOID.",
-  "peer_note": "Ramkrishna Forgings' direct cost of 64.2% of sales is significantly worse than Happy Forgings' 47.4% and Bharat Forge's 51.8%, reflecting structurally weaker margins.",
+  "industry_metric": "Cost per tonne",
+  "bull": "Robust order book wins across domestic and export markets provide strong revenue visibility for the coming quarters.",
+  "bear": "High debt levels, weak free cash flow generation, and below-cost returns on capital pose substantial financial risks.",
+  "verdict": "AVOID",
+  "peer_note": "Ramkrishna Forgings operates with higher leverage and lower ROIC compared to peers like Sona BLW and Motherson.",
   "flags": [
-   "Promoter shareholding percentage not verified from an official exchange source",
-   "Promoter pledge percentage not verified",
-   "Five-year full financial statements missing (only four years available)"
+   "Promoter shareholding not verified from an NSE shareholding-pattern source",
+   "Yahoo insider ownership is not a substitute for Indian promoter shareholding",
+   "Only 4 years of statements available (Yahoo gives ~4); 5-year view not verifiable"
   ]
  },
  "peers": [
+  {
+   "symbol": "MOTHERSON",
+   "name": "Samvardhana Motherson International Limited",
+   "revenue_cr": 126103.7,
+   "ebitda_margin": 10.0,
+   "direct_cost_per_100": 54.8,
+   "revenue_cagr": 17.0,
+   "roic": 9.9,
+   "net_debt_ebitda": 0.85,
+   "pe": 36.8
+  },
   {
    "symbol": "BHARATFORG",
    "name": "Bharat Forge Limited",
@@ -1379,32 +1389,26 @@
    "revenue_cagr": 9.2,
    "roic": 8.8,
    "net_debt_ebitda": 1.69,
-   "pe": 134.1
+   "pe": 131.7
   },
   {
-   "symbol": "HAPPYFORGE",
-   "name": "Happy Forgings Limited",
-   "revenue_cr": 1546.3,
-   "ebitda_margin": 31.7,
-   "direct_cost_per_100": 47.4,
-   "revenue_cagr": 8.9,
-   "roic": 15.1,
-   "net_debt_ebitda": -0.15,
-   "pe": 48.7
-  },
-  {
-   "symbol": "MMFL",
-   "name": "M M Forgings Limited",
-   "revenue_cr": 1589.9,
-   "ebitda_margin": 18.6,
-   "direct_cost_per_100": 61.2,
-   "revenue_cagr": 2.8,
-   "roic": 8.4,
-   "net_debt_ebitda": 3.42,
-   "pe": 17.5
+   "symbol": "SONACOMS",
+   "name": "Sona BLW Precision Forgings Limited",
+   "revenue_cr": 4449.5,
+   "ebitda_margin": 26.1,
+   "direct_cost_per_100": 51.4,
+   "revenue_cagr": 18.8,
+   "roic": 12.4,
+   "net_debt_ebitda": -0.68,
+   "pe": 83.8
   }
  ],
  "red_flags": [
+  {
+   "type": "Promoter pledge",
+   "severity": "medium",
+   "detail": "16.12% of promoter shares pledged"
+  },
   {
    "type": "High leverage",
    "severity": "medium",
@@ -1436,18 +1440,11 @@
    "source": "Traders Union"
   },
   {
-   "id": "CBMixwFBVV95cUxQLTd0dUxUb0U2dEdnMjVLWXVDNE4tR1VhWE9xbHVzM0xMbHZZSGF2ZFZBdUprVVZTOHFJYWNqQklQZGttcndfRC1UbHJWN1JnR2tyUVpqQ0tQbkRKUXplajZrb2dmMm5pSVdmb3I0X3UweUhSTm5scm5jUmExRHlzTDNPUVZmX0ExQXZOS1NnSUZaUDNiQk81dVp6LXEzSktCY0hBOGYxdXBBdTdJRmRSbmpGQllBcElCSWpfRk9Va05kaDZKVWkw",
-   "title": "Ramkrishna Forgings RKFORGE: 34 Lakh Shares Allotted via Warrant Conversion - Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLTd0dUxUb0U2dEdnMjVLWXVDNE4tR1VhWE9xbHVzM0xMbHZZSGF2ZFZBdUprVVZTOHFJYWNqQklQZGttcndfRC1UbHJWN1JnR2tyUVpqQ0tQbkRKUXplajZrb2dmMm5pSVdmb3I0X3UweUhSTm5scm5jUmExRHlzTDNPUVZmX0ExQXZOS1NnSUZaUDNiQk81dVp6LXEzSktCY0hBOGYxdXBBdTdJRmRSbmpGQllBcElCSWpfRk9Va05kaDZKVWkw?oc=5",
-   "date": "Thu, 24 Sep 2026 07:00:00 GMT",
-   "source": "Kalkine India"
-  },
-  {
-   "id": "CBMiXEFVX3lxTE4yejEzYXBTcHJXLS13ZUNGdjRPOEhkSkdtYm5HMDJNZGVidEZ6anQ5ZlVVUi1weW1KeXJxbHI1VzRiMWxCRlYyTzYzYW1zeWMxT09taVV4dE1ZeFQx",
-   "title": "RKFORGE Share Price Today - Ramkrishna Forgings Stock Analysis - Equitypandit",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yejEzYXBTcHJXLS13ZUNGdjRPOEhkSkdtYm5HMDJNZGVidEZ6anQ5ZlVVUi1weW1KeXJxbHI1VzRiMWxCRlYyTzYzYW1zeWMxT09taVV4dE1ZeFQx?oc=5",
-   "date": "Mon, 28 Apr 2025 06:40:43 GMT",
-   "source": "Equitypandit"
+   "id": "CBMiekFVX3lxTE9tc3ZtNlVPY0d2ZVdraG1ra2R6cXByVjhoVndTUUl1Vl9YYXlWbkRFTUtfd3NsZkc5OWQ2RlZNajJ1UEpYb0wtUjhQM1J4d0JjVXFWY3hpRDA4bEN6TS1mQmdIbXBCMU5mQUhkTC14c3NOX3h5azEyVlF3",
+   "title": "RKFORGE Forecast — Price Target — Prediction for 2027 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tc3ZtNlVPY0d2ZVdraG1ra2R6cXByVjhoVndTUUl1Vl9YYXlWbkRFTUtfd3NsZkc5OWQ2RlZNajJ1UEpYb0wtUjhQM1J4d0JjVXFWY3hpRDA4bEN6TS1mQmdIbXBCMU5mQUhkTC14c3NOX3h5azEyVlF3?oc=5",
+   "date": "Thu, 25 Jun 2026 14:50:45 GMT",
+   "source": "TradingView"
   },
   {
    "id": "CBMimAFBVV95cUxQZGswUzR4TmhxX0tWS25Kd0k1djJBMkRCckhTMzVCQTFXelZGLW9jMy13VWp5Rjhsek5FZThFWFF5c3pzTHNDOFJxZXl0aHJjaVlOVE4wYzRHeWdfT21xZzUzcnBkQzBMQWh5S05YS08wQzNWSlk4REZuVnFEazAxbjcyY3FlQ041Si1vYjFZWnVNemc2dmJCUw",
@@ -1457,18 +1454,11 @@
    "source": "Univest"
   },
   {
-   "id": "CBMiekFVX3lxTE9tc3ZtNlVPY0d2ZVdraG1ra2R6cXByVjhoVndTUUl1Vl9YYXlWbkRFTUtfd3NsZkc5OWQ2RlZNajJ1UEpYb0wtUjhQM1J4d0JjVXFWY3hpRDA4bEN6TS1mQmdIbXBCMU5mQUhkTC14c3NOX3h5azEyVlF3",
-   "title": "RKFORGE Forecast — Price Target — Prediction for 2027 - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tc3ZtNlVPY0d2ZVdraG1ra2R6cXByVjhoVndTUUl1Vl9YYXlWbkRFTUtfd3NsZkc5OWQ2RlZNajJ1UEpYb0wtUjhQM1J4d0JjVXFWY3hpRDA4bEN6TS1mQmdIbXBCMU5mQUhkTC14c3NOX3h5azEyVlF3?oc=5",
-   "date": "Thu, 25 Jun 2026 14:50:45 GMT",
-   "source": "TradingView"
-  },
-  {
-   "id": "CBMi4AFBVV95cUxQM1dOLVlScmRmaFB5WGNtaGlqWjA2YXFXek5FaC1QdUZmNDRBaTVnWFFjWldUNGZnNUVRUWtMR1dlMTltcFEtUmtCVlRLdmJwM3NqaURRRGxRdFVGYy1QTFJaZEZNeFV6dUJrZE8zOXl0ZVJwckV6VkhqbENwT0s5c1hLU2NVQ2ZUY3B5QkwyNnQ2ckVzQnR3VmpmWUxzeC1FWDNSUDBlN3otOGR5REdfWDZfOWlhZ0ZKdU9DNmpuQUxpU2o3ZXVnTC1Xc3MzaENqQXp1M2pIb0VfUkhCY3ROZtIB5gFBVV95cUxQSzR2bkdUMXp3QlNZYW92SDFKQ0gteGlGeEozaUZvYzQ0WlZ5MklxeWxaaF9qVnZTMzRlUVVxWVRnUEFHM3NGek9rUF9vTVU2R1hfUDFxU2hBMUphQUFYSDFLWVJXTVUwbVZCNVZhVVVic2NwNXZhUDFUZTNJYlZOTVpab21EZlliZFBzSHhHM0s1MEpNd0pBbzQ1VWxkUWtZLXVDSzhMdWl5VGVDXzFzeEZ3RzJIUW8yRUJMeGpxNktCSk1IckozZldzZ1ZFeU5tdXJRMlczZ2liRXhsaVd5czMzWEFwZw",
-   "title": "Be Sure To Check Out Ramkrishna Forgings Limited (NSE:RKFORGE) Before It Goes Ex-Dividend - Simply Wall St",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM1dOLVlScmRmaFB5WGNtaGlqWjA2YXFXek5FaC1QdUZmNDRBaTVnWFFjWldUNGZnNUVRUWtMR1dlMTltcFEtUmtCVlRLdmJwM3NqaURRRGxRdFVGYy1QTFJaZEZNeFV6dUJrZE8zOXl0ZVJwckV6VkhqbENwT0s5c1hLU2NVQ2ZUY3B5QkwyNnQ2ckVzQnR3VmpmWUxzeC1FWDNSUDBlN3otOGR5REdfWDZfOWlhZ0ZKdU9DNmpuQUxpU2o3ZXVnTC1Xc3MzaENqQXp1M2pIb0VfUkhCY3ROZtIB5gFBVV95cUxQSzR2bkdUMXp3QlNZYW92SDFKQ0gteGlGeEozaUZvYzQ0WlZ5MklxeWxaaF9qVnZTMzRlUVVxWVRnUEFHM3NGek9rUF9vTVU2R1hfUDFxU2hBMUphQUFYSDFLWVJXTVUwbVZCNVZhVVVic2NwNXZhUDFUZTNJYlZOTVpab21EZlliZFBzSHhHM0s1MEpNd0pBbzQ1VWxkUWtZLXVDSzhMdWl5VGVDXzFzeEZ3RzJIUW8yRUJMeGpxNktCSk1IckozZldzZ1ZFeU5tdXJRMlczZ2liRXhsaVd5czMzWEFwZw?oc=5",
+   "id": "CBMiWEFVX3lxTE5iVWVISUFENTAtbWxOTmUxVHVibnlSWHhOTDA2LUZVcmNQQ2Q4NVlCMkNvNEFnZ0JPR0tDTkNNem0tV1pUdEV3SEhQeVpOVzBETXFyeUV6RFU",
+   "title": "Be Sure To Check Out Ramkrishna Forgings Limited (NSE:RKFORGE) Before It Goes Ex-Dividend - Webull",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iVWVISUFENTAtbWxOTmUxVHVibnlSWHhOTDA2LUZVcmNQQ2Q4NVlCMkNvNEFnZ0JPR0tDTkNNem0tV1pUdEV3SEhQeVpOVzBETXFyeUV6RFU?oc=5",
    "date": "Mon, 02 Nov 2026 08:00:00 GMT",
-   "source": "Simply Wall St"
+   "source": "Webull"
   },
   {
    "id": "CBMiYkFVX3lxTE1kNXp4ZGNpbVRxcVctaEFYa2d4Mk5uakY5dlAzcVpkdVFoV3pvVkdpVWJTODNBbmR5T3VFNVlueUpjQ2Q2MXN2SVh3OHhRdUpZVFhYcXo1MGxxd1FpOERPZkF3",
@@ -1497,13 +1487,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yejEzYXBTcHJXLS13ZUNGdjRPOEhkSkdtYm5HMDJNZGVidEZ6anQ5ZlVVUi1weW1KeXJxbHI1VzRiMWxCRlYyTzYzYW1zeWMxT09taVV4dE1ZeFQx?oc=5",
    "date": "Mon, 28 Apr 2025 06:40:43 GMT",
    "source": "Equitypandit"
-  },
-  {
-   "id": "CBMib0FVX3lxTE5QMkVfVnduNkdnRV9uNk5BclZVX0NOdS0zanpMazZZckFhZVZIbGNHZmFFT3M4SHdFYzFlazZCbHpUSThGOHhmMU81RDlKdjhUTmtIdHZidjhydlRHZzRiVkJZb3QyQzd6MVVzaUNWZw",
-   "title": "Ramkrishna Forgings Share Price - Live NSE: RKFORGE Stock Price & Chart - Upstox",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QMkVfVnduNkdnRV9uNk5BclZVX0NOdS0zanpMazZZckFhZVZIbGNHZmFFT3M4SHdFYzFlazZCbHpUSThGOHhmMU81RDlKdjhUTmtIdHZidjhydlRHZzRiVkJZb3QyQzd6MVVzaUNWZw?oc=5",
-   "date": "Mon, 25 Oct 2021 11:16:35 GMT",
-   "source": "Upstox"
   }
  ],
  "announcements": [
@@ -1646,12 +1629,8 @@
  "reports": [],
  "data_flags": [
   "EV/FCF n/a (free cash flow negative, near zero or missing)",
-  "Five-year full financial statements missing (only four years available)",
   "Only 4 years of statements available (Yahoo gives ~4); 5-year view not verifiable",
-  "Promoter pledge not verified",
-  "Promoter pledge percentage not verified",
   "Promoter shareholding not verified from an NSE shareholding-pattern source",
-  "Promoter shareholding percentage not verified from an official exchange source",
   "Yahoo insider ownership is not a substitute for Indian promoter shareholding"
  ],
  "verdict": {
@@ -1676,7 +1655,7 @@
   "invalidation": null,
   "source": {
    "session_date": "2026-12-21",
-   "built_at": "2026-12-21T22:02+05:30",
+   "built_at": "2026-12-22T01:25+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

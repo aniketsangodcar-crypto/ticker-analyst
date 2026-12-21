@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:57+05:30",
+ "updated": "2026-12-22T03:26+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
@@ -25,18 +25,18 @@
    ],
    "verdict_plan": null,
    "verdict_source": null,
-   "ai_view": "Rapid top-line expansion and solid technology are overshadowed by extreme tender concentration and a steep 106.6 P/E valuation, warranting an AVOID.",
+   "ai_view": "HOLD-WATCH",
    "checks": {
     "passed": 4,
     "answered": 5
    },
    "valuation_method": "P/E band vs history/sector, adjusted for growth",
-   "pe": 106.6,
+   "pe": 105.9,
    "fair_value": null,
    "upside": null,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-22T00:55+05:30"
+   "updated": "2026-12-22T03:20+05:30"
   },
   {
    "symbol": "AEQUS",
@@ -63,21 +63,21 @@
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-21",
-    "built_at": "2026-12-21T22:02+05:30",
+    "built_at": "2026-12-22T01:25+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Unprofitable operations and heavy ongoing cash bleed outweigh the attractive aerospace order book. AVOID.",
+   "ai_view": "Numbers only — AI call failed this run.",
    "checks": {
     "passed": 1,
-    "answered": 4
+    "answered": 5
    },
    "valuation_method": "P/E band vs history/sector, adjusted for growth",
    "pe": null,
    "fair_value": null,
    "upside": null,
-   "red_flags": 1,
+   "red_flags": 2,
    "results": null,
-   "updated": "2026-12-22T00:55+05:30"
+   "updated": "2026-12-22T03:22+05:30"
   },
   {
    "symbol": "MOTILALOFS",
@@ -115,21 +115,21 @@
    },
    "verdict_source": {
     "session_date": "2026-12-21",
-    "built_at": "2026-12-21T22:02+05:30",
+    "built_at": "2026-12-22T01:25+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Trading at a high 29.9x earnings with negative operational cash flow and a model fair value of ₹820, this cyclical broker requires patience. HOLD-WATCH",
+   "ai_view": "Elevated debt and negative free cash flow despite record profits demand caution. AVOID-WATCH",
    "checks": {
-    "passed": 2,
-    "answered": 3
+    "passed": 3,
+    "answered": 4
    },
    "valuation_method": "P/E vs history on through-cycle earnings, adjusted for AUM/revenue growth",
-   "pe": 29.9,
+   "pe": 29.7,
    "fair_value": 820.0,
-   "upside": -37.7,
+   "upside": -37.4,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-22T00:55+05:30"
+   "updated": "2026-12-22T03:23+05:30"
   },
   {
    "symbol": "HDFCBANK",
@@ -156,21 +156,21 @@
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-21",
-    "built_at": "2026-12-21T22:02+05:30",
+    "built_at": "2026-12-22T01:25+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Valuation aligns with history but leaves little margin of safety while post-merger profitability remains depressed; HOLD-WATCH.",
+   "ai_view": "HOLD-WATCH",
    "checks": {
-    "passed": 3,
-    "answered": 3
+    "passed": 4,
+    "answered": 4
    },
    "valuation_method": "P/B justified by ROE and credit cost (residual income)",
-   "pe": 19.2,
+   "pe": 19.0,
    "fair_value": 380.0,
-   "upside": -56.6,
+   "upside": -56.2,
    "red_flags": 0,
    "results": "2027-01-16",
-   "updated": "2026-12-22T00:56+05:30"
+   "updated": "2026-12-22T03:24+05:30"
   },
   {
    "symbol": "RBA",
@@ -197,21 +197,21 @@
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-21",
-    "built_at": "2026-12-21T22:02+05:30",
+    "built_at": "2026-12-22T01:25+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Given heavy indebtedness, negative returns on capital, and ongoing losses, this stock is an AVOID.",
+   "ai_view": "The heavy debt load and lack of profitability make this an AVOID.",
    "checks": {
     "passed": 1,
-    "answered": 4
+    "answered": 5
    },
    "valuation_method": "Free-cash-flow DCF (growth capped, faded)",
    "pe": null,
    "fair_value": null,
    "upside": null,
-   "red_flags": 2,
+   "red_flags": 3,
    "results": null,
-   "updated": "2026-12-22T00:56+05:30"
+   "updated": "2026-12-22T03:25+05:30"
   },
   {
    "symbol": "RKFORGE",
@@ -238,21 +238,21 @@
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-21",
-    "built_at": "2026-12-21T22:02+05:30",
+    "built_at": "2026-12-22T01:25+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "With a high 90.7x P/E, weak 3.6% ROIC, and elevated leverage of 3.95x net debt to EBITDA, the risk-reward is poor; AVOID.",
+   "ai_view": "AVOID",
    "checks": {
     "passed": 2,
-    "answered": 6
+    "answered": 7
    },
    "valuation_method": "Mid-cycle earnings x through-cycle sector P/E",
-   "pe": 90.7,
+   "pe": 89.5,
    "fair_value": 542.0,
-   "upside": -41.2,
-   "red_flags": 3,
+   "upside": -40.3,
+   "red_flags": 4,
    "results": null,
-   "updated": "2026-12-22T00:57+05:30"
+   "updated": "2026-12-22T03:26+05:30"
   }
  ]
 }

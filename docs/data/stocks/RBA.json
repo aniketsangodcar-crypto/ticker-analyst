@@ -1,6 +1,6 @@
 {
  "symbol": "RBA",
- "updated": "2026-12-21T19:19+05:30",
+ "updated": "2026-12-21T23:00+05:30",
  "added": "2026-12-14",
  "info": {
   "name": "Restaurant Brands Asia Limited",
@@ -1399,6 +1399,20 @@
  },
  "news": [
   {
+   "id": "CBMirAFBVV95cUxPMmRoVlcySG5uTVhXVFpNbGlSMXBlVE45M2xkY1FSNEFGMnNxVTNHRDVMZzdCMktaemg5SUFXWmNGTGZYSjlVb0ZGblZIYksyeGJjRFFzY2tZYXhCM0FCVDhBNkRNTzdmRF84ajVscmdDTkdBZnBCUFhXcW55OGNSdDdLcUdvWEp2ZVh6bnF5OHAxcENzdDVyZy10S2lEQ29oNnhrZEIwbk1LWHU3",
+   "title": "RB Global (RBA) director O'Day received 8 units - Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMmRoVlcySG5uTVhXVFpNbGlSMXBlVE45M2xkY1FSNEFGMnNxVTNHRDVMZzdCMktaemg5SUFXWmNGTGZYSjlVb0ZGblZIYksyeGJjRFFzY2tZYXhCM0FCVDhBNkRNTzdmRF84ajVscmdDTkdBZnBCUFhXcW55OGNSdDdLcUdvWEp2ZVh6bnF5OHAxcENzdDVyZy10S2lEQ29oNnhrZEIwbk1LWHU3?oc=5",
+   "date": "Mon, 21 Dec 2026 15:49:24 GMT",
+   "source": "Quantisnow"
+  },
+  {
+   "id": "CBMiqgFBVV95cUxNSFpBNllDRWhNNGlBUTBNSWd5ZHFXMjVoQV82UUtDbGhlTTlpVDlPQTNYRmZiR2VDN0phZXcwdk9BSlozMjJ5SkRRLUM0bWN5SlpNWkJLYjdaTWtJSUJpOWw3WTNXcDlFUW16SWxYT05QWk4wZXJET0RkTUxUWE5sQWhLVzVzZW1FUEZFU3dlN0dBeHlCeFU3V1JBSGYtR0Z1ZWFET2diaXNXUQ",
+   "title": "RB Global Chief Digital & Strat. Officer Dutt Acquires Rights - StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFpBNllDRWhNNGlBUTBNSWd5ZHFXMjVoQV82UUtDbGhlTTlpVDlPQTNYRmZiR2VDN0phZXcwdk9BSlozMjJ5SkRRLUM0bWN5SlpNWkJLYjdaTWtJSUJpOWw3WTNXcDlFUW16SWxYT05QWk4wZXJET0RkTUxUWE5sQWhLVzVzZW1FUEZFU3dlN0dBeHlCeFU3V1JBSGYtR0Z1ZWFET2diaXNXUQ?oc=5",
+   "date": "Mon, 21 Dec 2026 14:27:50 GMT",
+   "source": "StockTitan"
+  },
+  {
    "id": "CBMiugFBVV95cUxOeUtMSVgycXItVldCek5hNktGbS1MOXBrRzZzb2syNG5JU3VHT1ZqandWdkNFLThRZW41WHdNcHRUUkVWNmZEaTJ0LXZaZmI5dm5IUEg1UUFLUVIyTTZrRk9Eb3lDZUxROTRpUDlrTERoa2pEaTFIdFhwQjk3RzZCT1FUdjRPMVNjZjRJS3dscUJkZXYzcV80b280OVo3NldQZTR4cXpCdnhkRXpPZExFRTJLU2lCSGZMNmc",
    "title": "Australia shares gain ahead of RBA rate decision - TradingView",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeUtMSVgycXItVldCek5hNktGbS1MOXBrRzZzb2syNG5JU3VHT1ZqandWdkNFLThRZW41WHdNcHRUUkVWNmZEaTJ0LXZaZmI5dm5IUEg1UUFLUVIyTTZrRk9Eb3lDZUxROTRpUDlrTERoa2pEaTFIdFhwQjk3RzZCT1FUdjRPMVNjZjRJS3dscUJkZXYzcV80b280OVo3NldQZTR4cXpCdnhkRXpPZExFRTJLU2lCSGZMNmc?oc=5",
@@ -1638,7 +1652,7 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 91.6,
+  "price": 91.92,
   "dots": [
    -2,
    -1,
@@ -1647,7 +1661,7 @@
    2
   ],
   "positive": 2,
-  "reason": "Gate ✗ · RSI 52 · Wave unclear · Value -82%",
+  "reason": "Gate ✗ · RSI 48 · Wave unclear · Value -83%",
   "caps": [
    "quality veto: fails gate: ROE -13% < 15%; D/E 1.2x too high"
   ],
@@ -1657,8 +1671,8 @@
   "wave": null,
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-18",
-   "built_at": "2026-12-21T15:19+05:30",
+   "session_date": "2026-12-21",
+   "built_at": "2026-12-21T22:02+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

@@ -1,6 +1,6 @@
 {
  "symbol": "MOTILALOFS",
- "updated": "2026-12-21T19:17+05:30",
+ "updated": "2026-12-21T22:59+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Motilal Oswal Financial Services Limited",
@@ -1426,6 +1426,13 @@
  },
  "news": [
   {
+   "id": "CBMimAFBVV95cUxPZXJkOTZGdnN0TWk0bGNFSTc0RWlDOEJGcVJTUGt4RjZ2NzYtWlktUUZYU2xfaEVHSDNzZkk2OVIyT2ZLd1BvR3NhSUQ1eHozc05qeXFEczVqZldseUxBSmpWMjhkV3hCalhDbzVQVlN2dDliV0JzSVFyRWlzUFpnQi1lZldJRVRuVXZySDBnQ0toekYtVk52eQ",
+   "title": "Motilal Oswal Financial Services Share Price Rises Today - Univest",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZXJkOTZGdnN0TWk0bGNFSTc0RWlDOEJGcVJTUGt4RjZ2NzYtWlktUUZYU2xfaEVHSDNzZkk2OVIyT2ZLd1BvR3NhSUQ1eHozc05qeXFEczVqZldseUxBSmpWMjhkV3hCalhDbzVQVlN2dDliV0JzSVFyRWlzUFpnQi1lZldJRVRuVXZySDBnQ0toekYtVk52eQ?oc=5",
+   "date": "Thu, 17 Dec 2026 08:00:00 GMT",
+   "source": "Univest"
+  },
+  {
    "id": "CBMigwFBVV95cUxPaTlJNGFBVE1jLW1BZGpUNVFJNVJxV3I5RnRyNEFCenp5NVhJaDZCbC04T04zd2I0Zm81U0tUd01HS1dnR0xWTEFTY2M5UlV3MmN5Y2VwQnBwbTU3TVE2ZXdncHN1OGNlWUhyeTJHMENCUFBrRG1FZHRPT2FFRU9VOXdWYw",
    "title": "Motilal Oswal Financial Services Limited Stock Price Prediction: Today, Tomorrow, Next Week (MOTILALOFS/INR) - Traders Union",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaTlJNGFBVE1jLW1BZGpUNVFJNVJxV3I5RnRyNEFCenp5NVhJaDZCbC04T04zd2I0Zm81U0tUd01HS1dnR0xWTEFTY2M5UlV3MmN5Y2VwQnBwbTU3TVE2ZXdncHN1OGNlWUhyeTJHMENCUFBrRG1FZHRPT2FFRU9VOXdWYw?oc=5",
@@ -1667,7 +1674,7 @@
  ],
  "verdict": {
   "verdict": "BUY",
-  "price": 1309.4,
+  "price": 1309.0,
   "dots": [
    1,
    -1,
@@ -1676,18 +1683,18 @@
    1
   ],
   "positive": 4,
-  "reason": "Gate ✓ · RSI 67 · Wave wave 1/5 · Value -51%",
+  "reason": "Gate ✓ · RSI 65 · Wave wave 1/5 · Value -51%",
   "caps": [],
   "plan": {
-   "entry": 1309.4,
+   "entry": 1309.0,
    "entry_type": "buy at the next open (limit 1% above close)",
-   "stop": 1223.83,
-   "target1": 1480.54,
-   "target2": 1566.11,
+   "stop": 1223.43,
+   "target1": 1480.14,
+   "target2": 1565.71,
    "target2_basis": "3R",
    "risk_pct": 6.5,
    "size_hint_qty": 57,
-   "size_hint_value": 74636,
+   "size_hint_value": 74613,
    "size_basis": "1% of Rs 500,000 at risk, max 15% per stock",
    "invalidation": 886.75,
    "invalidation_basis": "wave count"
@@ -1697,8 +1704,8 @@
   "wave": "up wave 1 of 5 (new impulse)",
   "invalidation": 886.75,
   "source": {
-   "session_date": "2026-12-18",
-   "built_at": "2026-12-21T15:19+05:30",
+   "session_date": "2026-12-21",
+   "built_at": "2026-12-21T22:02+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

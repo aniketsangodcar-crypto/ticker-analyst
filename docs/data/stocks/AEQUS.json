@@ -1,6 +1,6 @@
 {
  "symbol": "AEQUS",
- "updated": "2026-12-21T19:17+05:30",
+ "updated": "2026-12-21T22:58+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
@@ -1636,7 +1636,7 @@
  ],
  "verdict": {
   "verdict": "INSUFFICIENT DATA",
-  "price": 237.95,
+  "price": 237.97,
   "dots": [
    0,
    0,
@@ -1645,7 +1645,7 @@
    0
   ],
   "positive": 2,
-  "reason": "Gate ? · RSI 50 · Wave wave 3/5",
+  "reason": "Gate ? · RSI 56 · Wave wave 3/5",
   "caps": [
    "fundamentals insufficient: insufficient data: ROE, growth, market cap unavailable"
   ],
@@ -1655,8 +1655,8 @@
   "wave": "up wave 3 of 5 (early, below the wave-1 top)",
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-18",
-   "built_at": "2026-12-21T15:19+05:30",
+   "session_date": "2026-12-21",
+   "built_at": "2026-12-21T22:02+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

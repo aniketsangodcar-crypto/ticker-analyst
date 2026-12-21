@@ -1,6 +1,6 @@
 {
  "symbol": "RKFORGE",
- "updated": "2026-12-21T23:00+05:30",
+ "updated": "2026-12-22T00:57+05:30",
  "added": "2026-12-16",
  "info": {
   "name": "Ramkrishna Forgings Limited",
@@ -306,18 +306,18 @@
   }
  },
  "technicals": {
-  "close": 908.05,
-  "rsi14": 71.1,
-  "macd": 45.82,
+  "close": NaN,
+  "rsi14": 77.0,
+  "macd": 45.81,
   "macd_signal": 38.23,
-  "macd_histogram": 7.59,
+  "macd_histogram": 7.58,
   "atr": 29.34,
-  "dma50": 751.96,
-  "dma200": 646.36,
+  "dma50": NaN,
+  "dma200": NaN,
   "high_52w": 930.9,
-  "pct_from_52w_high": -2.5,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 0.73,
-  "trend": "up",
+  "trend": "sideways",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -330,14 +330,8 @@
     "bars_ago": 14
    }
   },
-  "breakout_zones": [
-   930.9
-  ],
-  "support_zones": [
-   751.96,
-   735.05,
-   713.35
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 6% < 15%)"
@@ -1341,7 +1335,7 @@
    },
    {
     "d": "2026-12-21",
-    "c": 908.05
+    "c": NaN
    }
   ]
  },
@@ -1434,6 +1428,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMif0FVX3lxTE4zajl5X3NReTlvaVNXamRLNnkzdlNYeEJmcW5LQ0VYTm1YeEVVa1BjMkFxNUxSZmUxRkNGTUJZVHJfMjJ1d3NLMzh0UjQxNTdueS0taGlqazRTcW9wVGZRdU8zdmRyRUYzd2FpV0d1ODlpLU5vMzhUQ3YwcEZnd0k",
+   "title": "Ramkrishna Forgings Limited Stock Price Prediction: Today, Tomorrow, Next Week (RKFORGE/INR) - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zajl5X3NReTlvaVNXamRLNnkzdlNYeEJmcW5LQ0VYTm1YeEVVa1BjMkFxNUxSZmUxRkNGTUJZVHJfMjJ1d3NLMzh0UjQxNTdueS0taGlqazRTcW9wVGZRdU8zdmRyRUYzd2FpV0d1ODlpLU5vMzhUQ3YwcEZnd0k?oc=5",
+   "date": "Mon, 21 Dec 2026 09:13:28 GMT",
+   "source": "Traders Union"
+  },
   {
    "id": "CBMixwFBVV95cUxQLTd0dUxUb0U2dEdnMjVLWXVDNE4tR1VhWE9xbHVzM0xMbHZZSGF2ZFZBdUprVVZTOHFJYWNqQklQZGttcndfRC1UbHJWN1JnR2tyUVpqQ0tQbkRKUXplajZrb2dmMm5pSVdmb3I0X3UweUhSTm5scm5jUmExRHlzTDNPUVZmX0ExQXZOS1NnSUZaUDNiQk81dVp6LXEzSktCY0hBOGYxdXBBdTdJRmRSbmpGQllBcElCSWpfRk9Va05kaDZKVWkw",
    "title": "Ramkrishna Forgings RKFORGE: 34 Lakh Shares Allotted via Warrant Conversion - Kalkine India",

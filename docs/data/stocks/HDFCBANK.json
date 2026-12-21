@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-21T22:59+05:30",
+ "updated": "2026-12-22T00:56+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -300,18 +300,18 @@
   }
  },
  "technicals": {
-  "close": 868.45,
-  "rsi14": 61.6,
-  "macd": 21.88,
-  "macd_signal": 25.88,
-  "macd_histogram": -4.01,
+  "close": NaN,
+  "rsi14": 66.3,
+  "macd": 23.59,
+  "macd_signal": 26.23,
+  "macd_histogram": -2.64,
   "atr": 15.89,
-  "dma50": 790.91,
-  "dma200": 773.31,
+  "dma50": NaN,
+  "dma200": NaN,
   "high_52w": 1006.4,
-  "pct_from_52w_high": -13.7,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 0.55,
-  "trend": "up",
+  "trend": "sideways",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -324,14 +324,8 @@
     "bars_ago": 38
    }
   },
-  "breakout_zones": [
-   994.0
-  ],
-  "support_zones": [
-   846.0,
-   790.91,
-   762.25
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 11% < 15%)"
@@ -1335,7 +1329,7 @@
    },
    {
     "d": "2026-12-21",
-    "c": 868.45
+    "c": NaN
    }
   ]
  },
@@ -1422,6 +1416,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMihgJBVV95cUxOeHc0aXRYOEt4UEV0VUxwWU0xeV9XMTkwWWZ3UWp0eVhJMHBla3prNktrSjdBaW9zaDZUY0ZydEIzcllxNUg3aVVROXZ3aXZ3cDdsTnYtU25ucXJNbU0zcVNtcnN1a2puVTRKdTUyNHFMQU82Nm9CeXlhVE9TdE1iQi1pQmJ6TTFZV2lGRHZtNjFNaEZBRmQxamRlRHNkNC1uNjlkSGFkQVRTV2k0UlJZdDg3WW5OTTdWQzRpdkY5OEZsNmlBZWJyVjRVR2NoSWRZckw2WDdsYS0yNmttMU40YmllM3huekNJVmNzSFN3Umk5X2UzMmMxVy14aUx3UjRjTkM3X0dB0gGLAkFVX3lxTE1BUmpvVGRUdG5NLWtWZFhtS2tOR3pXODRlekNpR1FFVTlRVmNxd1UxOUhaM0JJSVl2NGZ3WVkwckdSVDJfSVhoZnY1dlZTQnVNemNmOFdMUUpQdVE4Zm8zY1V4ZTE1clBBYlI5YW1fdFMxYUQ4MXdKUXEwa3RuRXFtaUlNRVJUVUpKeHJOb3dRbU1xSFhVRzhpRXU4UGM0OGxiejdfdGtIMXVFaDB3OVFSMG1mNl9WZWdyaEozaUhyT1dYTlAzQzY0RG8yMk9oLWJncXBkbU41RkJTRWtPTllyMFQwN3NnX0F0OTB0LXlUeFVsQUljWEVKUFJyX1hjU29MNHF2NC14N08yNA",
+   "title": "HDFC Bank share price gains 3% today: Here's why - Is the worst over after a 27% one-year fall? What experts say - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOeHc0aXRYOEt4UEV0VUxwWU0xeV9XMTkwWWZ3UWp0eVhJMHBla3prNktrSjdBaW9zaDZUY0ZydEIzcllxNUg3aVVROXZ3aXZ3cDdsTnYtU25ucXJNbU0zcVNtcnN1a2puVTRKdTUyNHFMQU82Nm9CeXlhVE9TdE1iQi1pQmJ6TTFZV2lGRHZtNjFNaEZBRmQxamRlRHNkNC1uNjlkSGFkQVRTV2k0UlJZdDg3WW5OTTdWQzRpdkY5OEZsNmlBZWJyVjRVR2NoSWRZckw2WDdsYS0yNmttMU40YmllM3huekNJVmNzSFN3Umk5X2UzMmMxVy14aUx3UjRjTkM3X0dB0gGLAkFVX3lxTE1BUmpvVGRUdG5NLWtWZFhtS2tOR3pXODRlekNpR1FFVTlRVmNxd1UxOUhaM0JJSVl2NGZ3WVkwckdSVDJfSVhoZnY1dlZTQnVNemNmOFdMUUpQdVE4Zm8zY1V4ZTE1clBBYlI5YW1fdFMxYUQ4MXdKUXEwa3RuRXFtaUlNRVJUVUpKeHJOb3dRbU1xSFhVRzhpRXU4UGM0OGxiejdfdGtIMXVFaDB3OVFSMG1mNl9WZWdyaEozaUhyT1dYTlAzQzY0RG8yMk9oLWJncXBkbU41RkJTRWtPTllyMFQwN3NnX0F0OTB0LXlUeFVsQUljWEVKUFJyX1hjU29MNHF2NC14N08yNA?oc=5",
+   "date": "Tue, 03 Nov 2026 08:00:00 GMT",
+   "source": "Livemint"
+  },
   {
    "id": "CBMi2wFBVV95cUxNVnNFc3JGNlRQZ1pXTUxwdnBIS3hqd2VrNjMwdDZ6OVhlM0VHZTl2d2RwUjJ6ZTdzYUNpZVBwUzVmS3ltMmQ1RmpYSEkxSU9sQUQwemx0VExsVzJ5LWloM214djZzU1p2dmxPYVFGRWZwOU5UOG5aNUxNNW1wRnMtUHhnX3lRdElFS1ZmcUdKdHBldC1YZ0VIb2lhVnRXR3BkUWY3blotMHRMQlhvZy1PWFBQOHpGeERKUnNhZV9EZGpocVVQUUw4V3FVelpIVlpXQkFFT1I0ZXZDUlU",
    "title": "HDFC Bank Limited Stock 12‑Month Price Target Cut to INR 957.95, Implies 41% Upside - TradingView",

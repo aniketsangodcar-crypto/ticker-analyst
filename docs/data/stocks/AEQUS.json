@@ -1,6 +1,6 @@
 {
  "symbol": "AEQUS",
- "updated": "2026-12-22T18:39+05:30",
+ "updated": "2026-12-22T21:00+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
@@ -1375,6 +1375,13 @@
  },
  "news": [
   {
+   "id": "CBMibEFVX3lxTE9KZGRyY1J6Wk5lbWVzRlIwcnJaSzVfc1VjTlJSQ3RtREt4ZjBpTmpiY0c2WmtkZDdsY25ERVBmRWpNTzdMaks5MDRJS3k3MURPbENIUkxvcUtJbHgxS1VQMS1WUzBKMDFOdnFfVw",
+   "title": "BEML vs Aequs Share: Q2 FY27 Compared - Univest",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KZGRyY1J6Wk5lbWVzRlIwcnJaSzVfc1VjTlJSQ3RtREt4ZjBpTmpiY0c2WmtkZDdsY25ERVBmRWpNTzdMaks5MDRJS3k3MURPbENIUkxvcUtJbHgxS1VQMS1WUzBKMDFOdnFfVw?oc=5",
+   "date": "Tue, 22 Dec 2026 11:05:00 GMT",
+   "source": "Univest"
+  },
+  {
    "id": "CBMi_wFBVV95cUxPeEsxZzJDU1QtazN4S21CTXRfeXQtMG54NDNQSTNDbWNXc1d0ckpCVWVhbExkTDV4VUM2TzU0RmNvbGM0RHd5TlVyWmJKSHc2WWNoTWpnejVoRG1vXzJsMk9HeGZtM0RZbnU0WndNVzFsYkRUdmo0RklnUm4tSFBUM0w2V21xNnZSaXU1aVdtSEhPdkN5MURBNFJfeTBJOHc0c2gwcVVaT1h3c2xDOHpGbmx1Q2phV3htWXdMRW1nR3FRX3d5MGJJczFudGIwRHFfakZHNmU1ZGthWlpFeklROHlENXZiRFdPb1hMTWtta3V2SG55dGVScnBsQmlTYUHSAYQCQVVfeXFMTjNlb1YwZGRudFNQX1BVc0hneE9VbVdMNWphSmN4YUMxSkpMdDJXd1pCM3FwNVZXdThWQWxnRVpjUjNqMEIxQzlLZ1Q3eF9uczdDM205Zl9JaEE4cVlSVUY4NVJ3c09na0dwNHh3SE1FNkhPcWhEYjhJdFZjb3ZQT1dwZ0o3eGJEaTVJT214UzF5NjhIeDlzS0MzWUJ1bENrRXQ3VVhobm00QnFoYThnS2pyek9FczR6R2UxMVcya01LR19MRlIyS0c2d1kyOEswb0NURm5jQmI4YkFKVmpqdVM1c2FvRVVsNm0xczVQUWFfYTVLbUEtcm9RaWxIckFmeHJoQV8",
    "title": "Aequs shares crash 19% after Q2 2026 losses widen; Buy, sell or hold? | Brokerage weighs in on what’s next - Livemint",
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPeEsxZzJDU1QtazN4S21CTXRfeXQtMG54NDNQSTNDbWNXc1d0ckpCVWVhbExkTDV4VUM2TzU0RmNvbGM0RHd5TlVyWmJKSHc2WWNoTWpnejVoRG1vXzJsMk9HeGZtM0RZbnU0WndNVzFsYkRUdmo0RklnUm4tSFBUM0w2V21xNnZSaXU1aVdtSEhPdkN5MURBNFJfeTBJOHc0c2gwcVVaT1h3c2xDOHpGbmx1Q2phV3htWXdMRW1nR3FRX3d5MGJJczFudGIwRHFfakZHNmU1ZGthWlpFeklROHlENXZiRFdPb1hMTWtta3V2SG55dGVScnBsQmlTYUHSAYQCQVVfeXFMTjNlb1YwZGRudFNQX1BVc0hneE9VbVdMNWphSmN4YUMxSkpMdDJXd1pCM3FwNVZXdThWQWxnRVpjUjNqMEIxQzlLZ1Q3eF9uczdDM205Zl9JaEE4cVlSVUY4NVJ3c09na0dwNHh3SE1FNkhPcWhEYjhJdFZjb3ZQT1dwZ0o3eGJEaTVJT214UzF5NjhIeDlzS0MzWUJ1bENrRXQ3VVhobm00QnFoYThnS2pyek9FczR6R2UxMVcya01LR19MRlIyS0c2d1kyOEswb0NURm5jQmI4YkFKVmpqdVM1c2FvRVVsNm0xczVQUWFfYTVLbUEtcm9RaWxIckFmeHJoQV8?oc=5",
@@ -1612,31 +1619,27 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 243.99,
+  "price": 243.89,
   "dots": [
    -2,
-   0,
+   1,
    1,
    1,
    1
   ],
-  "positive": 3,
-  "reason": "Gate ✗ · RSI 56 · Wave wave 3/5",
+  "positive": 4,
+  "reason": "Gate ✗ · RSI 60 · Wave wave 3/5",
   "caps": [
    "quality veto: fails gate: ROE -18% < 15%"
   ],
   "plan": null,
-  "change": {
-   "from": "INSUFFICIENT DATA",
-   "to": "AVOID",
-   "dir": "up"
-  },
+  "change": null,
   "fund_asof": "2026-12-21",
   "wave": "up wave 3 of 5 (early, below the wave-1 top)",
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-21",
-   "built_at": "2026-12-22T15:09+05:30",
+   "session_date": "2026-12-22",
+   "built_at": "2026-12-22T20:16+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

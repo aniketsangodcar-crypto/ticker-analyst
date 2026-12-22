@@ -1,6 +1,6 @@
 {
  "symbol": "RBA",
- "updated": "2026-12-22T03:25+05:30",
+ "updated": "2026-12-22T17:04+05:30",
  "added": "2026-12-14",
  "info": {
   "name": "Restaurant Brands Asia Limited",
@@ -272,41 +272,45 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 52.2,
-  "macd": 1.26,
-  "macd_signal": 1.13,
-  "macd_histogram": 0.13,
-  "atr": 3.67,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 89.73,
+  "rsi14": 44.1,
+  "macd": 0.61,
+  "macd_signal": 0.98,
+  "macd_histogram": -0.38,
+  "atr": 3.72,
+  "dma50": 91.19,
+  "dma200": 79.8,
   "high_52w": 111.15,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.75,
+  "pct_from_52w_high": -19.3,
+  "volume_vs_avg": 0.64,
   "trend": "sideways",
   "darvas": {
    "status": "in box",
    "top": 101.0,
    "bottom": 85.5,
-   "days_in_box": 29,
+   "days_in_box": 30,
    "last_break": {
     "date": "2026-09-18",
     "type": "breakdown",
     "level": 95.17,
-    "bars_ago": 62
+    "bars_ago": 63
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   93.93,
+   97.0,
+   99.45
+  ],
+  "support_zones": [
+   89.5,
+   85.5,
+   84.06
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE -13% < 15%; D/E 1.2x too high)"
   },
   "chart": [
-   {
-    "d": "2025-12-16",
-    "c": 63.98
-   },
    {
     "d": "2025-12-17",
     "c": 63.5
@@ -1301,7 +1305,11 @@
    },
    {
     "d": "2026-12-21",
-    "c": NaN
+    "c": 91.92
+   },
+   {
+    "d": "2026-12-22",
+    "c": 89.73
    }
   ]
  },
@@ -1395,6 +1403,55 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMi2wFBVV95cUxQNjNveTNRS25rTUxrM3h1akRxYTFfYnRMYjJtVnFJUl9EaXYxVHpGZDF2LVBldmduY3BUMHlJTEc1YjIyMnV0TDEwNS1TLUhZcnVucHlEb2VGR1RBTnhEMWROTE94eHREZGt0QW9NZ21QMVBEbkFWelVtYk9PR0haYTdLc1hwWFd4dk51bTNzNkJ0ZGVQUUNuYVlKaGhYZUNaZ3BidGJZSzE2c3pCZlNtRm1wa3d0NTdYMnVnS0ZHRU53amh5azk0bmZ4SW9LM1FMU0VxOEtHWk5SNjg",
+   "title": "Australian shares pare early gains as RBA minutes signal rate uncertainty - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNjNveTNRS25rTUxrM3h1akRxYTFfYnRMYjJtVnFJUl9EaXYxVHpGZDF2LVBldmduY3BUMHlJTEc1YjIyMnV0TDEwNS1TLUhZcnVucHlEb2VGR1RBTnhEMWROTE94eHREZGt0QW9NZ21QMVBEbkFWelVtYk9PR0haYTdLc1hwWFd4dk51bTNzNkJ0ZGVQUUNuYVlKaGhYZUNaZ3BidGJZSzE2c3pCZlNtRm1wa3d0NTdYMnVnS0ZHRU53amh5azk0bmZ4SW9LM1FMU0VxOEtHWk5SNjg?oc=5",
+   "date": "Tue, 22 Dec 2026 01:18:00 GMT",
+   "source": "TradingView"
+  },
+  {
+   "id": "CBMimAFBVV95cUxPVEJSQWs2Mmt1blJic0pRVTNDMVBjUWRFVkNXSjJUZUcwcnZiQ1VRVVFvOW9TOHlBMzZGMVBnZXROYlozbUxDQTB3VjJHQ2xwd0k4X0JKLWZpWWpQX0VaRU9nZ2RDR3BLYkFLZ2ZMaENnZ0otb2FEVVRDdzZUeFE2eDFCb1hSLUFLNF90akd3Ym1ybnU3WW05aw",
+   "title": "RBA minutes cool hopes of quick rate cuts as Aussie shares edge higher - Ticker News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVEJSQWs2Mmt1blJic0pRVTNDMVBjUWRFVkNXSjJUZUcwcnZiQ1VRVVFvOW9TOHlBMzZGMVBnZXROYlozbUxDQTB3VjJHQ2xwd0k4X0JKLWZpWWpQX0VaRU9nZ2RDR3BLYkFLZ2ZMaENnZ0otb2FEVVRDdzZUeFE2eDFCb1hSLUFLNF90akd3Ym1ybnU3WW05aw?oc=5",
+   "date": "Tue, 22 Dec 2026 06:23:51 GMT",
+   "source": "Ticker News"
+  },
+  {
+   "id": "CBMinAFBVV95cUxQQ1lGRGRCckJoNzR6V1AyazY1LWpaTTl4RkowdUdYeC1KSDlnWEZYWExJQ2FQR2JWbmhyZFpUZ3pNQ2NEendaSjA1bXR6MEFoUjlqQTRlc002d2VCQUlFOGFtQ1BWWGZUT192WU1uOVV2UFU0S09CY1RPdEZBYUFmdUFPeHNGOUpXQ2RQTG9LN09qTEFSUTM2NEhGdEE",
+   "title": "Aussie shares edge higher as RBA minutes cool rate cut hopes - CommBank",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ1lGRGRCckJoNzR6V1AyazY1LWpaTTl4RkowdUdYeC1KSDlnWEZYWExJQ2FQR2JWbmhyZFpUZ3pNQ2NEendaSjA1bXR6MEFoUjlqQTRlc002d2VCQUlFOGFtQ1BWWGZUT192WU1uOVV2UFU0S09CY1RPdEZBYUFmdUFPeHNGOUpXQ2RQTG9LN09qTEFSUTM2NEhGdEE?oc=5",
+   "date": "Tue, 22 Dec 2026 06:20:29 GMT",
+   "source": "CommBank"
+  },
+  {
+   "id": "CBMilAJBVV95cUxQRURJRllzc2dPdFRyd2o4R0JMcFZuZ0ljajZ2QjF3ZFhjTG9vUFhlUk44c2otYjJpNkJsSHYtc1gwTjhOUC1wTGpKUDJUckphdkxWNFNld3lRZWNhdlBmMWVlLTVzYTlLQzh3VVBGNl9kaXAyWTVyQWFIY1Nma19HSWRQME91Q2Vpd0VFSWdiZDh2RzFzYmo1eWp3dnZNZTgyaTk5Y1VKTHhrUGlPX05kbHMtSnhzVndkV2x4REpRWjJaQ0w3UFRvUDRMdFFUcU9kRHlkOGVlM21UVS1QS1JxS3NOM0gwMk9Pa0VFMHlXT0k4Y2VvVlNoaDZabmZGWDRmMDZ6bzFPQ3o1QnhTajl1dDVqSk_SAZoCQVVfeXFMUFBDT3IxbG9JN2VRb1Q0ajYwbzdxLUg0R1VoV2xxWmlFNjRZR010NXZCZnZ6OE9KNFRlTTgydGQ2U0xYa3owdmpOSFFOWm1jQlUwSHEzU0FXUFAxbVhENy15cGdHT3hvb2dyVTdwYUlmaUY1TVI4bzg4LWZnUlU4N3FpU0xzd2s4RHBSOXNqS21TeDZSUHJyUEhlamtQNHBCSWpVZ2ZxUlVleHo1WEswZTBWd3F2NVlLVWJoU3NsSWhZYmRvQURjRnBscTdyckxNUlp5SmZqT3hWbW81UEpmOVRkcWtKUmxHQlhyUUhOM1JXckw5UGJ1UF9JQjI4dTlaZUIzb2Z0dFh3SjY5YWNCMTBqVXBrSHVaU1l3",
+   "title": "Mortgage repayments eating largest share of disposable incomes ever - News24",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQRURJRllzc2dPdFRyd2o4R0JMcFZuZ0ljajZ2QjF3ZFhjTG9vUFhlUk44c2otYjJpNkJsSHYtc1gwTjhOUC1wTGpKUDJUckphdkxWNFNld3lRZWNhdlBmMWVlLTVzYTlLQzh3VVBGNl9kaXAyWTVyQWFIY1Nma19HSWRQME91Q2Vpd0VFSWdiZDh2RzFzYmo1eWp3dnZNZTgyaTk5Y1VKTHhrUGlPX05kbHMtSnhzVndkV2x4REpRWjJaQ0w3UFRvUDRMdFFUcU9kRHlkOGVlM21UVS1QS1JxS3NOM0gwMk9Pa0VFMHlXT0k4Y2VvVlNoaDZabmZGWDRmMDZ6bzFPQ3o1QnhTajl1dDVqSk_SAZoCQVVfeXFMUFBDT3IxbG9JN2VRb1Q0ajYwbzdxLUg0R1VoV2xxWmlFNjRZR010NXZCZnZ6OE9KNFRlTTgydGQ2U0xYa3owdmpOSFFOWm1jQlUwSHEzU0FXUFAxbVhENy15cGdHT3hvb2dyVTdwYUlmaUY1TVI4bzg4LWZnUlU4N3FpU0xzd2s4RHBSOXNqS21TeDZSUHJyUEhlamtQNHBCSWpVZ2ZxUlVleHo1WEswZTBWd3F2NVlLVWJoU3NsSWhZYmRvQURjRnBscTdyckxNUlp5SmZqT3hWbW81UEpmOVRkcWtKUmxHQlhyUUhOM1JXckw5UGJ1UF9JQjI4dTlaZUIzb2Z0dFh3SjY5YWNCMTBqVXBrSHVaU1l3?oc=5",
+   "date": "Tue, 22 Dec 2026 05:12:28 GMT",
+   "source": "News24"
+  },
+  {
+   "id": "CBMiigFBVV95cUxQRk5sSzhfeWlJbm85ZGRLY05qYl9vSkVsdEt6UkZ3SjNwYXZ2RlhQU0ppNmNMZXQ0TkdmeXZTWTBlTk5XMDhaVmd2STB6UkJfdE1jWEpuaWl6RUtMSW8zVUxiaS1CS0xzZlUzSHplVmxjVW1VdUUySDJ5UTdRM0s5Y3NJeGRYT0dPOFE",
+   "title": "Shares trim gains as RBA minutes rein in rate cut hopes – AAP - Michael West Media",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRk5sSzhfeWlJbm85ZGRLY05qYl9vSkVsdEt6UkZ3SjNwYXZ2RlhQU0ppNmNMZXQ0TkdmeXZTWTBlTk5XMDhaVmd2STB6UkJfdE1jWEpuaWl6RUtMSW8zVUxiaS1CS0xzZlUzSHplVmxjVW1VdUUySDJ5UTdRM0s5Y3NJeGRYT0dPOFE?oc=5",
+   "date": "Tue, 22 Dec 2026 07:16:18 GMT",
+   "source": "Michael West Media"
+  },
+  {
+   "id": "CBMitwFBVV95cUxNYjdGSEpvemNEM2dLSm4yX2ZheThWUlFsVGpCQWY5R0x5SmlaUDQwb1pMc3UtdXl0aFk5MFRqVXZTTG0zTU41TFgzRWVKVlBkbzhhV1gtaVlCVmdJaWd5MERubXVCLTB0OHlrM3pMLTNmdFZqd2IzdUdZSzRDMG9RYlBZVUZlU1pHdVEyWmowakgwVTBWYkRzeElLV2ZwVkx6dXBpNExfTWtwaHFtdzRIQjloaWpGYVU",
+   "title": "Australian shares pare early gains as RBA minutes signal rate uncertainty - Investify",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYjdGSEpvemNEM2dLSm4yX2ZheThWUlFsVGpCQWY5R0x5SmlaUDQwb1pMc3UtdXl0aFk5MFRqVXZTTG0zTU41TFgzRWVKVlBkbzhhV1gtaVlCVmdJaWd5MERubXVCLTB0OHlrM3pMLTNmdFZqd2IzdUdZSzRDMG9RYlBZVUZlU1pHdVEyWmowakgwVTBWYkRzeElLV2ZwVkx6dXBpNExfTWtwaHFtdzRIQjloaWpGYVU?oc=5",
+   "date": "Tue, 22 Dec 2026 06:17:04 GMT",
+   "source": "Investify"
+  },
+  {
+   "id": "CBMirwFBVV95cUxNZGw2SUFKTFNRcVV3YjlWdmdRT1hIWFB3X0ZybG1uVl9oSEd0V1hMbG1wek9ucm1RS2pTUUZXNWFXYkh5MFlhZ1NtLUdGM1c5a3RQUU4tLXc4OV9MaTd4MnBCVDlnbHRqRms0a1A0MUxoMk41Q0NLcG10NTUyUDNqOXR2ZFBqbHFpdEdTSU1PWWhIWU55eDNqNzRXWHlxZC1yb3BjTjBUd0JyaHdxeTFz",
+   "title": "RBA Sold About 36 Tons of Gold, a Bit Under Half of Holdings - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGw2SUFKTFNRcVV3YjlWdmdRT1hIWFB3X0ZybG1uVl9oSEd0V1hMbG1wek9ucm1RS2pTUUZXNWFXYkh5MFlhZ1NtLUdGM1c5a3RQUU4tLXc4OV9MaTd4MnBCVDlnbHRqRms0a1A0MUxoMk41Q0NLcG10NTUyUDNqOXR2ZFBqbHFpdEdTSU1PWWhIWU55eDNqNzRXWHlxZC1yb3BjTjBUd0JyaHdxeTFz?oc=5",
+   "date": "Tue, 15 Dec 2026 11:46:09 GMT",
+   "source": "Bloomberg.com"
+  },
   {
    "id": "CBMirAFBVV95cUxPMmRoVlcySG5uTVhXVFpNbGlSMXBlVE45M2xkY1FSNEFGMnNxVTNHRDVMZzdCMktaemg5SUFXWmNGTGZYSjlVb0ZGblZIYksyeGJjRFFzY2tZYXhCM0FCVDhBNkRNTzdmRF84ajVscmdDTkdBZnBCUFhXcW55OGNSdDdLcUdvWEp2ZVh6bnF5OHAxcENzdDVyZy10S2lEQ29oNnhrZEIwbk1LWHU3",
    "title": "RB Global (RBA) director O'Day received 8 units - Quantisnow",
@@ -1626,16 +1683,16 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 91.92,
+  "price": 89.79,
   "dots": [
    -2,
    -1,
-   2,
+   0,
    0,
    2
   ],
-  "positive": 2,
-  "reason": "Gate ✗ · RSI 48 · Wave unclear · Value -83%",
+  "positive": 1,
+  "reason": "Gate ✗ · RSI 48 · Wave unclear · Value -82%",
   "caps": [
    "quality veto: fails gate: ROE -13% < 15%; D/E 1.2x too high"
   ],
@@ -1646,7 +1703,7 @@
   "invalidation": null,
   "source": {
    "session_date": "2026-12-21",
-   "built_at": "2026-12-22T01:25+05:30",
+   "built_at": "2026-12-22T15:09+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

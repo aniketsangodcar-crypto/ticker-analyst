@@ -1,6 +1,6 @@
 {
  "symbol": "MOTILALOFS",
- "updated": "2026-12-22T03:23+05:30",
+ "updated": "2026-12-22T17:03+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Motilal Oswal Financial Services Limited",
@@ -294,41 +294,48 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 67.3,
-  "macd": 43.63,
-  "macd_signal": 44.89,
-  "macd_histogram": -1.26,
-  "atr": 42.79,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 1299.7,
+  "rsi14": 63.0,
+  "macd": 41.65,
+  "macd_signal": 44.18,
+  "macd_histogram": -2.53,
+  "atr": 44.01,
+  "dma50": 1149.69,
+  "dma200": 947.63,
   "high_52w": 1330.0,
-  "pct_from_52w_high": NaN,
+  "pct_from_52w_high": -2.3,
   "volume_vs_avg": 0.64,
-  "trend": "sideways",
+  "trend": "up",
   "darvas": {
-   "status": "forming",
-   "top": null,
-   "bottom": null,
-   "days_in_box": null,
+   "status": "in box",
+   "top": 1330.0,
+   "bottom": 1236.9,
+   "days_in_box": 0,
    "last_break": {
     "date": "2026-12-09",
     "type": "breakout",
     "level": 1277.8,
-    "bars_ago": 8
+    "bars_ago": 9
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   1330.0
+  ],
+  "support_zones": [
+   1236.9,
+   1200.7,
+   1149.69
+  ],
   "swing": {
-   "setup": "wait",
-   "note": ""
+   "setup": "ready",
+   "note": "In box, 2.3% below top — buy only on close above trigger",
+   "entry": 1336.65,
+   "stop": 1236.9,
+   "target": 1536.15,
+   "risk_pct": 7.5,
+   "next_resistance": null
   },
   "chart": [
-   {
-    "d": "2025-12-16",
-    "c": 833.65
-   },
    {
     "d": "2025-12-17",
     "c": 833.85
@@ -1323,7 +1330,11 @@
    },
    {
     "d": "2026-12-21",
-    "c": NaN
+    "c": 1309.0
+   },
+   {
+    "d": "2026-12-22",
+    "c": 1299.7
    }
   ]
  },
@@ -1639,27 +1650,27 @@
  ],
  "verdict": {
   "verdict": "BUY",
-  "price": 1309.0,
+  "price": 1299.6,
   "dots": [
-   1,
+   2,
    -1,
    2,
    1,
    1
   ],
   "positive": 4,
-  "reason": "Gate ✓ · RSI 65 · Wave wave 1/5 · Value -51%",
+  "reason": "Gate ✓ · RSI 65 · Wave wave 1/5 · Value -50%",
   "caps": [],
   "plan": {
-   "entry": 1309.0,
+   "entry": 1299.6,
    "entry_type": "buy at the next open (limit 1% above close)",
-   "stop": 1223.43,
-   "target1": 1480.14,
-   "target2": 1565.71,
+   "stop": 1211.59,
+   "target1": 1475.63,
+   "target2": 1563.64,
    "target2_basis": "3R",
-   "risk_pct": 6.5,
-   "size_hint_qty": 57,
-   "size_hint_value": 74613,
+   "risk_pct": 6.8,
+   "size_hint_qty": 56,
+   "size_hint_value": 72778,
    "size_basis": "1% of Rs 500,000 at risk, max 15% per stock",
    "invalidation": 886.75,
    "invalidation_basis": "wave count"
@@ -1670,7 +1681,7 @@
   "invalidation": 886.75,
   "source": {
    "session_date": "2026-12-21",
-   "built_at": "2026-12-22T01:25+05:30",
+   "built_at": "2026-12-22T15:09+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

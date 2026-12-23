@@ -8,7 +8,8 @@
   "added:ARK": "2026-12-15T16:29:31.835564+05:30",
   "added:RKFORGE": "2026-12-16T07:11:47.788474+05:30",
   "ready:MOTILALOFS:2026-12-16": "2026-12-16T10:02:09.592798+05:30",
-  "ready:MOTILALOFS:2026-12-22": "2026-12-22T17:03:28.884482+05:30"
+  "ready:MOTILALOFS:2026-12-22": "2026-12-22T17:03:28.884482+05:30",
+  "ready:MOTILALOFS:2026-12-23": "2026-12-23T16:57:10.011795+05:30"
  },
  "seen_news": [
   "CBMibkFVX3lxTFBNNXZWdWRSTEdkTFZlal93QXdseVI1bm5BT0R2WVhlRHl3cG53QTktUHRLejBhOVZjNjZJZ0hmV1pzQXQ1eFhMOWFENHZOVVppd192SGJwOUNHeTFvaGFRc1VubWpQNUc0VWVpY0N3",
@@ -141,7 +142,9 @@
   "CBMirwFBVV95cUxNZGw2SUFKTFNRcVV3YjlWdmdRT1hIWFB3X0ZybG1uVl9oSEd0V1hMbG1wek9ucm1RS2pTUUZXNWFXYkh5MFlhZ1NtLUdGM1c5a3RQUU4tLXc4OV9MaTd4MnBCVDlnbHRqRms0a1A0MUxoMk41Q0NLcG10NTUyUDNqOXR2ZFBqbHFpdEdTSU1PWWhIWU55eDNqNzRXWHlxZC1yb3BjTjBUd0JyaHdxeTFz",
   "CBMiaEFVX3lxTE1KNEhCY2ZDY2J6QmJEY1EwRHoxVU1QZEM2YlFJcFhCMVFyaFF4LWx2ZWQzQXpEZ2h6RUExc1dHd01HU05IN1VkcXhzQ2ZNNmU0azRVVTNsX1FpSnd1blZPNDVtM0NVZVFi",
   "CBMivAFBVV95cUxPX2JTak0tYk9wYXp0TVJpZ1RmYUx0cU5mSmhpb0sxYVVNNGNBWjZaQnNxS1p2Q1UwY0dhQ24xY0NMa0haSHhOaEh5ekFPbE1OVG5YaGR6ckZSTmVVbFRwdWx4NGRna21FMjQ1VXpTSEZUTExkMndKcDVmOFlBbnJ2bk1kVTYteU1mR1dxWWM4Slluc2hJSnk3ckdVQ0ItbU40bkdrdW1TbFAxMzFTbGphNkhvYlRJT09lbFMxLQ",
-  "CBMibEFVX3lxTE9KZGRyY1J6Wk5lbWVzRlIwcnJaSzVfc1VjTlJSQ3RtREt4ZjBpTmpiY0c2WmtkZDdsY25ERVBmRWpNTzdMaks5MDRJS3k3MURPbENIUkxvcUtJbHgxS1VQMS1WUzBKMDFOdnFfVw"
+  "CBMibEFVX3lxTE9KZGRyY1J6Wk5lbWVzRlIwcnJaSzVfc1VjTlJSQ3RtREt4ZjBpTmpiY0c2WmtkZDdsY25ERVBmRWpNTzdMaks5MDRJS3k3MURPbENIUkxvcUtJbHgxS1VQMS1WUzBKMDFOdnFfVw",
+  "CBMia0FVX3lxTE5aN1hUNVlDOTVoMVpJZ2lrQ2ZhdmhQTnUzakVpNWRCQ0Z1eXVFZnNJYy1zSlBqNFJEMlpJbFhMV01tYWFocXY0UUtaUU5ocm9jNTV4RllWbGp5MlZhaTYyeXB1RDFSU2t6NW93",
+  "CBMixwFBVV95cUxNcUZpa3FnSzlvYmszS3p5ek02aDhGUHZkN0xqLTZjOUVMbUtEX3lQVHhrU1k3VDVvQU9WX0JHVDJHOTB0WFhMRElkaGM0cXEtMTZPYXI0c1FvN1dSdDF3UkFuYkdiRmJ5SEs1T1pkX01UdHpkVTh0UzVJMU9qNkh4enZIaE1CVTlPcWRHb0RLd0ZvU3ltN0NBYjZWanpqTzVYeTdSLXFmSGpCWjFDMVBvQmdkVkM5Nk9nQTNGUnFJZm1jNnJRcWFN"
  ],
  "seen_docs": [
   "106885053",
@@ -173,32 +176,33 @@
   "106894313",
   "106894312",
   "106894242",
-  "106894240"
+  "106894240",
+  "106895262"
  ],
  "status": {
   "MOLBIO": {
    "darvas": "in box",
-   "close": NaN,
+   "close": 1494.0,
    "setup": "avoid"
   },
   "AEQUS": {
    "darvas": "forming",
-   "close": NaN,
+   "close": 240.85,
    "setup": "avoid"
   },
   "MOTILALOFS": {
    "darvas": "in box",
-   "close": NaN,
-   "setup": "wait"
+   "close": 1306.9,
+   "setup": "ready"
   },
   "HDFCBANK": {
    "darvas": "in box",
-   "close": NaN,
+   "close": 865.0,
    "setup": "avoid"
   },
   "RBA": {
    "darvas": "in box",
-   "close": NaN,
+   "close": 88.42,
    "setup": "avoid"
   },
   "ARK": {
@@ -208,7 +212,7 @@
   },
   "RKFORGE": {
    "darvas": "forming",
-   "close": NaN,
+   "close": 888.3,
    "setup": "avoid"
   }
  },

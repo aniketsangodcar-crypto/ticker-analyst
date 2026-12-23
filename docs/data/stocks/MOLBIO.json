@@ -1,6 +1,6 @@
 {
  "symbol": "MOLBIO",
- "updated": "2026-12-23T01:33+05:30",
+ "updated": "2026-12-23T16:57+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Molbio Diagnostics Limited",
@@ -255,27 +255,35 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 46.4,
-  "macd": 2.86,
-  "macd_signal": 9.77,
-  "macd_histogram": -6.91,
-  "atr": 51.26,
-  "dma50": NaN,
+  "close": 1494.0,
+  "rsi14": 57.6,
+  "macd": 7.91,
+  "macd_signal": 9.54,
+  "macd_histogram": -1.64,
+  "atr": 54.06,
+  "dma50": 1415.82,
   "dma200": null,
   "high_52w": 1686.8,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.36,
+  "pct_from_52w_high": -11.4,
+  "volume_vs_avg": 0.62,
   "trend": "sideways",
   "darvas": {
    "status": "in box",
    "top": 1673.7,
    "bottom": 1228.5,
-   "days_in_box": 37,
+   "days_in_box": 38,
    "last_break": null
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   1527.5,
+   1580.0,
+   1673.7
+  ],
+  "support_zones": [
+   1415.82,
+   1386.7,
+   1228.5
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict INSUFFICIENT DATA: no buy plan (Wave verdict unavailable)"
@@ -627,7 +635,11 @@
    },
    {
     "d": "2026-12-22",
-    "c": NaN
+    "c": 1450.4
+   },
+   {
+    "d": "2026-12-23",
+    "c": 1494.0
    }
   ]
  },

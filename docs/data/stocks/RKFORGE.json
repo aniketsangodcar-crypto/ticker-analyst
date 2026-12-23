@@ -1,6 +1,6 @@
 {
  "symbol": "RKFORGE",
- "updated": "2026-12-23T01:43+05:30",
+ "updated": "2026-12-23T16:59+05:30",
  "added": "2026-12-16",
  "info": {
   "name": "Ramkrishna Forgings Limited",
@@ -305,18 +305,18 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 71.1,
-  "macd": 45.82,
-  "macd_signal": 39.75,
-  "macd_histogram": 6.07,
-  "atr": 30.75,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 888.3,
+  "rsi14": 64.0,
+  "macd": 41.21,
+  "macd_signal": 39.63,
+  "macd_histogram": 1.58,
+  "atr": 30.99,
+  "dma50": 759.64,
+  "dma200": 649.73,
   "high_52w": 930.9,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.65,
-  "trend": "sideways",
+  "pct_from_52w_high": -4.6,
+  "volume_vs_avg": 0.31,
+  "trend": "up",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -326,20 +326,22 @@
     "date": "2026-12-01",
     "type": "breakout",
     "level": 804.0,
-    "bars_ago": 15
+    "bars_ago": 16
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   930.9
+  ],
+  "support_zones": [
+   759.64,
+   735.05,
+   713.35
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 6% < 15%)"
   },
   "chart": [
-   {
-    "d": "2025-12-17",
-    "c": 497.0
-   },
    {
     "d": "2025-12-18",
     "c": 478.35
@@ -1334,7 +1336,11 @@
    },
    {
     "d": "2026-12-22",
-    "c": NaN
+    "c": 882.1
+   },
+   {
+    "d": "2026-12-23",
+    "c": 888.3
    }
   ]
  },
@@ -1646,7 +1652,7 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 882.1,
+  "price": 890.0,
   "dots": [
    -2,
    -2,
@@ -1655,7 +1661,7 @@
    1
   ],
   "positive": 3,
-  "reason": "Gate ✗ · RSI 63 · Wave wave 1/5 · Value -40%",
+  "reason": "Gate ✗ · RSI 63 · Wave wave 1/5 · Value -41%",
   "caps": [
    "quality veto: fails gate: ROE 6% < 15%"
   ],
@@ -1666,7 +1672,7 @@
   "invalidation": null,
   "source": {
    "session_date": "2026-12-22",
-   "built_at": "2026-12-22T23:10+05:30",
+   "built_at": "2026-12-23T14:45+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

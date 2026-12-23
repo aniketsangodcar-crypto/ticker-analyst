@@ -1,17 +1,17 @@
 {
  "symbol": "MOLBIO",
- "updated": "2026-12-23T22:20+05:30",
+ "updated": "2026-12-24T01:12+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Molbio Diagnostics Limited",
   "sector": "Healthcare",
   "industry": "Medical Devices",
   "summary": "Molbio Diagnostics Limited, a point-of-care diagnostics company, provides healthcare technologies to diagnose infectious and non-communicable diseases. It manufactures and sells chip based diagnostic devices, chips and reagents, X-ray equipment's, and single/dual detectors. It also offers disposable POCT devices, which includes dengue, malaria, and COVID-19 tests; Tabletop analysers, a portable machine that are used to perform molecular or immunodiagnostic tests to detect infectious diseases, such as tuberculosis, human papillomavrus, STIs, and GI disorders. In addition, the company offers Truenat, a multi-disease real-time polymerase chain reaction platform that enables treatment decisions for various infectious and non-communicable diseases, such as tuberculosis, human immunodeficiency virus, malaria, viral hepatitis, COVID-19, dengue, chikungunya, influenza, H1N1, HPV/cervical cancer, cholera, leprosy, etc.; and Truenat assays. The company was incorporated in 2000 and is based in Verna, India.",
-  "price": 1450.4,
-  "market_cap": 167144095744.0,
+  "price": 1494.0,
+  "market_cap": 172168560640.0,
   "beta": null,
-  "pe": 107.43704,
-  "forward_pe": 42.004417,
+  "pe": 107.32758,
+  "forward_pe": 43.267097,
   "yahoo_insiders_pct": 0.80807,
   "promoter_pct": null,
   "institutions_pct": 0.10993,
@@ -168,7 +168,7 @@
    "flags": []
   },
   "q10": {
-   "pe": 107.4,
+   "pe": 107.3,
    "pe_hist_median": null,
    "pe_history": [],
    "ev_fcf": null,
@@ -222,12 +222,12 @@
     "lo": 1600.0,
     "hi": 1800.0,
     "n": 4,
-    "gap_pct": 17.5
+    "gap_pct": 14.0
    },
    "unverified": [
     "P/E anchor is the sector median, not the stock's own history"
    ],
-   "price": 1450.4,
+   "price": 1494.0,
    "flags": [
     "Not meaningful: no P/E anchor (neither own history nor a sector median)",
     "UNVERIFIED: P/E anchor is the sector median, not the stock's own history"
@@ -255,16 +255,16 @@
   }
  },
  "technicals": {
-  "close": 1494.0,
-  "rsi14": 57.6,
-  "macd": 7.91,
-  "macd_signal": 9.54,
-  "macd_histogram": -1.64,
+  "close": NaN,
+  "rsi14": 52.5,
+  "macd": 3.77,
+  "macd_signal": 8.72,
+  "macd_histogram": -4.95,
   "atr": 54.06,
-  "dma50": 1415.82,
+  "dma50": NaN,
   "dma200": null,
   "high_52w": 1686.8,
-  "pct_from_52w_high": -11.4,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 0.62,
   "trend": "sideways",
   "darvas": {
@@ -274,16 +274,8 @@
    "days_in_box": 38,
    "last_break": null
   },
-  "breakout_zones": [
-   1527.5,
-   1580.0,
-   1673.7
-  ],
-  "support_zones": [
-   1415.82,
-   1386.7,
-   1228.5
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
    "setup": "avoid",
    "note": "Verdict INSUFFICIENT DATA: no buy plan (Wave verdict unavailable)"
@@ -639,39 +631,45 @@
    },
    {
     "d": "2026-12-23",
-    "c": 1494.0
+    "c": NaN
    }
   ]
  },
  "answers": {
-  "q1": "Molbio Diagnostics earns revenue by manufacturing and selling chip-based diagnostic devices, chips, reagents, X-ray equipment, and single/dual detectors for infectious and non-communicable diseases. Segment-wise revenue breakup is UNVERIFIED:, as exact percentage contributions are not disclosed in the data.",
-  "q2": "The company holds a strong moat through its proprietary Truenat real-time PCR platform and an installed base of nearly 10,000 machines in primary health centers, giving it notable pricing power in government healthcare tenders.",
-  "q3": "The Indian point-of-care molecular diagnostics industry is expected to grow at a healthy rate driven by public health digitization and decentralization, though a precise 5-year CAGR is UNVERIFIED:.",
-  "q4": "Revenue grew from ₹332.5 crore in 2023 to ₹1,445.7 crore projected for 2026, showing consistent top-line growth (3/3 years up), while EPS consistency (0/0 years up) cannot be fully verified due to missing historical data.",
-  "q5": "Yes, ROIC of 14.9% beats the estimated cost of capital (WACC) of 13.1%, resulting in a positive economic spread of 1.8%.",
-  "q6": "The balance sheet is safe with a low net debt to EBITDA of 0.23, holding ₹370.6 crore in cash against ₹450.1 crore in total debt, leaving net debt at ₹79.5 crore.",
-  "q7": "Free cash flow generation is mixed, with 4-year cumulative FCF conversion at 67.0%, producing ₹232.4 crore in 2025 but near-zero ₹0.4 crore in 2026 despite ₹166.6 crore in net income.",
-  "q8": "Institutional holding stands at 11.0%, while promoter shareholding percentage and insider alignment are UNVERIFIED: due to lack of a formal Indian shareholding pattern source.",
-  "q9": "Over 4 years, total cash from operations of ₹411.2 crore was deployed efficiently, with 33.0% spent on capex, 21.0% on acquisitions, 7.0% on debt repayment, and 0% wasted on dividends or buybacks.",
-  "q10": "The stock trades at a high P/E of 107.4, and the #1 bear risk is heavy dependence on government rate contract negotiations and lumpy public health tenders.",
+  "q1": "Molbio makes money by selling proprietary Truenat point-of-care testing machines and their recurring consumable test kits for diseases like tuberculosis and hepatitis. An UNVERIFIED majority of sales comes from high-margin test kits alongside diagnostic devices and X-ray equipment, with exports contributing ₹120 crore in H1 FY27.",
+  "q2": "It has a strong moat with nearly 10,000 proprietary Truenat machines locked into India's public health network, creating recurring kit sales. However, pricing power is constrained because the government negotiates fixed rate contracts that can squeeze realizations and delay orders.",
+  "q3": "The Indian molecular and point-of-care diagnostics market is projected to grow at an UNVERIFIED 12% to 15% annual rate over the next five years. Growth is fueled by government disease-elimination programs and decentralized testing in rural primary healthcare centers.",
+  "q4": "Revenue surged from ₹332.5 crore in 2023 to ₹1,445.7 crore in 2026 at a 63.2% CAGR, growing every single year. Five-year EPS consistency cannot be verified due to short reporting history, though net profit swung from a ₹0.7 crore loss in 2023 to ₹166.6 crore in 2026.",
+  "q5": "Yes, its return on invested capital was 14.9% in 2026, beating the estimated 13.1% cost of capital. This provides a positive 1.8% economic spread, recovering well from 1.2% in 2023.",
+  "q6": "The balance sheet is safe with net debt to EBITDA at just 0.23x and an interest cover of 8.4x. It held ₹370.6 crore in cash against ₹450.1 crore of debt in 2026, and management reported turning net cash by September 2026.",
+  "q7": "Cash conversion is poor and erratic, averaging 67% over four years but dropping to near zero in 2026. While the company reported ₹166.6 crore in net profit in 2026, it generated merely ₹0.4 crore in free cash flow due to working capital needs.",
+  "q8": "Institutions own 11.0% of the company, but promoter holding and pledge data are UNVERIFIED from exchange filings. Alignment cannot be fully judged without verified insider ownership details.",
+  "q9": "Over four years, the company generated ₹411.2 crore in operating cash, spending 33% on capex (₹135.3 crore) and 21% on acquisitions (₹86.6 crore). No cash was returned to shareholders via dividends or buybacks.",
+  "q10": "Valuation is expensive at a P/E of 107.3x with no historical baseline available. The top bear risk is extreme reliance on centralized government tenders, where bureaucratic delays or margin renegotiations directly stall quarterly cash flow.",
   "unit_economics": [
    {
-    "metric": "Cost per diagnostic test kit sold",
-    "value": "UNVERIFIED: ₹40.2 per ₹100 of revenue",
-    "plain": "They spend ₹40.2 in direct costs for every ₹100 of revenue generated from diagnostic sales.",
+    "metric": "Direct cost per ₹100 of revenue",
+    "value": 40.2,
+    "plain": "For every ₹100 earned from diagnostic sales, ₹40.2 goes directly into raw materials and components.",
+    "source": "computed"
+   },
+   {
+    "metric": "Operating profit per ₹100 of revenue",
+    "value": 22.6,
+    "plain": "After paying production, staff, and running costs, Molbio keeps ₹22.6 as core operating profit from every ₹100 of revenue.",
     "source": "computed"
    }
   ],
-  "industry_metric": "Direct operating cost per ₹100 of revenue",
-  "bull": "Molbio dominates decentralized molecular testing in India with a sticky installed base of 10,000+ machines and massive upcoming growth in hepatitis, HPV, and veterinary verticals.",
-  "bear": "The stock trades at an expensive P/E valuation of 107.4 and suffers from lumpy revenue cycles tied to delayed government rate contract negotiations.",
-  "verdict": "The business has solid ROCE and a strong technology moat, but the lofty valuation makes it a HOLD-WATCH.",
-  "peer_note": "Molbio operates at a direct cost of ₹40.2 per ₹100 of revenue, which is comparable to Poly Medicure's direct cost of ₹40.3 per ₹100.",
+  "industry_metric": "Direct manufacturing cost per test kit",
+  "bull": "Expansion of the 10,000-machine Truenat network into hepatitis, oncology, and veterinary applications provides massive runway for high-margin recurring cartridge sales.",
+  "bear": "Overdependence on government tender timelines exposes the business to severe revenue lumpiness and weak free cash conversion.",
+  "verdict": "Molbio owns a dominant public-health testing platform, but extreme valuation and weak cash flow demand patience. HOLD-WATCH",
+  "peer_note": "Molbio's direct cost of ₹40.2 per ₹100 of revenue matches Poly Medicure (₹40.3) and Tarsons (₹37.8), but its 23% margin lags Dr. Lal PathLabs' 31%.",
   "flags": [
-   "Promoter shareholding not verified from an NSE shareholding-pattern source",
-   "Promoter pledge not verified",
-   "Historical P/E not computable",
-   "5-year view not fully verifiable"
+   "Only 4 years of financial statements available; 5-year track record unverified",
+   "Promoter shareholding and pledge percentage not available",
+   "Historical valuation multiples (P/E, EV/FCF) not computable",
+   "UNVERIFIED: Segment-wise device vs reagent revenue split and 5-year industry growth rate"
   ]
  },
  "peers": [
@@ -684,29 +682,29 @@
    "revenue_cagr": 18.9,
    "roic": 12.8,
    "net_debt_ebitda": -0.99,
-   "pe": 61.5
+   "pe": 63.8
   },
   {
-   "symbol": "JCHAC",
-   "name": "JCHAC",
-   "revenue_cr": null,
-   "ebitda_margin": null,
-   "direct_cost_per_100": null,
-   "revenue_cagr": null,
-   "roic": null,
-   "net_debt_ebitda": null,
-   "pe": null
+   "symbol": "TARSONS",
+   "name": "Tarsons Products Limited",
+   "revenue_cr": 422.5,
+   "ebitda_margin": 33.9,
+   "direct_cost_per_100": 37.8,
+   "revenue_cagr": 14.3,
+   "roic": 2.9,
+   "net_debt_ebitda": 2.57,
+   "pe": 190.8
   },
   {
-   "symbol": "HAPPENDETA",
-   "name": "HAPPENDETA",
-   "revenue_cr": null,
-   "ebitda_margin": null,
-   "direct_cost_per_100": null,
-   "revenue_cagr": null,
-   "roic": null,
-   "net_debt_ebitda": null,
-   "pe": null
+   "symbol": "LALPATHLAB",
+   "name": "Dr. Lal PathLabs Limited",
+   "revenue_cr": 2762.9,
+   "ebitda_margin": 31.0,
+   "direct_cost_per_100": 19.3,
+   "revenue_cagr": 11.1,
+   "roic": 38.3,
+   "net_debt_ebitda": -1.32,
+   "pe": 56.2
   }
  ],
  "red_flags": [],
@@ -718,25 +716,18 @@
  },
  "news": [
   {
+   "id": "CBMibkFVX3lxTFBNNXZWdWRSTEdkTFZlal93QXdseVI1bm5BT0R2WVhlRHl3cG53QTktUHRLejBhOVZjNjZJZ0hmV1pzQXQ1eFhMOWFENHZOVVppd192SGJwOUNHeTFvaGFRc1VubWpQNUc0VWVpY0N3",
+   "title": "MOLBIO DIAGNOSTICS LTD Share Price - Upstox",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNNXZWdWRSTEdkTFZlal93QXdseVI1bm5BT0R2WVhlRHl3cG53QTktUHRLejBhOVZjNjZJZ0hmV1pzQXQ1eFhMOWFENHZOVVppd192SGJwOUNHeTFvaGFRc1VubWpQNUc0VWVpY0N3?oc=5",
+   "date": "Tue, 22 Dec 2026 22:04:16 GMT",
+   "source": "Upstox"
+  },
+  {
    "id": "CBMiX0FVX3lxTE5keDlGRUNHOHBkSl9Cb2lNU2xCY1Z6WjhPVWtMVnVYMFQ4LTBoTWNTRURwYWY2clQ0dGpFN0xzNVpxMUY2UDRxRUlTckhNSkh0MjE1LWgwd3BuY19sc08w",
    "title": "MOLBIO Share Price Today - Molbio Diagnostics on NSE/BSE - scanx.trade",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5keDlGRUNHOHBkSl9Cb2lNU2xCY1Z6WjhPVWtMVnVYMFQ4LTBoTWNTRURwYWY2clQ0dGpFN0xzNVpxMUY2UDRxRUlTckhNSkh0MjE1LWgwd3BuY19sc08w?oc=5",
    "date": "Tue, 22 Dec 2026 19:33:22 GMT",
    "source": "scanx.trade"
-  },
-  {
-   "id": "CBMijwFBVV95cUxQa1NNeFRBVkdOMy10c3A4cTdmZ08tTEZhTXFsckV3azFlTlY4SktWbkRLMmYzZWRLR0R6X2oyOEo3UlVtNGFIQlZQbTlLaUZ1NVZyZ09sUnZSTU9HS0NzZ2pLWjJyX2RsQW9lWU5EVjRRdU9oTjVldjFRS2JPNHpiQ21rb05SZG5uZW9iVm1HOA",
-   "title": "Molbio Diagnostics Ltd. IPO Review - Molbio Diagnostics Ltd. IPO Dates, Issue Price, Subscription and Allotment Status - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa1NNeFRBVkdOMy10c3A4cTdmZ08tTEZhTXFsckV3azFlTlY4SktWbkRLMmYzZWRLR0R6X2oyOEo3UlVtNGFIQlZQbTlLaUZ1NVZyZ09sUnZSTU9HS0NzZ2pLWjJyX2RsQW9lWU5EVjRRdU9oTjVldjFRS2JPNHpiQ21rb05SZG5uZW9iVm1HOA?oc=5",
-   "date": "Wed, 16 Dec 2026 22:34:00 GMT",
-   "source": "The Economic Times"
-  },
-  {
-   "id": "CBMibkFVX3lxTFBNNXZWdWRSTEdkTFZlal93QXdseVI1bm5BT0R2WVhlRHl3cG53QTktUHRLejBhOVZjNjZJZ0hmV1pzQXQ1eFhMOWFENHZOVVppd192SGJwOUNHeTFvaGFRc1VubWpQNUc0VWVpY0N3",
-   "title": "MOLBIO DIAGNOSTICS LTD Share Price - Upstox",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNNXZWdWRSTEdkTFZlal93QXdseVI1bm5BT0R2WVhlRHl3cG53QTktUHRLejBhOVZjNjZJZ0hmV1pzQXQ1eFhMOWFENHZOVVppd192SGJwOUNHeTFvaGFRc1VubWpQNUc0VWVpY0N3?oc=5",
-   "date": "Mon, 21 Dec 2026 14:24:10 GMT",
-   "source": "Upstox"
   },
   {
    "id": "CBMiiAFBVV95cUxOaG1OdGR1MHZ5QXFxQTlFbTlEdkZ6Z182QU54QjVDSzRCTHJKTVdUb2lBdFVYVWwxOENxaWFaSnJFNUZuU1dPWWFnZFUtbW5WX1pjWVliU1d4MzFkSF9aejh6a3J4aW5IaXlyYlBmOG1sVHgxRG5OV3BwTFhlQm9RUVNTUkZzSWky",
@@ -746,10 +737,10 @@
    "source": "CNBC TV18"
   },
   {
-   "id": "CBMixgFBVV95cUxORkd5eEtKQU1Cel9rMFNaNGNReWpqTjBrQUY5QW9iVUFNR1RLQ0FxM2lDWTQ5bmlucVdLQVhrWjE2LVgzYVRfNDljT19zcWdCZm5rekVpT0dLOGlta3NjWk5GcUlQaWU4QnRUUjJCYVp0ZEV0aWR5Mjk1TGxpQmJIelNzTFFqdEFkVlNOZHUxaUY0QmxpMHlWSUVCWGx5T0RQMUZpVzE2Q1lVdTltUDRSRzFsTkdfVm81dmJpaGpsazN2aFhkbVE",
-   "title": "Molbio Diagnostics Q1FY27 net profit up 523% to ₹52.7 crore on deferred exports - scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORkd5eEtKQU1Cel9rMFNaNGNReWpqTjBrQUY5QW9iVUFNR1RLQ0FxM2lDWTQ5bmlucVdLQVhrWjE2LVgzYVRfNDljT19zcWdCZm5rekVpT0dLOGlta3NjWk5GcUlQaWU4QnRUUjJCYVp0ZEV0aWR5Mjk1TGxpQmJIelNzTFFqdEFkVlNOZHUxaUY0QmxpMHlWSUVCWGx5T0RQMUZpVzE2Q1lVdTltUDRSRzFsTkdfVm81dmJpaGpsazN2aFhkbVE?oc=5",
-   "date": "Sat, 19 Dec 2026 05:26:40 GMT",
+   "id": "CBMiugFBVV95cUxPM2NBNEJVbVEyMk5ucVFzRElXUlN4UGhqUXlJeFlTMVBfdDZLeDNBN2NvYUJLZXJtWVlxLWVsekJwXzJxQjQwRnVPYjhzd3BwNDFHbmxibGtJcFZlV3phaldxUDBZbWF2NnNtT1RGQUFzdXZicktIY1hKcmQxamwwR0NYWlBJZmJ3VllEMzZGd1B4TnpWMkRONVRVRUdQRl9ZQWRDLU43NVJrRWhwU3N1RGZubTI5LXJCVGc",
+   "title": "Kotak Mahindra Mutual Fund crosses 5% stake in Molbio Diagnostics - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM2NBNEJVbVEyMk5ucVFzRElXUlN4UGhqUXlJeFlTMVBfdDZLeDNBN2NvYUJLZXJtWVlxLWVsekJwXzJxQjQwRnVPYjhzd3BwNDFHbmxibGtJcFZlV3phaldxUDBZbWF2NnNtT1RGQUFzdXZicktIY1hKcmQxamwwR0NYWlBJZmJ3VllEMzZGd1B4TnpWMkRONVRVRUdQRl9ZQWRDLU43NVJrRWhwU3N1RGZubTI5LXJCVGc?oc=5",
+   "date": "Tue, 22 Dec 2026 04:12:32 GMT",
    "source": "scanx.trade"
   },
   {
@@ -758,13 +749,6 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX21LazVKbjY3TU9tcWw2MnJ5MjYwZmZ2MmhDU1RoRU10QkFicXN5c0ktd3YxR1JlQXlSV01nY1NBLUZZdWVsZjExeUk2aUlTSnBvLWxSbEFPM3RsdDlFZ19oUEpFdTBtV2NmMDg4aHhOSF9WTlM5dm9nZUJIWWMwRVBPUFhyWWx6SUotdTEyXzhCZzQ?oc=5",
    "date": "Wed, 16 Sep 2026 07:00:00 GMT",
    "source": "Kotak Neo"
-  },
-  {
-   "id": "CBMifkFVX3lxTE5EWWFyemZWcEE0MHZabS1YeXN5R01KWG12azd1Sm9BV2MyX3hZaVV3T0lnV0hLTkRELWFmTDJfajJHSXFPX0RWZzhEVVhwRjIxY2tjMjFTVmZORGxxd2lCdmZqZXZqQWxLejFYNmY3dngwODdJZkF2UzJrbE5Cdw",
-   "title": "MOLBIO Share Price Today - MOLBIO DIAGNOSTICS LTD Stock Price Live NSE/BSE - Univest",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5EWWFyemZWcEE0MHZabS1YeXN5R01KWG12azd1Sm9BV2MyX3hZaVV3T0lnV0hLTkRELWFmTDJfajJHSXFPX0RWZzhEVVhwRjIxY2tjMjFTVmZORGxxd2lCdmZqZXZqQWxLejFYNmY3dngwODdJZkF2UzJrbE5Cdw?oc=5",
-   "date": "Wed, 16 Dec 2026 09:51:10 GMT",
-   "source": "Univest"
   },
   {
    "id": "CBMizwFBVV95cUxPc2Zaa3JiSWtoajdxdm1VRGxGS0lxUk4tNGhjaFp4TnUxMEU5aTJtU09odk9qb0xLeDVsdEltWGdPT25nQ3FfSVpuTXR4TnFyWG9XVl9UazQ5empjcFZUMXZlcTZza19lM1dkQlZxa3NUVTJrV0c4ck9qSFpYenBZSk9zQ2lPS0lmSWZYNVJOeFpLQW11cmRtdmJqQmhNcXJJWHVqelhUejZlUUJ0b21GenVaVTBRY29NM3N4WFpPZi1CV2RoYk1XZW5lUDU4VzjSAdQBQVVfeXFMTUVEVXBXdk5zQjhPVmpjRk9OUFNvZjQ3dUNaZ1lrOE40bm92aFgwcXppazBwRUFvSW5WT2hvdzVEQmU1dDRHb1dIN0hPcGtWeTNHbzNmUTVsWG92VG1JRE9IMGtDUzRZN0h0ZHdWTC1IaDFRMDgwUjY4WUlDTF9DZDVOb0tub1VrR3p0U3ZnX0QxN0Z3UTBUWmdmRXU2TWs1Qmh2UGZpNWxPd1IyeGFfSU8xLWV5ZkktWXl3QjE4eTRXSGVIazRxRDdoVXp1eFlNbURZYks",
@@ -900,14 +884,17 @@
  ],
  "reports": [],
  "data_flags": [
-  "5-year view not fully verifiable",
   "EV/FCF n/a (free cash flow negative, near zero or missing)",
   "Historical P/E not computable",
+  "Historical valuation multiples (P/E, EV/FCF) not computable",
   "Not meaningful: no P/E anchor (neither own history nor a sector median)",
+  "Only 4 years of financial statements available; 5-year track record unverified",
   "Only 4 years of statements available (Yahoo gives ~4); 5-year view not verifiable",
   "Promoter pledge not verified",
+  "Promoter shareholding and pledge percentage not available",
   "Promoter shareholding not verified from an NSE shareholding-pattern source",
   "UNVERIFIED: P/E anchor is the sector median, not the stock's own history",
+  "UNVERIFIED: Segment-wise device vs reagent revenue split and 5-year industry growth rate",
   "Yahoo insider ownership is not a substitute for Indian promoter shareholding"
  ],
  "verdict": {

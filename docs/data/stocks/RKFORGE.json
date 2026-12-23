@@ -1,6 +1,6 @@
 {
  "symbol": "RKFORGE",
- "updated": "2026-12-23T18:22+05:30",
+ "updated": "2026-12-23T20:58+05:30",
  "added": "2026-12-16",
  "info": {
   "name": "Ramkrishna Forgings Limited",
@@ -1652,7 +1652,7 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 890.0,
+  "price": 888.3,
   "dots": [
    -2,
    -2,
@@ -1661,7 +1661,7 @@
    1
   ],
   "positive": 3,
-  "reason": "Gate ✗ · RSI 63 · Wave wave 1/5 · Value -41%",
+  "reason": "Gate ✗ · RSI 64 · Wave wave 1/5 · Value -41%",
   "caps": [
    "quality veto: fails gate: ROE 6% < 15%"
   ],
@@ -1671,8 +1671,8 @@
   "wave": "up wave 1 of 5 (new impulse)",
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-22",
-   "built_at": "2026-12-23T14:45+05:30",
+   "session_date": "2026-12-23",
+   "built_at": "2026-12-23T20:07+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

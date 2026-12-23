@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:22+05:30",
+ "updated": "2026-12-23T20:58+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
@@ -36,7 +36,7 @@
    "upside": null,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-23T18:22+05:30"
+   "updated": "2026-12-23T20:57+05:30"
   },
   {
    "symbol": "AEQUS",
@@ -56,14 +56,14 @@
     "dividend": 0
    },
    "verdict": "AVOID",
-   "verdict_reason": "Gate ✗ · RSI 60 · Wave wave 3/5",
+   "verdict_reason": "Gate ✗ · RSI 57 · Wave wave 3/5",
    "verdict_caps": [
     "quality veto: fails gate: ROE -18% < 15%"
    ],
    "verdict_plan": null,
    "verdict_source": {
-    "session_date": "2026-12-22",
-    "built_at": "2026-12-23T14:45+05:30",
+    "session_date": "2026-12-23",
+    "built_at": "2026-12-23T20:07+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "AVOID",
@@ -77,7 +77,7 @@
    "upside": null,
    "red_flags": 2,
    "results": null,
-   "updated": "2026-12-23T18:22+05:30"
+   "updated": "2026-12-23T20:58+05:30"
   },
   {
    "symbol": "MOTILALOFS",
@@ -97,25 +97,25 @@
     "dividend": 0
    },
    "verdict": "BUY",
-   "verdict_reason": "Gate ✓ · RSI 63 · Wave wave 1/5 · Value -50%",
+   "verdict_reason": "Gate ✓ · RSI 64 · Wave wave 1/5 · Value -50%",
    "verdict_caps": [],
    "verdict_plan": {
-    "entry": 1305.8,
+    "entry": 1306.9,
     "entry_type": "buy at the next open (limit 1% above close)",
-    "stop": 1219.36,
-    "target1": 1478.69,
-    "target2": 1565.13,
+    "stop": 1220.46,
+    "target1": 1479.79,
+    "target2": 1566.23,
     "target2_basis": "3R",
     "risk_pct": 6.6,
     "size_hint_qty": 57,
-    "size_hint_value": 74431,
+    "size_hint_value": 74493,
     "size_basis": "1% of Rs 500,000 at risk, max 15% per stock",
     "invalidation": 886.75,
     "invalidation_basis": "wave count"
    },
    "verdict_source": {
-    "session_date": "2026-12-22",
-    "built_at": "2026-12-23T14:45+05:30",
+    "session_date": "2026-12-23",
+    "built_at": "2026-12-23T20:07+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Despite solid revenue growth, weak cash conversion and high leverage make this an AVOID.",
@@ -129,7 +129,7 @@
    "upside": -36.9,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-23T18:22+05:30"
+   "updated": "2026-12-23T20:58+05:30"
   },
   {
    "symbol": "HDFCBANK",
@@ -149,14 +149,14 @@
     "dividend": 3
    },
    "verdict": "AVOID",
-   "verdict_reason": "Gate ✗ · RSI 59 · Wave wave 1/5 · Value -54%",
+   "verdict_reason": "Gate ✗ · RSI 60 · Wave wave 1/5 · Value -54%",
    "verdict_caps": [
     "quality veto: fails gate: ROE 11% < 15%"
    ],
    "verdict_plan": null,
    "verdict_source": {
-    "session_date": "2026-12-22",
-    "built_at": "2026-12-23T14:45+05:30",
+    "session_date": "2026-12-23",
+    "built_at": "2026-12-23T20:07+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "HDFC Bank trades near fair historical valuation levels with stable long-term prospects, making it a HOLD-WATCH.",
@@ -170,7 +170,7 @@
    "upside": -56.1,
    "red_flags": 0,
    "results": "2027-01-16",
-   "updated": "2026-12-23T18:22+05:30"
+   "updated": "2026-12-23T20:58+05:30"
   },
   {
    "symbol": "RBA",
@@ -190,14 +190,14 @@
     "dividend": 0
    },
    "verdict": "AVOID",
-   "verdict_reason": "Gate ✗ · RSI 44 · Wave down wave 3/5 · Value -83%",
+   "verdict_reason": "Gate ✗ · RSI 42 · Wave down wave 3/5 · Value -83%",
    "verdict_caps": [
     "quality veto: fails gate: ROE -13% < 15%; D/E 1.2x too high"
    ],
    "verdict_plan": null,
    "verdict_source": {
-    "session_date": "2026-12-22",
-    "built_at": "2026-12-23T14:45+05:30",
+    "session_date": "2026-12-23",
+    "built_at": "2026-12-23T20:07+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "High debt and negative returns make this business too risky for capital deployment. AVOID",
@@ -211,7 +211,7 @@
    "upside": null,
    "red_flags": 3,
    "results": null,
-   "updated": "2026-12-23T18:22+05:30"
+   "updated": "2026-12-23T20:58+05:30"
   },
   {
    "symbol": "RKFORGE",
@@ -231,14 +231,14 @@
     "dividend": 0
    },
    "verdict": "AVOID",
-   "verdict_reason": "Gate ✗ · RSI 63 · Wave wave 1/5 · Value -41%",
+   "verdict_reason": "Gate ✗ · RSI 64 · Wave wave 1/5 · Value -41%",
    "verdict_caps": [
     "quality veto: fails gate: ROE 6% < 15%"
    ],
    "verdict_plan": null,
    "verdict_source": {
-    "session_date": "2026-12-22",
-    "built_at": "2026-12-23T14:45+05:30",
+    "session_date": "2026-12-23",
+    "built_at": "2026-12-23T20:07+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "With returns below cost of capital, negative cash generation, and a bloated 86.9x P/E, this stock offers terrible risk-reward: AVOID.",
@@ -252,7 +252,7 @@
    "upside": -38.6,
    "red_flags": 4,
    "results": null,
-   "updated": "2026-12-23T18:22+05:30"
+   "updated": "2026-12-23T20:58+05:30"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "symbol": "RBA",
- "updated": "2026-12-23T18:22+05:30",
+ "updated": "2026-12-23T20:58+05:30",
  "added": "2026-12-14",
  "info": {
   "name": "Restaurant Brands Asia Limited",
@@ -1639,7 +1639,7 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 88.36,
+  "price": 88.42,
   "dots": [
    -2,
    -1,
@@ -1648,7 +1648,7 @@
    2
   ],
   "positive": 1,
-  "reason": "Gate ✗ · RSI 44 · Wave down wave 3/5 · Value -83%",
+  "reason": "Gate ✗ · RSI 42 · Wave down wave 3/5 · Value -83%",
   "caps": [
    "quality veto: fails gate: ROE -13% < 15%; D/E 1.2x too high"
   ],
@@ -1658,8 +1658,8 @@
   "wave": "down wave 3 of 5 (early, below the wave-1 top)",
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-22",
-   "built_at": "2026-12-23T14:45+05:30",
+   "session_date": "2026-12-23",
+   "built_at": "2026-12-23T20:07+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

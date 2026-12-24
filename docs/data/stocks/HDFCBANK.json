@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-24T18:26+05:30",
+ "updated": "2026-12-24T20:50+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -1625,7 +1625,7 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 859.95,
+  "price": 859.8,
   "dots": [
    -2,
    -1,
@@ -1634,7 +1634,7 @@
    2
   ],
   "positive": 2,
-  "reason": "Gate ✗ · RSI 60 · Wave wave 1/5 · Value -54%",
+  "reason": "Gate ✗ · RSI 56 · Wave wave 1/5 · Value -54%",
   "caps": [
    "quality veto: fails gate: ROE 11% < 15%"
   ],
@@ -1644,8 +1644,8 @@
   "wave": "up wave 1 of 5 (new impulse)",
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-23",
-   "built_at": "2026-12-24T15:02+05:30",
+   "session_date": "2026-12-24",
+   "built_at": "2026-12-24T20:07+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

@@ -1,6 +1,6 @@
 {
  "symbol": "MOTILALOFS",
- "updated": "2026-12-24T18:26+05:30",
+ "updated": "2026-12-24T20:50+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Motilal Oswal Financial Services Limited",
@@ -1648,7 +1648,7 @@
  ],
  "verdict": {
   "verdict": "BUY",
-  "price": 1290.8,
+  "price": 1289.4,
   "dots": [
    2,
    -1,
@@ -1657,18 +1657,18 @@
    1
   ],
   "positive": 4,
-  "reason": "Gate ✓ · RSI 64 · Wave wave 1/5 · Value -50%",
+  "reason": "Gate ✓ · RSI 60 · Wave wave 1/5 · Value -50%",
   "caps": [],
   "plan": {
-   "entry": 1290.8,
+   "entry": 1289.4,
    "entry_type": "buy at the next open (limit 1% above close)",
-   "stop": 1207.87,
-   "target1": 1456.66,
-   "target2": 1539.59,
+   "stop": 1206.47,
+   "target1": 1455.26,
+   "target2": 1538.19,
    "target2_basis": "3R",
    "risk_pct": 6.4,
    "size_hint_qty": 58,
-   "size_hint_value": 74866,
+   "size_hint_value": 74785,
    "size_basis": "1% of Rs 500,000 at risk, max 15% per stock",
    "invalidation": 886.75,
    "invalidation_basis": "wave count"
@@ -1678,8 +1678,8 @@
   "wave": "up wave 1 of 5 (new impulse)",
   "invalidation": 886.75,
   "source": {
-   "session_date": "2026-12-23",
-   "built_at": "2026-12-24T15:02+05:30",
+   "session_date": "2026-12-24",
+   "built_at": "2026-12-24T20:07+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

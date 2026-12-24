@@ -1,6 +1,6 @@
 {
  "symbol": "AEQUS",
- "updated": "2026-12-24T18:26+05:30",
+ "updated": "2026-12-24T20:50+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
@@ -1615,7 +1615,7 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 235.39,
+  "price": 235.11,
   "dots": [
    -2,
    1,
@@ -1624,7 +1624,7 @@
    1
   ],
   "positive": 2,
-  "reason": "Gate ✗ · RSI 57 · Wave unclear",
+  "reason": "Gate ✗ · RSI 52 · Wave unclear",
   "caps": [
    "quality veto: fails gate: ROE -18% < 15%"
   ],
@@ -1634,8 +1634,8 @@
   "wave": null,
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-23",
-   "built_at": "2026-12-24T15:02+05:30",
+   "session_date": "2026-12-24",
+   "built_at": "2026-12-24T20:07+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

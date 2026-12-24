@@ -180,32 +180,36 @@
   "106894312",
   "106894242",
   "106894240",
-  "106895262"
+  "106895262",
+  "106896612",
+  "106896544",
+  "106896747",
+  "106897235"
  ],
  "status": {
   "MOLBIO": {
    "darvas": "in box",
-   "close": NaN,
+   "close": 1497.2,
    "setup": "avoid"
   },
   "AEQUS": {
    "darvas": "forming",
-   "close": NaN,
+   "close": 235.11,
    "setup": "avoid"
   },
   "MOTILALOFS": {
    "darvas": "in box",
-   "close": NaN,
+   "close": 1289.4,
    "setup": "wait"
   },
   "HDFCBANK": {
    "darvas": "in box",
-   "close": NaN,
+   "close": 859.8,
    "setup": "avoid"
   },
   "RBA": {
    "darvas": "in box",
-   "close": NaN,
+   "close": 89.15,
    "setup": "avoid"
   },
   "ARK": {
@@ -215,7 +219,7 @@
   },
   "RKFORGE": {
    "darvas": "forming",
-   "close": NaN,
+   "close": 878.45,
    "setup": "avoid"
   }
  },

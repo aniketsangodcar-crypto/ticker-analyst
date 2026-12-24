@@ -1,6 +1,6 @@
 {
  "symbol": "RBA",
- "updated": "2026-12-24T01:21+05:30",
+ "updated": "2026-12-24T16:57+05:30",
  "added": "2026-12-14",
  "info": {
   "name": "Restaurant Brands Asia Limited",
@@ -272,41 +272,45 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 44.1,
-  "macd": 0.61,
-  "macd_signal": 0.91,
-  "macd_histogram": -0.3,
-  "atr": 3.71,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 89.15,
+  "rsi14": 43.6,
+  "macd": -0.08,
+  "macd_signal": 0.64,
+  "macd_histogram": -0.73,
+  "atr": 3.73,
+  "dma50": 91.09,
+  "dma200": 80.05,
   "high_52w": 111.15,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.76,
+  "pct_from_52w_high": -19.8,
+  "volume_vs_avg": 0.21,
   "trend": "sideways",
   "darvas": {
    "status": "in box",
    "top": 101.0,
    "bottom": 85.5,
-   "days_in_box": 31,
+   "days_in_box": 32,
    "last_break": {
     "date": "2026-09-18",
     "type": "breakdown",
     "level": 95.17,
-    "bars_ago": 64
+    "bars_ago": 65
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   93.93,
+   97.0,
+   99.45
+  ],
+  "support_zones": [
+   85.5,
+   84.06,
+   80.05
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE -13% < 15%; D/E 1.2x too high)"
   },
   "chart": [
-   {
-    "d": "2025-12-18",
-    "c": 62.83
-   },
    {
     "d": "2025-12-19",
     "c": 66.47
@@ -1301,7 +1305,11 @@
    },
    {
     "d": "2026-12-23",
-    "c": NaN
+    "c": 88.42
+   },
+   {
+    "d": "2026-12-24",
+    "c": 89.15
    }
   ]
  },
@@ -1626,7 +1634,7 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 88.42,
+  "price": 89.06,
   "dots": [
    -2,
    -1,
@@ -1646,7 +1654,7 @@
   "invalidation": null,
   "source": {
    "session_date": "2026-12-23",
-   "built_at": "2026-12-23T23:00+05:30",
+   "built_at": "2026-12-24T15:02+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

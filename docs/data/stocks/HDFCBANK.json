@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-24T01:19+05:30",
+ "updated": "2026-12-24T16:57+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -299,41 +299,44 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 59.4,
-  "macd": 19.99,
-  "macd_signal": 23.76,
-  "macd_histogram": -3.77,
-  "atr": 15.56,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 859.8,
+  "rsi14": 56.4,
+  "macd": 16.36,
+  "macd_signal": 22.01,
+  "macd_histogram": -5.65,
+  "atr": 14.51,
+  "dma50": 800.62,
+  "dma200": 772.93,
   "high_52w": 1006.4,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.6,
-  "trend": "sideways",
+  "pct_from_52w_high": -14.6,
+  "volume_vs_avg": 0.48,
+  "trend": "up",
   "darvas": {
    "status": "in box",
    "top": 886.3,
    "bottom": 858.0,
-   "days_in_box": 1,
+   "days_in_box": 2,
    "last_break": {
     "date": "2026-10-26",
     "type": "breakdown",
     "level": 690.5,
-    "bars_ago": 40
+    "bars_ago": 41
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   886.3,
+   994.0
+  ],
+  "support_zones": [
+   846.0,
+   800.62,
+   762.25
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 11% < 15%)"
   },
   "chart": [
-   {
-    "d": "2025-12-18",
-    "c": 979.7
-   },
    {
     "d": "2025-12-19",
     "c": 985.5
@@ -1328,7 +1331,11 @@
    },
    {
     "d": "2026-12-23",
-    "c": NaN
+    "c": 865.0
+   },
+   {
+    "d": "2026-12-24",
+    "c": 859.8
    }
   ]
  },
@@ -1404,7 +1411,7 @@
  "results_date": {
   "date": "2027-01-16",
   "purpose": "Board Meeting Intimation HDFC BANK LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to in",
-  "days_away": 24
+  "days_away": 23
  },
  "insiders": {
   "buy_cr": 0.0,
@@ -1618,7 +1625,7 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 865.0,
+  "price": 859.95,
   "dots": [
    -2,
    -1,
@@ -1633,12 +1640,12 @@
   ],
   "plan": null,
   "change": null,
-  "fund_asof": "2026-12-17",
+  "fund_asof": "2026-12-23",
   "wave": "up wave 1 of 5 (new impulse)",
   "invalidation": null,
   "source": {
    "session_date": "2026-12-23",
-   "built_at": "2026-12-23T23:00+05:30",
+   "built_at": "2026-12-24T15:02+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

@@ -1,3 +1,5 @@
+> **Moved.** This tool now lives in [wave-screener](https://github.com/aniketsangodcar-crypto/wave-screener/tree/main/tools/ticker) and at https://aniketsangodcar-crypto.github.io/wave-screener/ticker/. This repo is kept for its history.
+
 # Ticker Analyst (NSE)
 
 A white, clean GitHub Pages watchlist. Every stock gets grilled with 10 skeptical-investor questions, then watched 4× a day. Everything is pushed to Telegram.

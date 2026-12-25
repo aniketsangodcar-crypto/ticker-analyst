@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-25T17:01+05:30",
+ "updated": "2026-12-25T18:20+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -1424,6 +1424,13 @@
  },
  "news": [
   {
+   "id": "CBMiUkFVX3lxTFB4T1ljYzY5SDZVU29BRE5xSGFhZkpvLVBHc0ZFalo1M3VldjNmVS1sbGpKMUIwRTY3YzFVMHFLcHJwZUMzU3J4VnpxM2dpR2tCdlE",
+   "title": "HDFC Bank Limited ADR (NYSE: HDB) Share Price, HDB Stock News, HDB Share Price & Updates - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4T1ljYzY5SDZVU29BRE5xSGFhZkpvLVBHc0ZFalo1M3VldjNmVS1sbGpKMUIwRTY3YzFVMHFLcHJwZUMzU3J4VnpxM2dpR2tCdlE?oc=5",
+   "date": "Wed, 16 Dec 2026 21:00:00 GMT",
+   "source": "Kalkine"
+  },
+  {
    "id": "CBMiYkFVX3lxTE1haXVDV2V3Wm5yQXBKZFJjZjkyQ0syd3BZWnRJZmo5UEdhckVTeTViZWtfVnkyRF9LVGRwSXZwMEo4Q1lUSDZfUzFlQmM1bEJhaFZEMXhSRHQ3S0h0THNBdXBB",
    "title": "HDFC Bank Share Price - Live NSE: HDFCBANK Stock Price & Chart - Upstox",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1haXVDV2V3Wm5yQXBKZFJjZjkyQ0syd3BZWnRJZmo5UEdhckVTeTViZWtfVnkyRF9LVGRwSXZwMEo4Q1lUSDZfUzFlQmM1bEJhaFZEMXhSRHQ3S0h0THNBdXBB?oc=5",
@@ -1653,7 +1660,7 @@
   "invalidation": null,
   "source": {
    "session_date": "2026-12-24",
-   "built_at": "2026-12-25T15:07+05:30",
+   "built_at": "2026-12-25T17:09+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

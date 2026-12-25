@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:19+05:30",
+ "updated": "2026-12-26T01:03+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
@@ -36,7 +36,7 @@
    "upside": null,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-25T22:19+05:30"
+   "updated": "2026-12-26T00:58+05:30"
   },
   {
    "symbol": "AEQUS",
@@ -66,18 +66,18 @@
     "built_at": "2026-12-25T21:44+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Weak fundamentals and continuous cash burns make this an AVOID.",
+   "ai_view": "Heavy cash burn and persistent net losses make this an AVOID.",
    "checks": {
     "passed": 1,
-    "answered": 5
+    "answered": 4
    },
    "valuation_method": "P/E band vs history/sector, adjusted for growth",
    "pe": null,
    "fair_value": null,
    "upside": null,
-   "red_flags": 2,
+   "red_flags": 1,
    "results": null,
-   "updated": "2026-12-25T22:19+05:30"
+   "updated": "2026-12-26T00:58+05:30"
   },
   {
    "symbol": "MOTILALOFS",
@@ -118,10 +118,10 @@
     "built_at": "2026-12-25T21:44+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Elevated debt, negative cash conversion, and a base DCF value well below current price warrant caution; HOLD-WATCH.",
+   "ai_view": "Given the cash flow disconnect and rich valuation, our stance is HOLD-WATCH.",
    "checks": {
-    "passed": 3,
-    "answered": 4
+    "passed": 2,
+    "answered": 3
    },
    "valuation_method": "P/E vs history on through-cycle earnings, adjusted for AUM/revenue growth",
    "pe": 29.3,
@@ -129,7 +129,7 @@
    "upside": -36.4,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-25T22:19+05:30"
+   "updated": "2026-12-26T00:59+05:30"
   },
   {
    "symbol": "HDFCBANK",
@@ -159,10 +159,10 @@
     "built_at": "2026-12-25T21:44+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "With EPS expanding at just 1.0% and returns on equity lagging funding costs, the stock warrants a HOLD-WATCH.",
+   "ai_view": "Given the solid cash generation offset by integration noise, the stance is HOLD-WATCH.",
    "checks": {
-    "passed": 4,
-    "answered": 4
+    "passed": 3,
+    "answered": 3
    },
    "valuation_method": "P/B justified by ROE and credit cost (residual income)",
    "pe": 18.8,
@@ -170,7 +170,7 @@
    "upside": -55.8,
    "red_flags": 0,
    "results": "2027-01-16",
-   "updated": "2026-12-25T22:19+05:30"
+   "updated": "2026-12-26T01:01+05:30"
   },
   {
    "symbol": "RBA",
@@ -200,18 +200,18 @@
     "built_at": "2026-12-25T21:44+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Heavy leverage and negative returns make this business too risky for capital deployment, AVOID.",
+   "ai_view": "Heavy debt and continuous losses make this an AVOID.",
    "checks": {
     "passed": 1,
-    "answered": 5
+    "answered": 4
    },
    "valuation_method": "Free-cash-flow DCF (growth capped, faded)",
    "pe": null,
    "fair_value": null,
    "upside": null,
-   "red_flags": 3,
+   "red_flags": 2,
    "results": null,
-   "updated": "2026-12-25T22:19+05:30"
+   "updated": "2026-12-26T01:02+05:30"
   },
   {
    "symbol": "RKFORGE",
@@ -241,18 +241,18 @@
     "built_at": "2026-12-25T21:44+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "AVOID",
+   "ai_view": "Heavy debt and value destruction make this a clear AVOID.",
    "checks": {
     "passed": 2,
-    "answered": 7
+    "answered": 6
    },
    "valuation_method": "Mid-cycle earnings x through-cycle sector P/E",
    "pe": 86.5,
    "fair_value": 542.0,
    "upside": -38.3,
-   "red_flags": 4,
+   "red_flags": 3,
    "results": null,
-   "updated": "2026-12-25T22:19+05:30"
+   "updated": "2026-12-26T01:03+05:30"
   }
  ]
 }

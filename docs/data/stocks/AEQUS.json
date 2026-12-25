@@ -1,6 +1,6 @@
 {
  "symbol": "AEQUS",
- "updated": "2026-12-25T01:13+05:30",
+ "updated": "2026-12-25T17:01+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
@@ -258,18 +258,18 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 56.9,
-  "macd": 0.93,
-  "macd_signal": -0.55,
-  "macd_histogram": 1.48,
+  "close": 235.11,
+  "rsi14": 52.2,
+  "macd": 1.03,
+  "macd_signal": -0.53,
+  "macd_histogram": 1.56,
   "atr": 9.18,
-  "dma50": NaN,
-  "dma200": NaN,
+  "dma50": 232.66,
+  "dma200": 214.05,
   "high_52w": 294.7,
-  "pct_from_52w_high": NaN,
+  "pct_from_52w_high": -20.2,
   "volume_vs_avg": 0.48,
-  "trend": "sideways",
+  "trend": "up",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -282,8 +282,16 @@
     "bars_ago": 47
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   246.0,
+   256.2,
+   271.21
+  ],
+  "support_zones": [
+   232.66,
+   216.62,
+   213.41
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE -18% < 15%)"
@@ -1287,7 +1295,7 @@
    },
    {
     "d": "2026-12-24",
-    "c": NaN
+    "c": 235.11
    }
   ]
  },
@@ -1375,6 +1383,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMibkFVX3lxTFBqQ3NjZ2paU0JrQlNVY0JELTFuUGNueGdOZjJkQ2o2NGI0dkZ4b0FZTW9Id21BNUlRcmx1VjRTWFMxVlVNbklEZGhSUzVxQlplVkhrcVZhOHA4TUIzTDJIREpCYTNvRGJLc3ZtQVpB",
+   "title": "Aequs Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqQ3NjZ2paU0JrQlNVY0JELTFuUGNueGdOZjJkQ2o2NGI0dkZ4b0FZTW9Id21BNUlRcmx1VjRTWFMxVlVNbklEZGhSUzVxQlplVkhrcVZhOHA4TUIzTDJIREpCYTNvRGJLc3ZtQVpB?oc=5",
+   "date": "Tue, 22 Dec 2026 08:00:00 GMT",
+   "source": "NDTV Profit"
+  },
   {
    "id": "CBMisgFBVV95cUxPSnRSUV9PczIyTzhmejJYTFd0X29KckJRVnhVOGY4VnVKRUFRbE1kbnBFVTZ5dzhxX0tPNS1tazhZMG1hZnpWOEkyaVNIeHNjWnFoc2I3MVhFMUFLUEFzR3hHUXRvMUZZd1JBdFdVa3BNUXF5ZExobWZEZTBVMnUxNngzREdfdFpaN014Y0N6WmRReVJ1TDVSU2dLVXY3WnZiRjJmeHFWV0hfVEdLQTh1Qy13",
    "title": "Aequs revenue surges 55% in Q1FY27 as aerospace order book crosses USD 1 billion - scanx.trade",
@@ -1627,7 +1642,7 @@
   "invalidation": null,
   "source": {
    "session_date": "2026-12-24",
-   "built_at": "2026-12-24T23:00+05:30",
+   "built_at": "2026-12-25T15:07+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

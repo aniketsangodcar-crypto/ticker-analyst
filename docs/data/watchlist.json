@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T01:19+05:30",
+ "updated": "2026-12-25T17:01+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
    "name": "Molbio Diagnostics Limited",
    "sector": "Healthcare",
    "added": "2026-12-12",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
+   "price": 1497.2,
+   "pct_from_52w_high": -11.2,
    "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
@@ -36,15 +36,15 @@
    "upside": null,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-25T01:11+05:30"
+   "updated": "2026-12-25T17:00+05:30"
   },
   {
    "symbol": "AEQUS",
    "name": "Aequs Limited",
    "sector": "Industrials",
    "added": "2026-12-12",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
+   "price": 235.11,
+   "pct_from_52w_high": -20.2,
    "darvas": "forming",
    "setup": "avoid",
    "trigger": null,
@@ -63,7 +63,7 @@
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-24",
-    "built_at": "2026-12-24T23:00+05:30",
+    "built_at": "2026-12-25T15:07+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Weak fundamentals and continuous cash burns make this an AVOID.",
@@ -77,15 +77,15 @@
    "upside": null,
    "red_flags": 2,
    "results": null,
-   "updated": "2026-12-25T01:13+05:30"
+   "updated": "2026-12-25T17:01+05:30"
   },
   {
    "symbol": "MOTILALOFS",
    "name": "Motilal Oswal Financial Services Limited",
    "sector": "Financial Services",
    "added": "2026-12-12",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
+   "price": 1289.4,
+   "pct_from_52w_high": -3.1,
    "darvas": "in box",
    "setup": "wait",
    "trigger": 1336.65,
@@ -115,7 +115,7 @@
    },
    "verdict_source": {
     "session_date": "2026-12-24",
-    "built_at": "2026-12-24T23:00+05:30",
+    "built_at": "2026-12-25T15:07+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Elevated debt, negative cash conversion, and a base DCF value well below current price warrant caution; HOLD-WATCH.",
@@ -129,15 +129,15 @@
    "upside": -36.4,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-25T01:15+05:30"
+   "updated": "2026-12-25T17:01+05:30"
   },
   {
    "symbol": "HDFCBANK",
    "name": "HDFC Bank Limited",
    "sector": "Financial Services",
    "added": "2026-12-13",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
+   "price": 859.8,
+   "pct_from_52w_high": -14.6,
    "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
@@ -156,7 +156,7 @@
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-24",
-    "built_at": "2026-12-24T23:00+05:30",
+    "built_at": "2026-12-25T15:07+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "With EPS expanding at just 1.0% and returns on equity lagging funding costs, the stock warrants a HOLD-WATCH.",
@@ -170,15 +170,15 @@
    "upside": -55.8,
    "red_flags": 0,
    "results": "2027-01-16",
-   "updated": "2026-12-25T01:17+05:30"
+   "updated": "2026-12-25T17:01+05:30"
   },
   {
    "symbol": "RBA",
    "name": "Restaurant Brands Asia Limited",
    "sector": "Consumer Cyclical",
    "added": "2026-12-14",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
+   "price": 89.15,
+   "pct_from_52w_high": -19.8,
    "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
@@ -197,7 +197,7 @@
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-24",
-    "built_at": "2026-12-24T23:00+05:30",
+    "built_at": "2026-12-25T15:07+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Heavy leverage and negative returns make this business too risky for capital deployment, AVOID.",
@@ -211,15 +211,15 @@
    "upside": null,
    "red_flags": 3,
    "results": null,
-   "updated": "2026-12-25T01:19+05:30"
+   "updated": "2026-12-25T17:01+05:30"
   },
   {
    "symbol": "RKFORGE",
    "name": "Ramkrishna Forgings Limited",
    "sector": "Industrials",
    "added": "2026-12-16",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
+   "price": 878.45,
+   "pct_from_52w_high": -5.6,
    "darvas": "forming",
    "setup": "avoid",
    "trigger": null,
@@ -238,7 +238,7 @@
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-24",
-    "built_at": "2026-12-24T23:00+05:30",
+    "built_at": "2026-12-25T15:07+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "AVOID",
@@ -252,7 +252,7 @@
    "upside": -38.3,
    "red_flags": 4,
    "results": null,
-   "updated": "2026-12-25T01:19+05:30"
+   "updated": "2026-12-25T17:01+05:30"
   }
  ]
 }

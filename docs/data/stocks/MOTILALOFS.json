@@ -1,6 +1,6 @@
 {
  "symbol": "MOTILALOFS",
- "updated": "2026-12-25T01:15+05:30",
+ "updated": "2026-12-25T17:01+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Motilal Oswal Financial Services Limited",
@@ -294,18 +294,18 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 64.1,
-  "macd": 40.53,
-  "macd_signal": 42.86,
-  "macd_histogram": -2.34,
+  "close": 1289.4,
+  "rsi14": 59.5,
+  "macd": 37.79,
+  "macd_signal": 42.32,
+  "macd_histogram": -4.53,
   "atr": 41.46,
-  "dma50": NaN,
-  "dma200": NaN,
+  "dma50": 1160.08,
+  "dma200": 953.39,
   "high_52w": 1330.0,
-  "pct_from_52w_high": NaN,
+  "pct_from_52w_high": -3.1,
   "volume_vs_avg": 0.58,
-  "trend": "sideways",
+  "trend": "up",
   "darvas": {
    "status": "in box",
    "top": 1330.0,
@@ -318,11 +318,17 @@
     "bars_ago": 11
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   1330.0
+  ],
+  "support_zones": [
+   1236.9,
+   1200.7,
+   1160.08
+  ],
   "swing": {
    "setup": "wait",
-   "note": "Trigger nan% away",
+   "note": "Trigger 3.1% away",
    "entry": 1336.65,
    "stop": 1236.9,
    "target": 1536.15,
@@ -1328,7 +1334,7 @@
    },
    {
     "d": "2026-12-24",
-    "c": NaN
+    "c": 1289.4
    }
   ]
  },
@@ -1676,7 +1682,7 @@
   "invalidation": 886.75,
   "source": {
    "session_date": "2026-12-24",
-   "built_at": "2026-12-24T23:00+05:30",
+   "built_at": "2026-12-25T15:07+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

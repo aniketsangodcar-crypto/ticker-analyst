@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:54+05:30",
+ "updated": "2026-12-25T22:19+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
@@ -36,7 +36,7 @@
    "upside": null,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-25T20:54+05:30"
+   "updated": "2026-12-25T22:19+05:30"
   },
   {
    "symbol": "AEQUS",
@@ -63,7 +63,7 @@
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-24",
-    "built_at": "2026-12-25T19:55+05:30",
+    "built_at": "2026-12-25T21:44+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Weak fundamentals and continuous cash burns make this an AVOID.",
@@ -77,7 +77,7 @@
    "upside": null,
    "red_flags": 2,
    "results": null,
-   "updated": "2026-12-25T20:54+05:30"
+   "updated": "2026-12-25T22:19+05:30"
   },
   {
    "symbol": "MOTILALOFS",
@@ -115,7 +115,7 @@
    },
    "verdict_source": {
     "session_date": "2026-12-24",
-    "built_at": "2026-12-25T19:55+05:30",
+    "built_at": "2026-12-25T21:44+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Elevated debt, negative cash conversion, and a base DCF value well below current price warrant caution; HOLD-WATCH.",
@@ -129,7 +129,7 @@
    "upside": -36.4,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-25T20:54+05:30"
+   "updated": "2026-12-25T22:19+05:30"
   },
   {
    "symbol": "HDFCBANK",
@@ -156,7 +156,7 @@
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-24",
-    "built_at": "2026-12-25T19:55+05:30",
+    "built_at": "2026-12-25T21:44+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "With EPS expanding at just 1.0% and returns on equity lagging funding costs, the stock warrants a HOLD-WATCH.",
@@ -170,7 +170,7 @@
    "upside": -55.8,
    "red_flags": 0,
    "results": "2027-01-16",
-   "updated": "2026-12-25T20:54+05:30"
+   "updated": "2026-12-25T22:19+05:30"
   },
   {
    "symbol": "RBA",
@@ -190,14 +190,14 @@
     "dividend": 0
    },
    "verdict": "AVOID",
-   "verdict_reason": "Gate ✗ · RSI 44 · Wave down wave 3/5 · Value -83%",
+   "verdict_reason": "Gate ✗ · RSI 44 · Wave down wave 3/5 · Value -82%",
    "verdict_caps": [
     "quality veto: fails gate: ROE -13% < 15%; D/E 1.2x too high"
    ],
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-24",
-    "built_at": "2026-12-25T19:55+05:30",
+    "built_at": "2026-12-25T21:44+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Heavy leverage and negative returns make this business too risky for capital deployment, AVOID.",
@@ -211,7 +211,7 @@
    "upside": null,
    "red_flags": 3,
    "results": null,
-   "updated": "2026-12-25T20:54+05:30"
+   "updated": "2026-12-25T22:19+05:30"
   },
   {
    "symbol": "RKFORGE",
@@ -231,14 +231,14 @@
     "dividend": 0
    },
    "verdict": "AVOID",
-   "verdict_reason": "Gate ✗ · RSI 61 · Wave wave 1/5 · Value -42%",
+   "verdict_reason": "Gate ✗ · RSI 61 · Wave wave 1/5 · Value -43%",
    "verdict_caps": [
     "quality veto: fails gate: ROE 6% < 15%"
    ],
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-24",
-    "built_at": "2026-12-25T19:55+05:30",
+    "built_at": "2026-12-25T21:44+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "AVOID",
@@ -252,7 +252,7 @@
    "upside": -38.3,
    "red_flags": 4,
    "results": null,
-   "updated": "2026-12-25T20:54+05:30"
+   "updated": "2026-12-25T22:19+05:30"
   }
  ]
 }

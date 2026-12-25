@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-25T20:54+05:30",
+ "updated": "2026-12-25T22:19+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -1655,12 +1655,12 @@
   ],
   "plan": null,
   "change": null,
-  "fund_asof": "2026-12-24",
+  "fund_asof": "2026-12-25",
   "wave": "up wave 1 of 5 (new impulse)",
   "invalidation": null,
   "source": {
    "session_date": "2026-12-24",
-   "built_at": "2026-12-25T19:55+05:30",
+   "built_at": "2026-12-25T21:44+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

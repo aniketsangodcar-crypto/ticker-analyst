@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:48+05:30",
+ "updated": "2026-12-29T05:06+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
@@ -25,18 +25,18 @@
    ],
    "verdict_plan": null,
    "verdict_source": null,
-   "ai_view": "HOLD-WATCH",
+   "ai_view": "A high-growth diagnostic innovator whose triple-digit earnings multiple and tender-dependent cash flows warrant caution, making it a HOLD-WATCH.",
    "checks": {
     "passed": 4,
     "answered": 5
    },
    "valuation_method": "P/E band vs history/sector, adjusted for growth",
-   "pe": 110.9,
+   "pe": 109.1,
    "fair_value": null,
    "upside": null,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-29T01:48+05:30"
+   "updated": "2026-12-29T05:00+05:30"
   },
   {
    "symbol": "AEQUS",
@@ -66,18 +66,18 @@
     "built_at": "2026-12-26T12:28+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Heavy cash burn and persistent net losses make this an AVOID.",
+   "ai_view": "Persistent cash burn and negative returns despite revenue scale make this an AVOID.",
    "checks": {
     "passed": 1,
-    "answered": 4
+    "answered": 5
    },
    "valuation_method": "P/E band vs history/sector, adjusted for growth",
    "pe": null,
    "fair_value": null,
    "upside": null,
-   "red_flags": 1,
+   "red_flags": 2,
    "results": null,
-   "updated": "2026-12-29T01:48+05:30"
+   "updated": "2026-12-29T05:01+05:30"
   },
   {
    "symbol": "MOTILALOFS",
@@ -118,18 +118,18 @@
     "built_at": "2026-12-26T12:28+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Given the cash flow disconnect and rich valuation, our stance is HOLD-WATCH.",
+   "ai_view": "With negative cash conversion and a fair value model showing downside against an in-line valuation, the stock is a HOLD-WATCH.",
    "checks": {
-    "passed": 2,
-    "answered": 3
+    "passed": 3,
+    "answered": 4
    },
    "valuation_method": "P/E vs history on through-cycle earnings, adjusted for AUM/revenue growth",
-   "pe": 29.3,
+   "pe": 29.4,
    "fair_value": 820.0,
-   "upside": -36.4,
+   "upside": -36.7,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-29T01:48+05:30"
+   "updated": "2026-12-29T05:03+05:30"
   },
   {
    "symbol": "HDFCBANK",
@@ -159,18 +159,18 @@
     "built_at": "2026-12-26T12:28+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Given the solid cash generation offset by integration noise, the stance is HOLD-WATCH.",
+   "ai_view": "HOLD-WATCH",
    "checks": {
-    "passed": 3,
-    "answered": 3
+    "passed": 4,
+    "answered": 4
    },
    "valuation_method": "P/B justified by ROE and credit cost (residual income)",
-   "pe": 18.8,
+   "pe": 18.7,
    "fair_value": 380.0,
-   "upside": -55.8,
+   "upside": -55.7,
    "red_flags": 0,
    "results": "2027-01-16",
-   "updated": "2026-12-29T01:48+05:30"
+   "updated": "2026-12-29T05:03+05:30"
   },
   {
    "symbol": "RBA",
@@ -200,18 +200,18 @@
     "built_at": "2026-12-26T12:28+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Heavy debt and continuous losses make this an AVOID.",
+   "ai_view": "Burdened by persistent losses, unproven unit profitability, and heavy debt, this stock is an AVOID.",
    "checks": {
     "passed": 1,
-    "answered": 4
+    "answered": 5
    },
    "valuation_method": "Free-cash-flow DCF (growth capped, faded)",
    "pe": null,
    "fair_value": null,
    "upside": null,
-   "red_flags": 2,
+   "red_flags": 3,
    "results": null,
-   "updated": "2026-12-29T01:48+05:30"
+   "updated": "2026-12-29T05:05+05:30"
   },
   {
    "symbol": "RKFORGE",
@@ -241,18 +241,18 @@
     "built_at": "2026-12-26T12:28+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Heavy debt and value destruction make this a clear AVOID.",
+   "ai_view": "AVOID",
    "checks": {
     "passed": 2,
-    "answered": 6
+    "answered": 7
    },
    "valuation_method": "Mid-cycle earnings x through-cycle sector P/E",
-   "pe": 86.5,
+   "pe": 89.9,
    "fair_value": 542.0,
-   "upside": -38.3,
-   "red_flags": 3,
+   "upside": -40.6,
+   "red_flags": 4,
    "results": null,
-   "updated": "2026-12-29T01:48+05:30"
+   "updated": "2026-12-29T05:06+05:30"
   }
  ]
 }

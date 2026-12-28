@@ -1,17 +1,17 @@
 {
  "symbol": "AEQUS",
- "updated": "2026-12-29T01:48+05:30",
+ "updated": "2026-12-29T05:01+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
   "sector": "Industrials",
   "industry": "Aerospace & Defense",
   "summary": "Aequs Limited, a contract manufacturing company, engages in the provision of integrated products solutions in India, the United States of America, France, Hong Kong, Sweden, United Kingdom, Germany, and internationally. It operates through Aerospace and Consumer segments. The company operates a fully vertically integrated aerospace manufacturing value chain that offers end-to-end manufacturing and integration solutions, such as forging, precision machining, surface engineering, and aero structure assembly. It also manufactures aluminum non-stick and ceramic coating cookware, triply cookware and triply cooker, kitchenware and houseware including cookware, bakeware utensils, cutlery and cutting boards; consumer electronic products comprising of components for portable computers and smart devices; as well as plastic products such as outdoor games/darts, toy vehicles, figures, dolls, role play toys and STEM toys. The company was incorporated in 2000 and is based in Belagavi, India.",
-  "price": 235.11,
-  "market_cap": 153962758144.0,
+  "price": 228.53,
+  "market_cap": 149653815296.0,
   "beta": null,
   "pe": null,
-  "forward_pe": 389.97162,
+  "forward_pe": 379.05753,
   "yahoo_insiders_pct": 0.53137,
   "promoter_pct": null,
   "institutions_pct": 0.17136,
@@ -144,12 +144,11 @@
   "q8": {
    "insider_pct": null,
    "institution_pct": 17.1,
-   "pledge_pct": null,
+   "pledge_pct": 24.43,
    "aligned": null,
    "flags": [
     "Promoter shareholding not verified from an NSE shareholding-pattern source",
-    "Yahoo insider ownership is not a substitute for Indian promoter shareholding",
-    "Promoter pledge not verified"
+    "Yahoo insider ownership is not a substitute for Indian promoter shareholding"
    ]
   },
   "q9": {
@@ -226,12 +225,12 @@
     "lo": 235.0,
     "hi": 444.0,
     "n": 6,
-    "gap_pct": 24.6
+    "gap_pct": 28.1
    },
    "unverified": [
     "P/E anchor is the sector median, not the stock's own history"
    ],
-   "price": 235.11,
+   "price": 228.53,
    "flags": [
     "Not meaningful: no P/E anchor (neither own history nor a sector median)",
     "UNVERIFIED: P/E anchor is the sector median, not the stock's own history"
@@ -243,12 +242,12 @@
     "q5": false,
     "q6": false,
     "q7": null,
-    "q8": null,
+    "q8": false,
     "q9": false,
     "q10": null
    },
    "passed": 1,
-   "answered": 4
+   "answered": 5
   },
   "snowflake": {
    "value": 3,
@@ -1293,49 +1292,57 @@
   ]
  },
  "answers": {
-  "q1": "Aequs makes money through two primary segments: Aerospace, which provides precision machining, forging, and aero-structures, and Consumer, which manufactures cookware, toys, and plastic products. Exact revenue percentages by segment are UNVERIFIED.",
-  "q2": "The company has limited pricing power due to negative returns, weak interest coverage of -0.1, and an interest burden taking 5.5 out of every ₹100 of revenue. Its competitive moat rests on deep integration in aerospace manufacturing, but this has not yet translated into pricing strength.",
-  "q3": "The global aviation outsourcing industry is expected to grow steadily, with Aequs targeting 10% of global aviation outsourcing. UNVERIFIED exact 5-year industry growth rate is 8.0%.",
-  "q4": "Revenue grew from ₹812.1 crore in 2023 to ₹1,230.4 crore in 2026, but EPS is not consistently growing as the company continues to report net losses. EPS up-years stand at 0 out of 1 available statements.",
-  "q5": "No, ROIC is -0.2% as of 2026, which fails to beat the estimated WACC of 13.0% by a negative spread of 13.2%. The return on invested capital has remained negative or negligible over the past four years.",
-  "q6": "The balance sheet carries a net debt of ₹380.3 crore, consisting of ₹700.9 crore in total debt offset by ₹320.6 crore in cash. The net debt to EBITDA ratio sits at 2.73, placing the company on a cautious watch list.",
-  "q7": "No, net income does not turn into free cash flow as the company has burned severe cash, recording negative free cash flows of ₹441.3 crore in 2026 and ₹875.1 crore in total capex over four years.",
-  "q8": "Institutional holding stands at 17.1%, while exact insider ownership and promoter pledge percentages are unverified from an NSE shareholding source. UNVERIFIED promoter alignment remains unclear due to missing data.",
-  "q9": "Excess cash is not being generated; instead, the company has burned ₹81.9 crore in total CFO while spending ₹875.1 crore on capex and ₹445.7 crore on debt repayment. These outflows were heavily funded by external borrowing and financing.",
-  "q10": "Valuation via P/E and EV/FCF is not computable because the company has negative earnings and negative free cash flow. The #1 bear risk is persistent cash burn alongside a heavy net debt of ₹380.3 crore and negative interest coverage.",
+  "q1": "Aequs operates through Aerospace and Consumer segments, but exact percentage revenue splits are not disclosed in the data. It makes money from contract manufacturing of aerospace components and consumer products like cookware and toys.",
+  "q2": "The company has limited pricing power due to negative returns and lack of profitability, despite long-term supply deals with global giants like Airbus and Boeing. Its moat relies on fully integrated manufacturing facilities, but this has not translated into financial returns.",
+  "q3": "Global aviation outsourcing is targeted to grow as Aequs aims for UNVERIFIED: 10% market share, supported by multi-year aerospace component demand. Precise industry-wide compound annual growth rates are not provided.",
+  "q4": "Revenue grew from ₹812.1 crore in 2023 to UNVERIFIED: ₹1230.4 crore in 2026 across 4 available years, but EPS is consistently negative with no up years. Thus, performance is inconsistent.",
+  "q5": "ROIC stands at -0.2%, which fails to beat the WACC of 13.0% by a negative spread of 13.2%. The company destroys capital rather than creating value.",
+  "q6": "Net debt stands at ₹380.3 crore with cash at ₹320.6 crore and a net debt-to-EBITDA ratio of 2.73. The interest coverage ratio is negative at -0.1, making the balance sheet a critical watch area.",
+  "q7": "Net income remains negative, leading to continuous negative free cash flows totaling ₹-441.3 crore in 2026. Profits do not turn into free cash flow.",
+  "q8": "Institutional shareholding sits at 17.1% with a high promoter pledge of 24.43%. Precise insider ownership percentages remain unverified from an NSE shareholding source.",
+  "q9": "With a negative cumulative CFO of ₹-81.9 crore over 4 years, management spent ₹875.1 crore on capex and ₹445.7 crore on debt repayment. Excess cash is non-existent as the company relies on external funding like warrant issues.",
+  "q10": "Valuation multiples like P/E and EV/FCF cannot be computed due to persistent negative earnings and negative free cash flow. The primary bear risk is widening losses and heavy cash burn despite strong order wins.",
   "unit_economics": [
    {
-    "metric": "Cost per unit produced",
-    "value": "UNVERIFIED: ₹65.2 per ₹100 revenue on direct costs",
-    "plain": "UNVERIFIED: They spend ₹65.20 on direct raw materials for every ₹100 of revenue generated.",
-    "source": "UNVERIFIED"
+    "metric": "Direct cost per ₹100 of revenue",
+    "value": "₹65.2",
+    "plain": "They spend ₹65.20 on raw materials and direct costs for every ₹100 of revenue generated.",
+    "source": "computed"
    }
   ],
-  "industry_metric": "Cost per unit produced",
-  "bull": "Aequs is scaling rapidly with an aerospace order book crossing USD 1 billion and revenue surging 55% in Q1 FY27.",
-  "bear": "The company continues to suffer from expanding net losses, negative free cash flows, and a stretched balance sheet.",
-  "verdict": "Heavy cash burn and persistent net losses make this an AVOID.",
-  "peer_note": "Aequs has a higher direct cost of 65.2 per ₹100 compared to peers like Paras Defence (56.6) and MTAR Tech (52.3), indicating lower manufacturing efficiency.",
+  "industry_metric": "Direct cost per ₹100 of revenue",
+  "bull": "Aequs has secured major long-term aerospace supply deals with global leaders like Safran, Airbus, and Boeing, positioning it to capture rising aviation outsourcing demand.",
+  "bear": "The company suffers from widening losses, chronic negative free cash flow, and a weak balance sheet with negative interest coverage.",
+  "verdict": "Persistent cash burn and negative returns despite revenue scale make this an AVOID.",
+  "peer_note": "Aequs's direct cost per ₹100 of revenue at ₹65.20 is higher than peers like Azad Engineering at ₹19.50 and MTAR Technologies at ₹52.30.",
   "flags": [
-   "Only 4 years of statements available",
    "Promoter shareholding not verified from an NSE shareholding-pattern source",
-   "Yahoo insider ownership is not a substitute for Indian promoter shareholding",
-   "Promoter pledge not verified",
    "Historical P/E not computable",
-   "EV/FCF n/a"
+   "EV/FCF n/a due to negative free cash flow"
   ]
  },
  "peers": [
   {
-   "symbol": "PARAS",
-   "name": "Paras Defence and Space Technologies Limited",
-   "revenue_cr": 476.6,
-   "ebitda_margin": 26.9,
-   "direct_cost_per_100": 56.6,
-   "revenue_cagr": 28.9,
-   "roic": 13.5,
-   "net_debt_ebitda": -0.38,
-   "pe": 122.1
+   "symbol": "AZAD",
+   "name": "Azad Engineering Limited",
+   "revenue_cr": 594.5,
+   "ebitda_margin": 44.2,
+   "direct_cost_per_100": 19.5,
+   "revenue_cagr": 35.0,
+   "roic": 7.5,
+   "net_debt_ebitda": 1.71,
+   "pe": 125.8
+  },
+  {
+   "symbol": "DYNAMATECH",
+   "name": "Dynamatic Technologies Limited",
+   "revenue_cr": 1621.3,
+   "ebitda_margin": 13.0,
+   "direct_cost_per_100": 56.8,
+   "revenue_cagr": 7.2,
+   "roic": 5.0,
+   "net_debt_ebitda": 2.77,
+   "pe": 158.3
   },
   {
    "symbol": "MTARTECH",
@@ -1346,21 +1353,15 @@
    "revenue_cagr": 15.2,
    "roic": 11.4,
    "net_debt_ebitda": 0.84,
-   "pe": 119.1
-  },
-  {
-   "symbol": "DATAPATTNS",
-   "name": "Data Patterns (India) Limited",
-   "revenue_cr": 924.8,
-   "ebitda_margin": 40.8,
-   "direct_cost_per_100": 36.8,
-   "revenue_cagr": 26.8,
-   "roic": 20.6,
-   "net_debt_ebitda": -1.11,
-   "pe": 121.7
+   "pe": 118.2
   }
  ],
  "red_flags": [
+  {
+   "type": "Promoter pledge",
+   "severity": "medium",
+   "detail": "24.43% of promoter shares pledged"
+  },
   {
    "type": "Weak interest cover",
    "severity": "high",
@@ -1375,27 +1376,6 @@
  },
  "news": [
   {
-   "id": "CBMi4wFBVV95cUxPMTlxMlRRdmE3Y2F4eVltV1VWR0RINjE3SWt4Mlh6WDd2WWIyUnRHdWF2bWoxTjBIX1I3VFRBZnNmWFpGYXlIWFhaX1E0SnpkV1NialNaUEhKaWotYWI5LUVLWTZSUkFYeGFBUGtrY04wenc2SU94NDFRemhmSXNMOWxWcW5LZkd3SEtaZUpLSDUtcUNrSlU0Y04xRzRNOXJjRHdSS3Ita1V2elhUZWs3eWhlRUpRRWhiaDc0VFFFSEdRTDluVzFVSnozM0FLSUEtMm5sS0JGdXVvbXRlZ0EyN09iSdIB6AFBVV95cUxOckRfbGpHYVIwUnk1cWVnRzRzOFJoVHdRY0IwZHZfeHpuRHJTYUlwWE1uOXVrYmdUckNURGxxNWpQYzhPSmJ1NFl0aHhlMlA2Z3dUYVcxQ1RvWE5ocGJsRWVjblYyZDBDcnhQWGNxYXRma2J3N3VXZmgwTUE1QzdTeGxSUTJvSkhvQUwtWUNMLXV6dU1Pc0Z2MWd5clBWWjh4djk0dEl2T2pSRExSLUZNeFh4QXYwTklvN20tSVFuU1JQSGphakpjV2syMTVFdnN0T1ZxQlVXN0h3NlFJX0d3MlJtVVNvU2RC",
-   "title": "Aerospace stock Aequs plunges 19% after Q2 results. Why are investors worried? - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMTlxMlRRdmE3Y2F4eVltV1VWR0RINjE3SWt4Mlh6WDd2WWIyUnRHdWF2bWoxTjBIX1I3VFRBZnNmWFpGYXlIWFhaX1E0SnpkV1NialNaUEhKaWotYWI5LUVLWTZSUkFYeGFBUGtrY04wenc2SU94NDFRemhmSXNMOWxWcW5LZkd3SEtaZUpLSDUtcUNrSlU0Y04xRzRNOXJjRHdSS3Ita1V2elhUZWs3eWhlRUpRRWhiaDc0VFFFSEdRTDluVzFVSnozM0FLSUEtMm5sS0JGdXVvbXRlZ0EyN09iSdIB6AFBVV95cUxOckRfbGpHYVIwUnk1cWVnRzRzOFJoVHdRY0IwZHZfeHpuRHJTYUlwWE1uOXVrYmdUckNURGxxNWpQYzhPSmJ1NFl0aHhlMlA2Z3dUYVcxQ1RvWE5ocGJsRWVjblYyZDBDcnhQWGNxYXRma2J3N3VXZmgwTUE1QzdTeGxSUTJvSkhvQUwtWUNMLXV6dU1Pc0Z2MWd5clBWWjh4djk0dEl2T2pSRExSLUZNeFh4QXYwTklvN20tSVFuU1JQSGphakpjV2syMTVFdnN0T1ZxQlVXN0h3NlFJX0d3MlJtVVNvU2RC?oc=5",
-   "date": "Tue, 27 Oct 2026 07:00:00 GMT",
-   "source": "The Economic Times"
-  },
-  {
-   "id": "CBMisgFBVV95cUxPSnRSUV9PczIyTzhmejJYTFd0X29KckJRVnhVOGY4VnVKRUFRbE1kbnBFVTZ5dzhxX0tPNS1tazhZMG1hZnpWOEkyaVNIeHNjWnFoc2I3MVhFMUFLUEFzR3hHUXRvMUZZd1JBdFdVa3BNUXF5ZExobWZEZTBVMnUxNngzREdfdFpaN014Y0N6WmRReVJ1TDVSU2dLVXY3WnZiRjJmeHFWV0hfVEdLQTh1Qy13",
-   "title": "Aequs revenue surges 55% in Q1FY27 as aerospace order book crosses USD 1 billion - scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnRSUV9PczIyTzhmejJYTFd0X29KckJRVnhVOGY4VnVKRUFRbE1kbnBFVTZ5dzhxX0tPNS1tazhZMG1hZnpWOEkyaVNIeHNjWnFoc2I3MVhFMUFLUEFzR3hHUXRvMUZZd1JBdFdVa3BNUXF5ZExobWZEZTBVMnUxNngzREdfdFpaN014Y0N6WmRReVJ1TDVSU2dLVXY3WnZiRjJmeHFWV0hfVEdLQTh1Qy13?oc=5",
-   "date": "Tue, 22 Dec 2026 04:31:44 GMT",
-   "source": "scanx.trade"
-  },
-  {
-   "id": "CBMibkFVX3lxTFBqQ3NjZ2paU0JrQlNVY0JELTFuUGNueGdOZjJkQ2o2NGI0dkZ4b0FZTW9Id21BNUlRcmx1VjRTWFMxVlVNbklEZGhSUzVxQlplVkhrcVZhOHA4TUIzTDJIREpCYTNvRGJLc3ZtQVpB",
-   "title": "Aequs Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqQ3NjZ2paU0JrQlNVY0JELTFuUGNueGdOZjJkQ2o2NGI0dkZ4b0FZTW9Id21BNUlRcmx1VjRTWFMxVlVNbklEZGhSUzVxQlplVkhrcVZhOHA4TUIzTDJIREpCYTNvRGJLc3ZtQVpB?oc=5",
-   "date": "Tue, 22 Dec 2026 08:00:00 GMT",
-   "source": "NDTV Profit"
-  },
-  {
    "id": "CBMijwFBVV95cUxOVGxac2VNWlpEblZfdXFOX1dZVVQ0d29tNWlBSFhNN0tBbVNqck43UlotUVVOdVlYXzFuV0l2SUYtWDQ2ZmJzRnBnT3ZfRFFFNFotNjhNQVFEZ01HQmxjZnhaWmxObVhMQTZzMFhQeWRqYms0QjhDdnZaMXpEdEVYWkFuOEZEUkF3eWRrTUlmVQ",
    "title": "Aequs Share Price Decline Despite New Long-Term Safran Deals For Airbus And Boeing Components - Kotak Neo",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVGxac2VNWlpEblZfdXFOX1dZVVQ0d29tNWlBSFhNN0tBbVNqck43UlotUVVOdVlYXzFuV0l2SUYtWDQ2ZmJzRnBnT3ZfRFFFNFotNjhNQVFEZ01HQmxjZnhaWmxObVhMQTZzMFhQeWRqYms0QjhDdnZaMXpEdEVYWkFuOEZEUkF3eWRrTUlmVQ?oc=5",
@@ -1403,11 +1383,11 @@
    "source": "Kotak Neo"
   },
   {
-   "id": "CBMibEFVX3lxTE9KZGRyY1J6Wk5lbWVzRlIwcnJaSzVfc1VjTlJSQ3RtREt4ZjBpTmpiY0c2WmtkZDdsY25ERVBmRWpNTzdMaks5MDRJS3k3MURPbENIUkxvcUtJbHgxS1VQMS1WUzBKMDFOdnFfVw",
-   "title": "BEML vs Aequs Share: Q2 FY27 Compared - Univest",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KZGRyY1J6Wk5lbWVzRlIwcnJaSzVfc1VjTlJSQ3RtREt4ZjBpTmpiY0c2WmtkZDdsY25ERVBmRWpNTzdMaks5MDRJS3k3MURPbENIUkxvcUtJbHgxS1VQMS1WUzBKMDFOdnFfVw?oc=5",
-   "date": "Tue, 22 Dec 2026 11:05:00 GMT",
-   "source": "Univest"
+   "id": "CBMiswFBVV95cUxPemwxWDBLaFlsbkRDNXdKM2VsRE9XMzNxLXpYQ2NwRUR1ZlcySXd0VF9lWDRmNUtxWTZnWUo3WjBLdHh5cXVmaXE2X3V1TjdjQnRXbjM4LWdfa3JtcHA2Y1JXUllRcVlpXy12M25NWTdBOWRLT0ZHRjhTazM5TmJfTGduNEQyN3pYcGhPWlptWGlZMTlscE11Zi13TjRSdVZnMmVZdWtnUElLdWk0dDhVeXdfSQ",
+   "title": "Aequs sets EGM for Oct 22 to approve ₹650 crore warrant issue - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPemwxWDBLaFlsbkRDNXdKM2VsRE9XMzNxLXpYQ2NwRUR1ZlcySXd0VF9lWDRmNUtxWTZnWUo3WjBLdHh5cXVmaXE2X3V1TjdjQnRXbjM4LWdfa3JtcHA2Y1JXUllRcVlpXy12M25NWTdBOWRLT0ZHRjhTazM5TmJfTGduNEQyN3pYcGhPWlptWGlZMTlscE11Zi13TjRSdVZnMmVZdWtnUElLdWk0dDhVeXdfSQ?oc=5",
+   "date": "Sat, 26 Dec 2026 01:59:54 GMT",
+   "source": "scanx.trade"
   },
   {
    "id": "CBMiuAFBVV95cUxPZDZqVVMyZ2o1VGFSWWRjSUpCOWJPaG5tdk9EQVlMMkU0NWFGaXcxM1lKRHJ5VC1uQk16YW1NQWVZVzU4d0hVQTlxckJUa0dhR3hkZmZWaEtuRlZpSTdmcUxLVzBEcW84MHd5Vld5bGpMZGFqQ19OM1l0aW9peHJ3dmdCdmZfUFplNDM0TXhwVkRIR19IUnN0dmNyX2ptQmEtLXFaN2JuS1JxSGpCNEtWMm5xUTJLWXdl",
@@ -1415,6 +1395,13 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZDZqVVMyZ2o1VGFSWWRjSUpCOWJPaG5tdk9EQVlMMkU0NWFGaXcxM1lKRHJ5VC1uQk16YW1NQWVZVzU4d0hVQTlxckJUa0dhR3hkZmZWaEtuRlZpSTdmcUxLVzBEcW84MHd5Vld5bGpMZGFqQ19OM1l0aW9peHJ3dmdCdmZfUFplNDM0TXhwVkRIR19IUnN0dmNyX2ptQmEtLXFaN2JuS1JxSGpCNEtWMm5xUTJLWXdl?oc=5",
    "date": "Tue, 15 Dec 2026 08:00:00 GMT",
    "source": "BW Businessworld"
+  },
+  {
+   "id": "CBMi5AFBVV95cUxNN0t3S3ktdXN2Y0VKQjRmUW5tYTY5REhpb3dQSVoyaGhfb3UxWjE2ZXhQWDhxak5Rem9EVUxDNHkzOXBUQzVLLUo5VFpWRnd3cjZ6cDNMRFgtTEg0bndVSnN1anJhckhFNHdkMDNFckZickptLTRjTUM0Szk1TGVfM2NhTWxlSXJKdWp4MEpNNWYyaGNrQkFkMU1RWkVwSkZqV0NYYUVQbWItTllETXV4UnQ4c1MzLVpqUDBvMy1tSV9sRENBZnd0WHVZVF9YU2pOLXQxMGNldlhibk1ibnpXVkRKbEk",
+   "title": "Aequs shares tumble 19% as Q2 loss expands to ₹52 crore, EBITDA margin contracts; check numbers - Upstox",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN0t3S3ktdXN2Y0VKQjRmUW5tYTY5REhpb3dQSVoyaGhfb3UxWjE2ZXhQWDhxak5Rem9EVUxDNHkzOXBUQzVLLUo5VFpWRnd3cjZ6cDNMRFgtTEg0bndVSnN1anJhckhFNHdkMDNFckZickptLTRjTUM0Szk1TGVfM2NhTWxlSXJKdWp4MEpNNWYyaGNrQkFkMU1RWkVwSkZqV0NYYUVQbWItTllETXV4UnQ4c1MzLVpqUDBvMy1tSV9sRENBZnd0WHVZVF9YU2pOLXQxMGNldlhibk1ibnpXVkRKbEk?oc=5",
+   "date": "Mon, 26 Oct 2026 07:00:00 GMT",
+   "source": "Upstox"
   },
   {
    "id": "CBMiiAFBVV95cUxONlFMTUlZc1RCbEVBTElrM3g0azJYbDhpMG5FNzZ2T0ZpaDQtMmNlMnB4dDRWOVdQSC0zX0paclVYbERKVDRneDJhZENYNktyNnpDMzFaazJhOERlbWpHMGktVVlBek9vcnFmVlNDejlEeWI0akkyUy1iYUhTR0lDWGxya3EtZ2lE",
@@ -1431,11 +1418,18 @@
    "source": "Value Research"
   },
   {
-   "id": "CBMi5AFBVV95cUxNN0t3S3ktdXN2Y0VKQjRmUW5tYTY5REhpb3dQSVoyaGhfb3UxWjE2ZXhQWDhxak5Rem9EVUxDNHkzOXBUQzVLLUo5VFpWRnd3cjZ6cDNMRFgtTEg0bndVSnN1anJhckhFNHdkMDNFckZickptLTRjTUM0Szk1TGVfM2NhTWxlSXJKdWp4MEpNNWYyaGNrQkFkMU1RWkVwSkZqV0NYYUVQbWItTllETXV4UnQ4c1MzLVpqUDBvMy1tSV9sRENBZnd0WHVZVF9YU2pOLXQxMGNldlhibk1ibnpXVkRKbEk",
-   "title": "Aequs shares tumble 19% as Q2 loss expands to ₹52 crore, EBITDA margin contracts; check numbers - Upstox",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNN0t3S3ktdXN2Y0VKQjRmUW5tYTY5REhpb3dQSVoyaGhfb3UxWjE2ZXhQWDhxak5Rem9EVUxDNHkzOXBUQzVLLUo5VFpWRnd3cjZ6cDNMRFgtTEg0bndVSnN1anJhckhFNHdkMDNFckZickptLTRjTUM0Szk1TGVfM2NhTWxlSXJKdWp4MEpNNWYyaGNrQkFkMU1RWkVwSkZqV0NYYUVQbWItTllETXV4UnQ4c1MzLVpqUDBvMy1tSV9sRENBZnd0WHVZVF9YU2pOLXQxMGNldlhibk1ibnpXVkRKbEk?oc=5",
-   "date": "Mon, 26 Oct 2026 07:00:00 GMT",
-   "source": "Upstox"
+   "id": "CBMi_wFBVV95cUxPeEsxZzJDU1QtazN4S21CTXRfeXQtMG54NDNQSTNDbWNXc1d0ckpCVWVhbExkTDV4VUM2TzU0RmNvbGM0RHd5TlVyWmJKSHc2WWNoTWpnejVoRG1vXzJsMk9HeGZtM0RZbnU0WndNVzFsYkRUdmo0RklnUm4tSFBUM0w2V21xNnZSaXU1aVdtSEhPdkN5MURBNFJfeTBJOHc0c2gwcVVaT1h3c2xDOHpGbmx1Q2phV3htWXdMRW1nR3FRX3d5MGJJczFudGIwRHFfakZHNmU1ZGthWlpFeklROHlENXZiRFdPb1hMTWtta3V2SG55dGVScnBsQmlTYUHSAYQCQVVfeXFMTjNlb1YwZGRudFNQX1BVc0hneE9VbVdMNWphSmN4YUMxSkpMdDJXd1pCM3FwNVZXdThWQWxnRVpjUjNqMEIxQzlLZ1Q3eF9uczdDM205Zl9JaEE4cVlSVUY4NVJ3c09na0dwNHh3SE1FNkhPcWhEYjhJdFZjb3ZQT1dwZ0o3eGJEaTVJT214UzF5NjhIeDlzS0MzWUJ1bENrRXQ3VVhobm00QnFoYThnS2pyek9FczR6R2UxMVcya01LR19MRlIyS0c2d1kyOEswb0NURm5jQmI4YkFKVmpqdVM1c2FvRVVsNm0xczVQUWFfYTVLbUEtcm9RaWxIckFmeHJoQV8",
+   "title": "Aequs shares crash 19% after Q2 2026 losses widen; Buy, sell or hold? | Brokerage weighs in on what’s next - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPeEsxZzJDU1QtazN4S21CTXRfeXQtMG54NDNQSTNDbWNXc1d0ckpCVWVhbExkTDV4VUM2TzU0RmNvbGM0RHd5TlVyWmJKSHc2WWNoTWpnejVoRG1vXzJsMk9HeGZtM0RZbnU0WndNVzFsYkRUdmo0RklnUm4tSFBUM0w2V21xNnZSaXU1aVdtSEhPdkN5MURBNFJfeTBJOHc0c2gwcVVaT1h3c2xDOHpGbmx1Q2phV3htWXdMRW1nR3FRX3d5MGJJczFudGIwRHFfakZHNmU1ZGthWlpFeklROHlENXZiRFdPb1hMTWtta3V2SG55dGVScnBsQmlTYUHSAYQCQVVfeXFMTjNlb1YwZGRudFNQX1BVc0hneE9VbVdMNWphSmN4YUMxSkpMdDJXd1pCM3FwNVZXdThWQWxnRVpjUjNqMEIxQzlLZ1Q3eF9uczdDM205Zl9JaEE4cVlSVUY4NVJ3c09na0dwNHh3SE1FNkhPcWhEYjhJdFZjb3ZQT1dwZ0o3eGJEaTVJT214UzF5NjhIeDlzS0MzWUJ1bENrRXQ3VVhobm00QnFoYThnS2pyek9FczR6R2UxMVcya01LR19MRlIyS0c2d1kyOEswb0NURm5jQmI4YkFKVmpqdVM1c2FvRVVsNm0xczVQUWFfYTVLbUEtcm9RaWxIckFmeHJoQV8?oc=5",
+   "date": "Tue, 27 Oct 2026 07:00:00 GMT",
+   "source": "Livemint"
+  },
+  {
+   "id": "CBMi4wFBVV95cUxPMTlxMlRRdmE3Y2F4eVltV1VWR0RINjE3SWt4Mlh6WDd2WWIyUnRHdWF2bWoxTjBIX1I3VFRBZnNmWFpGYXlIWFhaX1E0SnpkV1NialNaUEhKaWotYWI5LUVLWTZSUkFYeGFBUGtrY04wenc2SU94NDFRemhmSXNMOWxWcW5LZkd3SEtaZUpLSDUtcUNrSlU0Y04xRzRNOXJjRHdSS3Ita1V2elhUZWs3eWhlRUpRRWhiaDc0VFFFSEdRTDluVzFVSnozM0FLSUEtMm5sS0JGdXVvbXRlZ0EyN09iSdIB6AFBVV95cUxOckRfbGpHYVIwUnk1cWVnRzRzOFJoVHdRY0IwZHZfeHpuRHJTYUlwWE1uOXVrYmdUckNURGxxNWpQYzhPSmJ1NFl0aHhlMlA2Z3dUYVcxQ1RvWE5ocGJsRWVjblYyZDBDcnhQWGNxYXRma2J3N3VXZmgwTUE1QzdTeGxSUTJvSkhvQUwtWUNMLXV6dU1Pc0Z2MWd5clBWWjh4djk0dEl2T2pSRExSLUZNeFh4QXYwTklvN20tSVFuU1JQSGphakpjV2syMTVFdnN0T1ZxQlVXN0h3NlFJX0d3MlJtVVNvU2RC",
+   "title": "Aerospace stock Aequs plunges 19% after Q2 results. Why are investors worried? - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMTlxMlRRdmE3Y2F4eVltV1VWR0RINjE3SWt4Mlh6WDd2WWIyUnRHdWF2bWoxTjBIX1I3VFRBZnNmWFpGYXlIWFhaX1E0SnpkV1NialNaUEhKaWotYWI5LUVLWTZSUkFYeGFBUGtrY04wenc2SU94NDFRemhmSXNMOWxWcW5LZkd3SEtaZUpLSDUtcUNrSlU0Y04xRzRNOXJjRHdSS3Ita1V2elhUZWs3eWhlRUpRRWhiaDc0VFFFSEdRTDluVzFVSnozM0FLSUEtMm5sS0JGdXVvbXRlZ0EyN09iSdIB6AFBVV95cUxOckRfbGpHYVIwUnk1cWVnRzRzOFJoVHdRY0IwZHZfeHpuRHJTYUlwWE1uOXVrYmdUckNURGxxNWpQYzhPSmJ1NFl0aHhlMlA2Z3dUYVcxQ1RvWE5ocGJsRWVjblYyZDBDcnhQWGNxYXRma2J3N3VXZmgwTUE1QzdTeGxSUTJvSkhvQUwtWUNMLXV6dU1Pc0Z2MWd5clBWWjh4djk0dEl2T2pSRExSLUZNeFh4QXYwTklvN20tSVFuU1JQSGphakpjV2syMTVFdnN0T1ZxQlVXN0h3NlFJX0d3MlJtVVNvU2RC?oc=5",
+   "date": "Tue, 27 Oct 2026 07:00:00 GMT",
+   "source": "The Economic Times"
   }
  ],
  "announcements": [
@@ -1546,33 +1540,6 @@
    "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_29102026175502_Transcript_Q2FY27.pdf",
    "investor_doc": true,
    "red_flags": []
-  },
-  {
-   "id": "106832532",
-   "date": "28-Oct-2026 17:24:17",
-   "subject": "Monitoring Agency Report",
-   "text": "Monitoring Agency Report for the quarter ended September 30, 2026, in respect of utilisation of proceeds of the Pre-Initial Public Offer Placement and Initial Public Offer of Aequs Limited",
-   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_28102026172347_MA_Report_Q2FY27.pdf",
-   "investor_doc": false,
-   "red_flags": []
-  },
-  {
-   "id": "106830150",
-   "date": "27-Oct-2026 15:09:42",
-   "subject": "Copy of Newspaper Publication",
-   "text": "Submission of copies of newspaper publications regarding the statement of Un-audited Financial Results (Standalone and Consolidated) of the Company for the quarter and half year ended September 30, 2026",
-   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_27102026150906_Newspaper.pdf",
-   "investor_doc": true,
-   "red_flags": []
-  },
-  {
-   "id": "106829156",
-   "date": "26-Oct-2026 19:53:50",
-   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-   "text": "Audio recording link of Earnings Conference Call pertaining to the Un-audited Financial Results of the Company for the quarter and half year ended September 30, 2026",
-   "url": "https://nsearchives.nseindia.in/corporate/AEQUSLIMITED_26102026195223_Investor_Meet_Recording.pdf",
-   "investor_doc": true,
-   "red_flags": []
   }
  ],
  "reports": [
@@ -1601,13 +1568,11 @@
   }
  ],
  "data_flags": [
-  "EV/FCF n/a",
   "EV/FCF n/a (free cash flow negative, near zero or missing)",
+  "EV/FCF n/a due to negative free cash flow",
   "Historical P/E not computable",
   "Not meaningful: no P/E anchor (neither own history nor a sector median)",
-  "Only 4 years of statements available",
   "Only 4 years of statements available (Yahoo gives ~4); 5-year view not verifiable",
-  "Promoter pledge not verified",
   "Promoter shareholding not verified from an NSE shareholding-pattern source",
   "UNVERIFIED: P/E anchor is the sector median, not the stock's own history",
   "Yahoo insider ownership is not a substitute for Indian promoter shareholding"

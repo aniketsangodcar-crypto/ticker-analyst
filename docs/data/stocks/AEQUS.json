@@ -1,6 +1,6 @@
 {
  "symbol": "AEQUS",
- "updated": "2026-12-28T23:55+05:30",
+ "updated": "2026-12-29T01:48+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
@@ -259,16 +259,16 @@
   }
  },
  "technicals": {
-  "close": 228.53,
-  "rsi14": 47.4,
-  "macd": 0.58,
-  "macd_signal": -0.31,
-  "macd_histogram": 0.89,
+  "close": NaN,
+  "rsi14": 52.2,
+  "macd": 1.03,
+  "macd_signal": -0.22,
+  "macd_histogram": 1.25,
   "atr": 9.23,
-  "dma50": 231.93,
-  "dma200": 214.51,
+  "dma50": NaN,
+  "dma200": NaN,
   "high_52w": 294.7,
-  "pct_from_52w_high": -22.5,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 0.24,
   "trend": "sideways",
   "darvas": {
@@ -283,16 +283,8 @@
     "bars_ago": 48
    }
   },
-  "breakout_zones": [
-   246.0,
-   256.2,
-   271.21
-  ],
-  "support_zones": [
-   216.62,
-   213.41,
-   196.5
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE -18% < 15%)"
@@ -1296,7 +1288,7 @@
    },
    {
     "d": "2026-12-28",
-    "c": 228.53
+    "c": NaN
    }
   ]
  },

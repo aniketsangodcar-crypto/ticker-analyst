@@ -1,6 +1,6 @@
 {
  "symbol": "RKFORGE",
- "updated": "2026-12-28T23:57+05:30",
+ "updated": "2026-12-29T01:48+05:30",
  "added": "2026-12-16",
  "info": {
   "name": "Ramkrishna Forgings Limited",
@@ -306,18 +306,18 @@
   }
  },
  "technicals": {
-  "close": 912.5,
-  "rsi14": 66.8,
-  "macd": 38.42,
-  "macd_signal": 39.18,
-  "macd_histogram": -0.76,
+  "close": NaN,
+  "rsi14": 61.0,
+  "macd": 38.37,
+  "macd_signal": 39.17,
+  "macd_histogram": -0.81,
   "atr": 31.39,
-  "dma50": 767.61,
-  "dma200": 653.18,
+  "dma50": NaN,
+  "dma200": NaN,
   "high_52w": 930.9,
-  "pct_from_52w_high": -2.0,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 1.05,
-  "trend": "up",
+  "trend": "sideways",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -330,14 +330,8 @@
     "bars_ago": 18
    }
   },
-  "breakout_zones": [
-   930.9
-  ],
-  "support_zones": [
-   767.61,
-   735.05,
-   713.35
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 6% < 15%)"
@@ -1341,7 +1335,7 @@
    },
    {
     "d": "2026-12-28",
-    "c": 912.5
+    "c": NaN
    }
   ]
  },

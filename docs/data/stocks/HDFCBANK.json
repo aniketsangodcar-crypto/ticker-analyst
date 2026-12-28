@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-28T23:57+05:30",
+ "updated": "2026-12-29T01:48+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -300,39 +300,32 @@
   }
  },
  "technicals": {
-  "close": 857.55,
-  "rsi14": 55.0,
-  "macd": 14.47,
-  "macd_signal": 20.5,
-  "macd_histogram": -6.03,
+  "close": NaN,
+  "rsi14": 56.4,
+  "macd": 16.36,
+  "macd_signal": 20.88,
+  "macd_histogram": -4.52,
   "atr": 14.48,
-  "dma50": 803.49,
-  "dma200": 772.88,
+  "dma50": NaN,
+  "dma200": NaN,
   "high_52w": 1006.4,
-  "pct_from_52w_high": -14.8,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 0.46,
-  "trend": "up",
+  "trend": "sideways",
   "darvas": {
-   "status": "breakdown",
-   "top": null,
-   "bottom": null,
-   "days_in_box": null,
+   "status": "in box",
+   "top": 886.3,
+   "bottom": 858.0,
+   "days_in_box": 3,
    "last_break": {
-    "date": "2026-12-28",
+    "date": "2026-10-26",
     "type": "breakdown",
-    "level": 858.0,
-    "bars_ago": 0
+    "level": 690.5,
+    "bars_ago": 42
    }
   },
-  "breakout_zones": [
-   886.3,
-   994.0
-  ],
-  "support_zones": [
-   846.0,
-   803.49,
-   762.25
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 11% < 15%)"
@@ -1336,7 +1329,7 @@
    },
    {
     "d": "2026-12-28",
-    "c": 857.55
+    "c": NaN
    }
   ]
  },

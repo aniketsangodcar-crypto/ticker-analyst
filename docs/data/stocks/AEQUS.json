@@ -1,6 +1,6 @@
 {
  "symbol": "AEQUS",
- "updated": "2026-12-26T00:58+05:30",
+ "updated": "2026-12-28T18:32+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
@@ -259,18 +259,18 @@
   }
  },
  "technicals": {
-  "close": 235.11,
-  "rsi14": 52.2,
-  "macd": 1.03,
-  "macd_signal": -0.53,
-  "macd_histogram": 1.56,
-  "atr": 9.18,
-  "dma50": 232.66,
-  "dma200": 214.05,
+  "close": 228.53,
+  "rsi14": 47.4,
+  "macd": 0.58,
+  "macd_signal": -0.31,
+  "macd_histogram": 0.89,
+  "atr": 9.23,
+  "dma50": 231.93,
+  "dma200": 214.51,
   "high_52w": 294.7,
-  "pct_from_52w_high": -20.2,
-  "volume_vs_avg": 0.48,
-  "trend": "up",
+  "pct_from_52w_high": -22.5,
+  "volume_vs_avg": 0.24,
+  "trend": "sideways",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -280,7 +280,7 @@
     "date": "2026-10-15",
     "type": "breakdown",
     "level": 260.6,
-    "bars_ago": 47
+    "bars_ago": 48
    }
   },
   "breakout_zones": [
@@ -289,19 +289,15 @@
    271.21
   ],
   "support_zones": [
-   232.66,
    216.62,
-   213.41
+   213.41,
+   196.5
   ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE -18% < 15%)"
   },
   "chart": [
-   {
-    "d": "2025-12-19",
-    "c": 150.93
-   },
    {
     "d": "2025-12-22",
     "c": 144.64
@@ -1297,6 +1293,10 @@
    {
     "d": "2026-12-24",
     "c": 235.11
+   },
+   {
+    "d": "2026-12-28",
+    "c": 228.53
    }
   ]
  },
@@ -1635,7 +1635,7 @@
   "invalidation": null,
   "source": {
    "session_date": "2026-12-24",
-   "built_at": "2026-12-25T21:44+05:30",
+   "built_at": "2026-12-26T12:28+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

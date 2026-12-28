@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-26T01:03+05:30",
+ "updated": "2026-12-28T18:36+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
    "name": "Molbio Diagnostics Limited",
    "sector": "Healthcare",
    "added": "2026-12-12",
-   "price": 1497.2,
-   "pct_from_52w_high": -11.2,
+   "price": 1472.5,
+   "pct_from_52w_high": -12.7,
    "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
@@ -36,15 +36,15 @@
    "upside": null,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-26T00:58+05:30"
+   "updated": "2026-12-28T18:32+05:30"
   },
   {
    "symbol": "AEQUS",
    "name": "Aequs Limited",
    "sector": "Industrials",
    "added": "2026-12-12",
-   "price": 235.11,
-   "pct_from_52w_high": -20.2,
+   "price": 228.53,
+   "pct_from_52w_high": -22.5,
    "darvas": "forming",
    "setup": "avoid",
    "trigger": null,
@@ -63,7 +63,7 @@
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-24",
-    "built_at": "2026-12-25T21:44+05:30",
+    "built_at": "2026-12-26T12:28+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Heavy cash burn and persistent net losses make this an AVOID.",
@@ -77,17 +77,17 @@
    "upside": null,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-26T00:58+05:30"
+   "updated": "2026-12-28T18:32+05:30"
   },
   {
    "symbol": "MOTILALOFS",
    "name": "Motilal Oswal Financial Services Limited",
    "sector": "Financial Services",
    "added": "2026-12-12",
-   "price": 1289.4,
-   "pct_from_52w_high": -3.1,
+   "price": 1295.5,
+   "pct_from_52w_high": -2.6,
    "darvas": "in box",
-   "setup": "wait",
+   "setup": "ready",
    "trigger": 1336.65,
    "snowflake": {
     "value": 2,
@@ -115,7 +115,7 @@
    },
    "verdict_source": {
     "session_date": "2026-12-24",
-    "built_at": "2026-12-25T21:44+05:30",
+    "built_at": "2026-12-26T12:28+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Given the cash flow disconnect and rich valuation, our stance is HOLD-WATCH.",
@@ -129,16 +129,16 @@
    "upside": -36.4,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-26T00:59+05:30"
+   "updated": "2026-12-28T18:32+05:30"
   },
   {
    "symbol": "HDFCBANK",
    "name": "HDFC Bank Limited",
    "sector": "Financial Services",
    "added": "2026-12-13",
-   "price": 859.8,
-   "pct_from_52w_high": -14.6,
-   "darvas": "in box",
+   "price": 857.55,
+   "pct_from_52w_high": -14.8,
+   "darvas": "breakdown",
    "setup": "avoid",
    "trigger": null,
    "snowflake": {
@@ -156,7 +156,7 @@
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-24",
-    "built_at": "2026-12-25T21:44+05:30",
+    "built_at": "2026-12-26T12:28+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Given the solid cash generation offset by integration noise, the stance is HOLD-WATCH.",
@@ -170,15 +170,15 @@
    "upside": -55.8,
    "red_flags": 0,
    "results": "2027-01-16",
-   "updated": "2026-12-26T01:01+05:30"
+   "updated": "2026-12-28T18:32+05:30"
   },
   {
    "symbol": "RBA",
    "name": "Restaurant Brands Asia Limited",
    "sector": "Consumer Cyclical",
    "added": "2026-12-14",
-   "price": 89.15,
-   "pct_from_52w_high": -19.8,
+   "price": 86.61,
+   "pct_from_52w_high": -22.1,
    "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
@@ -197,7 +197,7 @@
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-24",
-    "built_at": "2026-12-25T21:44+05:30",
+    "built_at": "2026-12-26T12:28+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Heavy debt and continuous losses make this an AVOID.",
@@ -211,15 +211,15 @@
    "upside": null,
    "red_flags": 2,
    "results": null,
-   "updated": "2026-12-26T01:02+05:30"
+   "updated": "2026-12-28T18:33+05:30"
   },
   {
    "symbol": "RKFORGE",
    "name": "Ramkrishna Forgings Limited",
    "sector": "Industrials",
    "added": "2026-12-16",
-   "price": 878.45,
-   "pct_from_52w_high": -5.6,
+   "price": 912.5,
+   "pct_from_52w_high": -2.0,
    "darvas": "forming",
    "setup": "avoid",
    "trigger": null,
@@ -238,7 +238,7 @@
    "verdict_plan": null,
    "verdict_source": {
     "session_date": "2026-12-24",
-    "built_at": "2026-12-25T21:44+05:30",
+    "built_at": "2026-12-26T12:28+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Heavy debt and value destruction make this a clear AVOID.",
@@ -252,7 +252,7 @@
    "upside": -38.3,
    "red_flags": 3,
    "results": null,
-   "updated": "2026-12-26T01:03+05:30"
+   "updated": "2026-12-28T18:36+05:30"
   }
  ]
 }

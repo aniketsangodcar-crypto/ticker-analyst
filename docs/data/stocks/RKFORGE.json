@@ -1,6 +1,6 @@
 {
  "symbol": "RKFORGE",
- "updated": "2026-12-26T01:03+05:30",
+ "updated": "2026-12-28T18:36+05:30",
  "added": "2026-12-16",
  "info": {
   "name": "Ramkrishna Forgings Limited",
@@ -306,17 +306,17 @@
   }
  },
  "technicals": {
-  "close": 878.45,
-  "rsi14": 61.0,
-  "macd": 38.37,
-  "macd_signal": 39.37,
-  "macd_histogram": -1.01,
-  "atr": 30.65,
-  "dma50": 763.34,
-  "dma200": 651.34,
+  "close": 912.5,
+  "rsi14": 66.8,
+  "macd": 38.42,
+  "macd_signal": 39.18,
+  "macd_histogram": -0.76,
+  "atr": 31.39,
+  "dma50": 767.61,
+  "dma200": 653.18,
   "high_52w": 930.9,
-  "pct_from_52w_high": -5.6,
-  "volume_vs_avg": 0.27,
+  "pct_from_52w_high": -2.0,
+  "volume_vs_avg": 1.05,
   "trend": "up",
   "darvas": {
    "status": "forming",
@@ -327,14 +327,14 @@
     "date": "2026-12-01",
     "type": "breakout",
     "level": 804.0,
-    "bars_ago": 17
+    "bars_ago": 18
    }
   },
   "breakout_zones": [
    930.9
   ],
   "support_zones": [
-   763.34,
+   767.61,
    735.05,
    713.35
   ],
@@ -343,10 +343,6 @@
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 6% < 15%)"
   },
   "chart": [
-   {
-    "d": "2025-12-19",
-    "c": 477.95
-   },
    {
     "d": "2025-12-22",
     "c": 508.55
@@ -1342,6 +1338,10 @@
    {
     "d": "2026-12-24",
     "c": 878.45
+   },
+   {
+    "d": "2026-12-28",
+    "c": 912.5
    }
   ]
  },
@@ -1435,6 +1435,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMiUEFVX3lxTE1kVFRYSXBadzNtUVRwVzVRcVFUSTVqUmliaFJGS2hNWE5raV9SNGpUVU5zOHVEMTRFVnFRR2VpZnFRRG5xVTUxSG96b21TTU5C",
+   "title": "Ramkrishna Forgings Stock Price Forecast. Should You Buy RKFORGE.NS? - StockInvest.us",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kVFRYSXBadzNtUVRwVzVRcVFUSTVqUmliaFJGS2hNWE5raV9SNGpUVU5zOHVEMTRFVnFRR2VpZnFRRG5xVTUxSG96b21TTU5C?oc=5",
+   "date": "Wed, 23 Dec 2026 08:00:00 GMT",
+   "source": "StockInvest.us"
+  },
   {
    "id": "CBMif0FVX3lxTE4zajl5X3NReTlvaVNXamRLNnkzdlNYeEJmcW5LQ0VYTm1YeEVVa1BjMkFxNUxSZmUxRkNGTUJZVHJfMjJ1d3NLMzh0UjQxNTdueS0taGlqazRTcW9wVGZRdU8zdmRyRUYzd2FpV0d1ODlpLU5vMzhUQ3YwcEZnd0k",
    "title": "Ramkrishna Forgings Limited Stock Price Prediction: Today, Tomorrow, Next Week (RKFORGE/INR) - Traders Union",
@@ -1659,7 +1666,7 @@
   "invalidation": null,
   "source": {
    "session_date": "2026-12-24",
-   "built_at": "2026-12-25T21:44+05:30",
+   "built_at": "2026-12-26T12:28+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

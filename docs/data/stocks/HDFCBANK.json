@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-26T01:01+05:30",
+ "updated": "2026-12-28T18:32+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -300,28 +300,28 @@
   }
  },
  "technicals": {
-  "close": 859.8,
-  "rsi14": 56.4,
-  "macd": 16.36,
-  "macd_signal": 22.01,
-  "macd_histogram": -5.65,
-  "atr": 14.51,
-  "dma50": 800.62,
-  "dma200": 772.93,
+  "close": 857.55,
+  "rsi14": 55.0,
+  "macd": 14.47,
+  "macd_signal": 20.5,
+  "macd_histogram": -6.03,
+  "atr": 14.48,
+  "dma50": 803.49,
+  "dma200": 772.88,
   "high_52w": 1006.4,
-  "pct_from_52w_high": -14.6,
+  "pct_from_52w_high": -14.8,
   "volume_vs_avg": 0.46,
   "trend": "up",
   "darvas": {
-   "status": "in box",
-   "top": 886.3,
-   "bottom": 858.0,
-   "days_in_box": 2,
+   "status": "breakdown",
+   "top": null,
+   "bottom": null,
+   "days_in_box": null,
    "last_break": {
-    "date": "2026-10-26",
+    "date": "2026-12-28",
     "type": "breakdown",
-    "level": 690.5,
-    "bars_ago": 41
+    "level": 858.0,
+    "bars_ago": 0
    }
   },
   "breakout_zones": [
@@ -330,7 +330,7 @@
   ],
   "support_zones": [
    846.0,
-   800.62,
+   803.49,
    762.25
   ],
   "swing": {
@@ -338,10 +338,6 @@
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 11% < 15%)"
   },
   "chart": [
-   {
-    "d": "2025-12-19",
-    "c": 985.5
-   },
    {
     "d": "2025-12-22",
     "c": 987.7
@@ -1337,6 +1333,10 @@
    {
     "d": "2026-12-24",
     "c": 859.8
+   },
+   {
+    "d": "2026-12-28",
+    "c": 857.55
    }
   ]
  },
@@ -1410,7 +1410,7 @@
  "results_date": {
   "date": "2027-01-16",
   "purpose": "Board Meeting Intimation HDFC BANK LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to in",
-  "days_away": 22
+  "days_away": 19
  },
  "insiders": {
   "buy_cr": 0.0,
@@ -1646,7 +1646,7 @@
   "invalidation": null,
   "source": {
    "session_date": "2026-12-24",
-   "built_at": "2026-12-25T21:44+05:30",
+   "built_at": "2026-12-26T12:28+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

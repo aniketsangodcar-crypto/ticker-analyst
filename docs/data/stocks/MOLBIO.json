@@ -1,6 +1,6 @@
 {
  "symbol": "MOLBIO",
- "updated": "2026-12-26T00:58+05:30",
+ "updated": "2026-12-28T18:32+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Molbio Diagnostics Limited",
@@ -255,23 +255,23 @@
   }
  },
  "technicals": {
-  "close": 1497.2,
-  "rsi14": 58.0,
-  "macd": 11.32,
-  "macd_signal": 9.9,
-  "macd_histogram": 1.42,
-  "atr": 54.41,
-  "dma50": 1416.92,
+  "close": 1472.5,
+  "rsi14": 54.2,
+  "macd": 11.89,
+  "macd_signal": 10.3,
+  "macd_histogram": 1.59,
+  "atr": 54.8,
+  "dma50": 1416.93,
   "dma200": null,
   "high_52w": 1686.8,
-  "pct_from_52w_high": -11.2,
-  "volume_vs_avg": 0.19,
+  "pct_from_52w_high": -12.7,
+  "volume_vs_avg": 0.15,
   "trend": "sideways",
   "darvas": {
    "status": "in box",
    "top": 1673.7,
    "bottom": 1228.5,
-   "days_in_box": 39,
+   "days_in_box": 40,
    "last_break": null
   },
   "breakout_zones": [
@@ -280,7 +280,7 @@
    1673.7
   ],
   "support_zones": [
-   1416.92,
+   1416.93,
    1386.7,
    1228.5
   ],
@@ -644,6 +644,10 @@
    {
     "d": "2026-12-24",
     "c": 1497.2
+   },
+   {
+    "d": "2026-12-28",
+    "c": 1472.5
    }
   ]
  },

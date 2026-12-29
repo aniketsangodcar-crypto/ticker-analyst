@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29T23:00+05:30",
+ "updated": "2026-12-30T02:35+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
    "name": "Molbio Diagnostics Limited",
    "sector": "Healthcare",
    "added": "2026-12-12",
-   "price": 1453.8,
-   "pct_from_52w_high": -13.8,
+   "price": NaN,
+   "pct_from_52w_high": NaN,
    "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
@@ -25,26 +25,26 @@
    ],
    "verdict_plan": null,
    "verdict_source": null,
-   "ai_view": "A high-growth diagnostic innovator whose triple-digit earnings multiple and tender-dependent cash flows warrant caution, making it a HOLD-WATCH.",
+   "ai_view": "Despite cutting-edge point-of-care technology and rapid revenue growth, tender delays and an unreasonable valuation multiple make the risk-reward unappealing; AVOID.",
    "checks": {
     "passed": 4,
     "answered": 5
    },
    "valuation_method": "P/E band vs history/sector, adjusted for growth",
-   "pe": 109.1,
+   "pe": 107.7,
    "fair_value": null,
    "upside": null,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-29T23:00+05:30"
+   "updated": "2026-12-30T02:27+05:30"
   },
   {
    "symbol": "AEQUS",
    "name": "Aequs Limited",
    "sector": "Industrials",
    "added": "2026-12-12",
-   "price": 230.18,
-   "pct_from_52w_high": -21.9,
+   "price": NaN,
+   "pct_from_52w_high": NaN,
    "darvas": "forming",
    "setup": "avoid",
    "trigger": null,
@@ -66,7 +66,7 @@
     "built_at": "2026-12-29T05:04+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Persistent cash burn and negative returns despite revenue scale make this an AVOID.",
+   "ai_view": "With ongoing operating losses, heavy debt burden, negative cash generation, and substantial promoter share pledges, the risk-reward is decisively negative. AVOID",
    "checks": {
     "passed": 1,
     "answered": 5
@@ -77,17 +77,17 @@
    "upside": null,
    "red_flags": 2,
    "results": null,
-   "updated": "2026-12-29T23:00+05:30"
+   "updated": "2026-12-30T02:28+05:30"
   },
   {
    "symbol": "MOTILALOFS",
    "name": "Motilal Oswal Financial Services Limited",
    "sector": "Financial Services",
    "added": "2026-12-12",
-   "price": 1325.0,
-   "pct_from_52w_high": -0.4,
+   "price": NaN,
+   "pct_from_52w_high": NaN,
    "darvas": "in box",
-   "setup": "ready",
+   "setup": "wait",
    "trigger": 1336.65,
    "snowflake": {
     "value": 2,
@@ -118,26 +118,26 @@
     "built_at": "2026-12-29T05:04+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "With negative cash conversion and a fair value model showing downside against an in-line valuation, the stock is a HOLD-WATCH.",
+   "ai_view": "Earnings remain deeply cyclical with structurally negative cash flows and valuation pricing in perfection. HOLD-WATCH",
    "checks": {
     "passed": 3,
     "answered": 4
    },
    "valuation_method": "P/E vs history on through-cycle earnings, adjusted for AUM/revenue growth",
-   "pe": 29.4,
+   "pe": 30.1,
    "fair_value": 820.0,
-   "upside": -36.7,
+   "upside": -38.1,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-29T23:00+05:30"
+   "updated": "2026-12-30T02:29+05:30"
   },
   {
    "symbol": "HDFCBANK",
    "name": "HDFC Bank Limited",
    "sector": "Financial Services",
    "added": "2026-12-13",
-   "price": 850.75,
-   "pct_from_52w_high": -15.5,
+   "price": NaN,
+   "pct_from_52w_high": NaN,
    "darvas": "breakdown",
    "setup": "avoid",
    "trigger": null,
@@ -159,26 +159,26 @@
     "built_at": "2026-12-29T05:04+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "HOLD-WATCH",
+   "ai_view": "With returns below the cost of equity despite reasonable multiples, the stock requires patience: HOLD-WATCH.",
    "checks": {
     "passed": 4,
     "answered": 4
    },
    "valuation_method": "P/B justified by ROE and credit cost (residual income)",
-   "pe": 18.7,
+   "pe": 18.6,
    "fair_value": 380.0,
-   "upside": -55.7,
+   "upside": -55.3,
    "red_flags": 0,
    "results": "2027-01-16",
-   "updated": "2026-12-29T23:00+05:30"
+   "updated": "2026-12-30T02:30+05:30"
   },
   {
    "symbol": "RBA",
    "name": "Restaurant Brands Asia Limited",
    "sector": "Consumer Cyclical",
    "added": "2026-12-14",
-   "price": 88.11,
-   "pct_from_52w_high": -20.7,
+   "price": NaN,
+   "pct_from_52w_high": NaN,
    "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
@@ -200,7 +200,7 @@
     "built_at": "2026-12-29T05:04+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Burdened by persistent losses, unproven unit profitability, and heavy debt, this stock is an AVOID.",
+   "ai_view": "Given the chronic losses, dangerous leverage, and negative cash generation, investors should stay away. AVOID",
    "checks": {
     "passed": 1,
     "answered": 5
@@ -211,15 +211,15 @@
    "upside": null,
    "red_flags": 3,
    "results": null,
-   "updated": "2026-12-29T23:00+05:30"
+   "updated": "2026-12-30T02:33+05:30"
   },
   {
    "symbol": "RKFORGE",
    "name": "Ramkrishna Forgings Limited",
    "sector": "Industrials",
    "added": "2026-12-16",
-   "price": 913.15,
-   "pct_from_52w_high": -1.9,
+   "price": NaN,
+   "pct_from_52w_high": NaN,
    "darvas": "forming",
    "setup": "avoid",
    "trigger": null,
@@ -247,12 +247,12 @@
     "answered": 7
    },
    "valuation_method": "Mid-cycle earnings x through-cycle sector P/E",
-   "pe": 89.9,
+   "pe": 90.0,
    "fair_value": 542.0,
    "upside": -40.6,
    "red_flags": 4,
    "results": null,
-   "updated": "2026-12-29T23:00+05:30"
+   "updated": "2026-12-30T02:35+05:30"
   }
  ]
 }

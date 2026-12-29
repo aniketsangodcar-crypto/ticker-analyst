@@ -1,17 +1,17 @@
 {
  "symbol": "MOTILALOFS",
- "updated": "2026-12-29T23:00+05:30",
+ "updated": "2026-12-30T02:29+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Motilal Oswal Financial Services Limited",
   "sector": "Financial Services",
   "industry": "Capital Markets",
   "summary": "Motilal Oswal Financial Services Limited offers financial services in India. It operates through Wealth Management, Capital Markets, Asset and Private Wealth Management, Home Finance, and Treasury Investments segments. The company offers wealth and asset management, private wealth management, and home finance; stock broking, securities brokerage, investment funds shares brokerage, and commodity contracts brokerage services; and financial and insurance services. It also offers institutional equities services, including cash and derivatives; private equity services; and investment banking services. It serves high net worth individuals; and mutual funds, foreign institutional investors, financial institutions, and corporate clients. Motilal Oswal Financial Services Limited was founded in 1987 and is headquartered in Mumbai, India.",
-  "price": 1295.5,
-  "market_cap": 781885767680.0,
+  "price": 1325.0,
+  "market_cap": 799690194944.0,
   "beta": 0.359,
-  "pe": 29.409761,
-  "forward_pe": 21.255127,
+  "pe": 30.106794,
+  "forward_pe": 21.73913,
   "yahoo_insiders_pct": 0.52656,
   "promoter_pct": null,
   "institutions_pct": 0.2952,
@@ -164,7 +164,7 @@
    "flags": []
   },
   "q10": {
-   "pe": 29.4,
+   "pe": 30.1,
    "pe_hist_median": 29.9,
    "pe_history": [
     [
@@ -251,13 +251,13 @@
    },
    "method": "pe_history",
    "method_label": "P/E vs history on through-cycle earnings, adjusted for AUM/revenue growth",
-   "upside_base_pct": -36.7,
+   "upside_base_pct": -38.1,
    "street": {
     "mean": 1197.2,
     "lo": 1100.0,
     "hi": 1326.0,
     "n": 5,
-    "gap_pct": -7.6,
+    "gap_pct": -9.6,
     "model_vs_street_pct": -31.5
    },
    "unverified": [
@@ -266,8 +266,8 @@
    "bear": 656.0,
    "base": 820.0,
    "bull": 984.0,
-   "upside_base": -36.7,
-   "price": 1295.5,
+   "upside_base": -38.1,
+   "price": 1325.0,
    "flags": [
     "UNVERIFIED: AUM growth not available: revenue growth used as the proxy"
    ]
@@ -294,18 +294,18 @@
   }
  },
  "technicals": {
-  "close": 1325.0,
-  "rsi14": 65.3,
-  "macd": 36.01,
-  "macd_signal": 40.0,
-  "macd_histogram": -3.99,
+  "close": NaN,
+  "rsi14": 60.6,
+  "macd": 35.7,
+  "macd_signal": 39.93,
+  "macd_histogram": -4.24,
   "atr": 41.14,
-  "dma50": 1170.32,
-  "dma200": 959.34,
+  "dma50": NaN,
+  "dma200": NaN,
   "high_52w": 1330.0,
-  "pct_from_52w_high": -0.4,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 1.01,
-  "trend": "up",
+  "trend": "sideways",
   "darvas": {
    "status": "in box",
    "top": 1330.0,
@@ -318,17 +318,11 @@
     "bars_ago": 13
    }
   },
-  "breakout_zones": [
-   1330.0
-  ],
-  "support_zones": [
-   1236.9,
-   1200.7,
-   1170.32
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
-   "setup": "ready",
-   "note": "In box, 0.4% below top — buy only on close above trigger",
+   "setup": "wait",
+   "note": "Trigger nan% away",
    "entry": 1336.65,
    "stop": 1236.9,
    "target": 1536.15,
@@ -1334,38 +1328,39 @@
    },
    {
     "d": "2026-12-29",
-    "c": 1325.0
+    "c": NaN
    }
   ]
  },
  "answers": {
-  "q1": "The company generates revenue from wealth management, capital markets broking, asset management, home finance, and treasury investments. Specific percentage contributions per segment are UNVERIFIED in the provided data.",
-  "q2": "It possesses moderate brand equity in wealth management and equities research, but lacks true pricing power due to intense discount-broker competition. Regulatory fee caps in asset management and commoditized retail trading further limit pricing leverage.",
-  "q3": "Yes, Indian capital markets and asset management are projected to grow at roughly UNVERIFIED: 12-15% annually over the next 5 years. This expansion is supported by increasing financialization of household savings and formal market penetration.",
-  "q4": "Revenue grew at a 30.9% CAGR across the 4 reported years, but EPS expanded at 24.8% and rose in only 1 out of 3 comparative years. Overall growth lacks steady consistency, marked by cyclical profit swings.",
-  "q5": "As a capital markets and lending financial services firm, standard ROIC is not applicable. Its Return on Equity (ROE) stands at 14.5%, reflecting moderate returns on shareholder capital.",
-  "q6": "The balance sheet holds ₹14,453.2 crore in cash against ₹21,255.1 crore in debt, yielding net debt of ₹6,801.9 crore. Net debt to EBITDA is 2.06 with an interest cover of 2.9, warranting cautious monitoring.",
-  "q7": "No, net income conversion is poor with an aggregate 4-year free cash flow conversion rate of -115.0%. Cumulative free cash flow was -₹8,941.3 crore despite positive cumulative net profit, heavily drained by working capital and financing needs.",
-  "q8": "Institutions hold 29.5% with zero promoter shares pledged, though exact promoter ownership is UNVERIFIED from the provided NSE filings. The zero-pledge status indicates minimal forced-liquidation risk.",
-  "q9": "With cumulative operating cash flow at -₹8,263.5 crore, capital allocation relied on borrowing. It still distributed ₹1,061.1 crore in dividends, ₹198.4 crore in buybacks, and incurred ₹677.8 crore in capex.",
-  "q10": "Trading at a P/E of 29.4, the stock aligns with its 5-year median of 29.9 while EV/FCF is unmeaningful due to negative cash flows. The primary bear risk is an equity market downturn, which would severely hit trading volumes, AMC marks, and lending asset quality.",
+  "q1": "Motilal Oswal generates revenue through wealth management, broking and capital markets, asset management, home finance, and proprietary treasury investments. Specific revenue contribution percentages per segment are UNVERIFIED in the provided data.",
+  "q2": "The company has strong brand equity and an extensive distribution network in Indian wealth and broking. However, pricing power is limited due to fierce low-cost competition from discount brokers and fee compression in asset management.",
+  "q3": "The Indian wealth and capital markets sector is projected to expand at UNVERIFIED: 12-15% CAGR over the next five years. Growth will be fueled by expanding retail investor participation and financialization of household savings.",
+  "q4": "Revenue grew at a rapid 30.9% CAGR from ₹4,177.1 crore in 2023 to ₹9,374.0 crore in 2026. However, earnings consistency is weak, with EPS growing in only 1 of the last 3 years.",
+  "q5": "Standard ROIC is not applicable to capital-market and financing businesses. Its return on equity stands at 14.5%, representing moderate profitability through the cycle.",
+  "q6": "The balance sheet holds ₹21,255.1 crore in debt against ₹14,453.2 crore in cash, leaving net debt at ₹6,801.9 crore. Net debt to EBITDA is 2.06x with an interest coverage ratio of 2.9x, which warrants close monitoring.",
+  "q7": "Net income does not convert into free cash flow, with a negative 4-year conversion rate of -115.0%. Cumulative free cash flow was -₹8,941.3 crore despite ₹7,743.7 crore in net profit, heavily drained by financing and working capital needs.",
+  "q8": "Institutions own 29.5% of the company, and there is zero promoter share pledging. Exact promoter ownership is UNVERIFIED in the provided dataset.",
+  "q9": "Operating cash flow was deeply negative at -₹8,263.5 crore over 4 years due to balance sheet expansion. Despite this, the company returned ₹1,061.1 crore via dividends and ₹198.4 crore through share buybacks funded by debt.",
+  "q10": "Trading at a P/E of 30.1x, the valuation is right in line with its historical median of 29.9x. The biggest bear risk is a prolonged equity market correction, which would hammer broking volumes, AUM fees, and proprietary treasury gains simultaneously.",
   "unit_economics": [
    {
-    "metric": "Operating Margin per ₹100 Revenue",
-    "value": "₹19.9 profit per ₹100",
-    "plain": "For every ₹100 of revenue, direct and interest costs consume ₹62.4, leaving ₹19.9 as net profit for owners.",
+    "metric": "Total operating cost per ₹100 of revenue",
+    "value": "59.9%",
+    "plain": "For every ₹100 earned in revenue, the firm spends ₹59.90 on direct costs and staff salaries, pocketing ₹19.90 in profit.",
     "source": "computed"
    }
   ],
   "industry_metric": "Cost-to-income ratio",
-  "bull": "Strong market momentum and robust retail equity inflows provide massive operating leverage to its high-margin AMC and wealth management divisions.",
-  "bear": "Highly volatile market-dependent earnings combined with persistent negative operating cash flows create substantial downside risk during equity bear cycles.",
-  "verdict": "With negative cash conversion and a fair value model showing downside against an in-line valuation, the stock is a HOLD-WATCH.",
-  "peer_note": "Motilal Oswal's direct costs consume 48.6% of revenue, which is notably higher than Angel One's 30.1% and Nuvama's 33.1%.",
+  "bull": "Sustained retail inflows into mutual funds, PMS, and broking can rapidly expand fee-earning assets and operating leverage.",
+  "bear": "Negative operating cash flows and high earnings sensitivity to stock market cycles leave profits vulnerable during market downturns.",
+  "verdict": "Earnings remain deeply cyclical with structurally negative cash flows and valuation pricing in perfection. HOLD-WATCH",
+  "peer_note": "Motilal Oswal incurs higher direct costs per ₹100 of revenue (₹48.6) than peers Angel One (₹30.1) and Nuvama (₹33.1).",
   "flags": [
-   "Promoter shareholding percentage not verified from official NSE pattern",
-   "Segment-wise revenue split not verified",
-   "5-year long-term CAGR unavailable (only 4 years of financials provided)"
+   "Promoter shareholding percentage not verified from an NSE shareholding pattern source",
+   "EV/FCF is not available due to negative free cash flow",
+   "AUM growth not available: revenue growth used as proxy in DCF model",
+   "Only 4 years of financial statements available"
   ]
  },
  "peers": [
@@ -1378,7 +1373,7 @@
    "revenue_cagr": 19.6,
    "roic": null,
    "net_debt_ebitda": -4.52,
-   "pe": 30.7
+   "pe": 31.4
   },
   {
    "symbol": "IIFLSEC",
@@ -1400,7 +1395,7 @@
    "revenue_cagr": 27.9,
    "roic": null,
    "net_debt_ebitda": -6.5,
-   "pe": 28.8
+   "pe": 29.4
   }
  ],
  "red_flags": [
@@ -1417,20 +1412,6 @@
   "days": 90
  },
  "news": [
-  {
-   "id": "CBMioAFBVV95cUxPZjFXMGlfNi1EbDU3S0o3WnY2bzQwYUdROFluNmtKalUzbzNvcUFjSnd1djlRR3FWSmtuUmpFTlE0ZW1wdHJIOHdCckVrNXM2NjdSMTFsbThkTWNrN0dUNFJBYlVPT21LcWJ4cG56blFQamFiRWtkcnBCc0NBTTJEUE9rSlJpYlFhSG5VREJockZZY0gyVXU4TkVOQWlrS2FC",
-   "title": "Motilal Oswal Financial Services Share Price Rises 2.49% - Univest",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZjFXMGlfNi1EbDU3S0o3WnY2bzQwYUdROFluNmtKalUzbzNvcUFjSnd1djlRR3FWSmtuUmpFTlE0ZW1wdHJIOHdCckVrNXM2NjdSMTFsbThkTWNrN0dUNFJBYlVPT21LcWJ4cG56blFQamFiRWtkcnBCc0NBTTJEUE9rSlJpYlFhSG5VREJockZZY0gyVXU4TkVOQWlrS2FC?oc=5",
-   "date": "Tue, 06 Oct 2026 07:00:00 GMT",
-   "source": "Univest"
-  },
-  {
-   "id": "CBMifkFVX3lxTE1Bdi1ZbFh1cVg2UUNNYmNhZUticWxSOTJtWEVaY1c0ZWl3VGV2VmlKWHhrZjN2c09tQmtnd3Z2UjlESkpPcHRsSXRQV1Y4cVNYYjh2UWU3dWhBdmdDZXIxYmZ5Xy1sdW1GV1VjQW8zRG5qdGdXOUsxek83YXYtQQ",
-   "title": "Motilal Oswal Financial Services Limited Market Cap – NSE:MOTILALOFS - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Bdi1ZbFh1cVg2UUNNYmNhZUticWxSOTJtWEVaY1c0ZWl3VGV2VmlKWHhrZjN2c09tQmtnd3Z2UjlESkpPcHRsSXRQV1Y4cVNYYjh2UWU3dWhBdmdDZXIxYmZ5Xy1sdW1GV1VjQW8zRG5qdGdXOUsxek83YXYtQQ?oc=5",
-   "date": "Wed, 23 Dec 2026 05:03:13 GMT",
-   "source": "TradingView"
-  },
   {
    "id": "CBMibEFVX3lxTE0wRGhGTGNVRlUtSWJTbHU3a0lZWVp6d0wxekxrV1NBYzBZOHVjOE1vOEJlXzlxVkp4bDU4bExhbllxdFU4a3NqaXlrbEpYc2laZTN4anlSZ1RsZG1rVEY2elRpN3R5RnNtMEJ0Mg",
    "title": "Motilal Oswal Fin Share Price - Live NSE: MOTILALOFS Stock Price & Chart - Upstox",
@@ -1453,24 +1434,17 @@
    "source": "Simply Wall St"
   },
   {
-   "id": "CBMigwFBVV95cUxPaTlJNGFBVE1jLW1BZGpUNVFJNVJxV3I5RnRyNEFCenp5NVhJaDZCbC04T04zd2I0Zm81U0tUd01HS1dnR0xWTEFTY2M5UlV3MmN5Y2VwQnBwbTU3TVE2ZXdncHN1OGNlWUhyeTJHMENCUFBrRG1FZHRPT2FFRU9VOXdWYw",
-   "title": "Motilal Oswal Financial Services Limited Stock Price Prediction: Today, Tomorrow, Next Week (MOTILALOFS/INR) - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaTlJNGFBVE1jLW1BZGpUNVFJNVJxV3I5RnRyNEFCenp5NVhJaDZCbC04T04zd2I0Zm81U0tUd01HS1dnR0xWTEFTY2M5UlV3MmN5Y2VwQnBwbTU3TVE2ZXdncHN1OGNlWUhyeTJHMENCUFBrRG1FZHRPT2FFRU9VOXdWYw?oc=5",
-   "date": "Sun, 20 Dec 2026 14:40:38 GMT",
+   "id": "CBMiaEFVX3lxTE1KNEhCY2ZDY2J6QmJEY1EwRHoxVU1QZEM2YlFJcFhCMVFyaFF4LWx2ZWQzQXpEZ2h6RUExc1dHd01HU05IN1VkcXhzQ2ZNNmU0azRVVTNsX1FpSnd1blZPNDVtM0NVZVFi",
+   "title": "Motilal Oswal Financial Services Limited Stock Price Today | MOTILALOFS/INR Live Chart & News - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KNEhCY2ZDY2J6QmJEY1EwRHoxVU1QZEM2YlFJcFhCMVFyaFF4LWx2ZWQzQXpEZ2h6RUExc1dHd01HU05IN1VkcXhzQ2ZNNmU0azRVVTNsX1FpSnd1blZPNDVtM0NVZVFi?oc=5",
+   "date": "Thu, 03 Dec 2026 08:00:00 GMT",
    "source": "Traders Union"
   },
   {
-   "id": "CBMivAFBVV95cUxOdGh5aERITW41X3lka1R1OUJWbF9NdE9iLUF5emdkc3pFLXl5MDRnQThfVFo4Q1RYcFpNN1BMMUhON2JHejByaExqQldBSkpHeWtQNHdDWmdIRXhpd2Y3dzlLTElBR2lHLVotdHF1LWlYcHNQXzBHcHlYVmZYak4zcGpTako1bGtRNW8ya2VLNXVlVTZPcURoRmZKRTE2UVBPdVZES3hWeWdnTGJ1TkNkTVloYy1uZElMMGRyag",
-   "title": "Motilal Oswal Financial Services Reports Record Q1 FY27 Results: Total PAT Reaches ₹1,513 Crore Driven by AMC Growth - EquityBulls",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdGh5aERITW41X3lka1R1OUJWbF9NdE9iLUF5emdkc3pFLXl5MDRnQThfVFo4Q1RYcFpNN1BMMUhON2JHejByaExqQldBSkpHeWtQNHdDWmdIRXhpd2Y3dzlLTElBR2lHLVotdHF1LWlYcHNQXzBHcHlYVmZYak4zcGpTako1bGtRNW8ya2VLNXVlVTZPcURoRmZKRTE2UVBPdVZES3hWeWdnTGJ1TkNkTVloYy1uZElMMGRyag?oc=5",
-   "date": "Fri, 24 Jul 2026 07:00:00 GMT",
-   "source": "EquityBulls"
-  },
-  {
-   "id": "CBMimAFBVV95cUxPZXJkOTZGdnN0TWk0bGNFSTc0RWlDOEJGcVJTUGt4RjZ2NzYtWlktUUZYU2xfaEVHSDNzZkk2OVIyT2ZLd1BvR3NhSUQ1eHozc05qeXFEczVqZldseUxBSmpWMjhkV3hCalhDbzVQVlN2dDliV0JzSVFyRWlzUFpnQi1lZldJRVRuVXZySDBnQ0toekYtVk52eQ",
-   "title": "Motilal Oswal Financial Services Share Price Rises Today - Univest",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZXJkOTZGdnN0TWk0bGNFSTc0RWlDOEJGcVJTUGt4RjZ2NzYtWlktUUZYU2xfaEVHSDNzZkk2OVIyT2ZLd1BvR3NhSUQ1eHozc05qeXFEczVqZldseUxBSmpWMjhkV3hCalhDbzVQVlN2dDliV0JzSVFyRWlzUFpnQi1lZldJRVRuVXZySDBnQ0toekYtVk52eQ?oc=5",
-   "date": "Thu, 17 Dec 2026 08:00:00 GMT",
+   "id": "CBMioAFBVV95cUxPZjFXMGlfNi1EbDU3S0o3WnY2bzQwYUdROFluNmtKalUzbzNvcUFjSnd1djlRR3FWSmtuUmpFTlE0ZW1wdHJIOHdCckVrNXM2NjdSMTFsbThkTWNrN0dUNFJBYlVPT21LcWJ4cG56blFQamFiRWtkcnBCc0NBTTJEUE9rSlJpYlFhSG5VREJockZZY0gyVXU4TkVOQWlrS2FC",
+   "title": "Motilal Oswal Financial Services Share Price Rises 2.49% - Univest",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZjFXMGlfNi1EbDU3S0o3WnY2bzQwYUdROFluNmtKalUzbzNvcUFjSnd1djlRR3FWSmtuUmpFTlE0ZW1wdHJIOHdCckVrNXM2NjdSMTFsbThkTWNrN0dUNFJBYlVPT21LcWJ4cG56blFQamFiRWtkcnBCc0NBTTJEUE9rSlJpYlFhSG5VREJockZZY0gyVXU4TkVOQWlrS2FC?oc=5",
+   "date": "Tue, 06 Oct 2026 07:00:00 GMT",
    "source": "Univest"
   },
   {
@@ -1486,6 +1460,13 @@
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZXJZOUJ0X05MaWM2TGs5SWhlTWFxUndnZG5uN29CWHQ2RDY2SVVuNjFuYndKSENMX0pjaS1CM08zOTNlanNRVk0ySzFsSDBocGFod3l4d2p0SkNuNW0yNlplYWlTX0VyMWRyQVMtRnZNcEljckF2RXdySnotbXptRDdfUWx5SmJJY0hiell0VGxMYjJlRGUtOFJwbHFUZ2FNcUZGVkVBUTByRTdxbVhOMEtBZ2JaTXpFWlExV29sOEtFNmxBa29hYUwxcDJSVEtpaUdiUkVhX0IyWmdoSV9aNzNIeWRkREtJdVpCRmExLWRtYnc3a2ZhZ3l3UU9qNE9FZV9QaA?oc=5",
    "date": "Fri, 24 Jul 2026 07:00:00 GMT",
    "source": "Kalkine India"
+  },
+  {
+   "id": "CBMifkFVX3lxTE1Bdi1ZbFh1cVg2UUNNYmNhZUticWxSOTJtWEVaY1c0ZWl3VGV2VmlKWHhrZjN2c09tQmtnd3Z2UjlESkpPcHRsSXRQV1Y4cVNYYjh2UWU3dWhBdmdDZXIxYmZ5Xy1sdW1GV1VjQW8zRG5qdGdXOUsxek83YXYtQQ",
+   "title": "Motilal Oswal Financial Services Limited Market Cap – NSE:MOTILALOFS - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Bdi1ZbFh1cVg2UUNNYmNhZUticWxSOTJtWEVaY1c0ZWl3VGV2VmlKWHhrZjN2c09tQmtnd3Z2UjlESkpPcHRsSXRQV1Y4cVNYYjh2UWU3dWhBdmdDZXIxYmZ5Xy1sdW1GV1VjQW8zRG5qdGdXOUsxek83YXYtQQ?oc=5",
+   "date": "Wed, 23 Dec 2026 05:03:13 GMT",
+   "source": "TradingView"
   }
  ],
  "announcements": [
@@ -1653,12 +1634,13 @@
   }
  ],
  "data_flags": [
-  "5-year long-term CAGR unavailable (only 4 years of financials provided)",
+  "AUM growth not available: revenue growth used as proxy in DCF model",
+  "EV/FCF is not available due to negative free cash flow",
   "EV/FCF n/a (free cash flow negative, near zero or missing)",
+  "Only 4 years of financial statements available",
   "Only 4 years of statements available (Yahoo gives ~4); 5-year view not verifiable",
   "Promoter shareholding not verified from an NSE shareholding-pattern source",
-  "Promoter shareholding percentage not verified from official NSE pattern",
-  "Segment-wise revenue split not verified",
+  "Promoter shareholding percentage not verified from an NSE shareholding pattern source",
   "UNVERIFIED: AUM growth not available: revenue growth used as the proxy",
   "Use ROE as context; separately assess asset quality, capital adequacy, NIM, credit cost and leverage.",
   "Yahoo insider ownership is not a substitute for Indian promoter shareholding"

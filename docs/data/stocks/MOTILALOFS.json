@@ -1,6 +1,6 @@
 {
  "symbol": "MOTILALOFS",
- "updated": "2026-12-29T05:03+05:30",
+ "updated": "2026-12-29T17:59+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Motilal Oswal Financial Services Limited",
@@ -294,35 +294,41 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 59.5,
-  "macd": 37.79,
-  "macd_signal": 41.41,
-  "macd_histogram": -3.62,
-  "atr": 40.46,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 1325.0,
+  "rsi14": 65.3,
+  "macd": 36.01,
+  "macd_signal": 40.0,
+  "macd_histogram": -3.99,
+  "atr": 41.14,
+  "dma50": 1170.32,
+  "dma200": 959.34,
   "high_52w": 1330.0,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.47,
-  "trend": "sideways",
+  "pct_from_52w_high": -0.4,
+  "volume_vs_avg": 1.01,
+  "trend": "up",
   "darvas": {
    "status": "in box",
    "top": 1330.0,
    "bottom": 1236.9,
-   "days_in_box": 3,
+   "days_in_box": 4,
    "last_break": {
     "date": "2026-12-09",
     "type": "breakout",
     "level": 1277.8,
-    "bars_ago": 12
+    "bars_ago": 13
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   1330.0
+  ],
+  "support_zones": [
+   1236.9,
+   1200.7,
+   1170.32
+  ],
   "swing": {
-   "setup": "wait",
-   "note": "Trigger nan% away",
+   "setup": "ready",
+   "note": "In box, 0.4% below top — buy only on close above trigger",
    "entry": 1336.65,
    "stop": 1236.9,
    "target": 1536.15,
@@ -330,10 +336,6 @@
    "next_resistance": null
   },
   "chart": [
-   {
-    "d": "2025-12-22",
-    "c": 888.15
-   },
    {
     "d": "2025-12-23",
     "c": 881.05
@@ -1328,7 +1330,11 @@
    },
    {
     "d": "2026-12-28",
-    "c": NaN
+    "c": 1295.5
+   },
+   {
+    "d": "2026-12-29",
+    "c": 1325.0
    }
   ]
  },
@@ -1411,6 +1417,20 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMioAFBVV95cUxPZjFXMGlfNi1EbDU3S0o3WnY2bzQwYUdROFluNmtKalUzbzNvcUFjSnd1djlRR3FWSmtuUmpFTlE0ZW1wdHJIOHdCckVrNXM2NjdSMTFsbThkTWNrN0dUNFJBYlVPT21LcWJ4cG56blFQamFiRWtkcnBCc0NBTTJEUE9rSlJpYlFhSG5VREJockZZY0gyVXU4TkVOQWlrS2FC",
+   "title": "Motilal Oswal Financial Services Share Price Rises 2.49% - Univest",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZjFXMGlfNi1EbDU3S0o3WnY2bzQwYUdROFluNmtKalUzbzNvcUFjSnd1djlRR3FWSmtuUmpFTlE0ZW1wdHJIOHdCckVrNXM2NjdSMTFsbThkTWNrN0dUNFJBYlVPT21LcWJ4cG56blFQamFiRWtkcnBCc0NBTTJEUE9rSlJpYlFhSG5VREJockZZY0gyVXU4TkVOQWlrS2FC?oc=5",
+   "date": "Tue, 06 Oct 2026 07:00:00 GMT",
+   "source": "Univest"
+  },
+  {
+   "id": "CBMifkFVX3lxTE1Bdi1ZbFh1cVg2UUNNYmNhZUticWxSOTJtWEVaY1c0ZWl3VGV2VmlKWHhrZjN2c09tQmtnd3Z2UjlESkpPcHRsSXRQV1Y4cVNYYjh2UWU3dWhBdmdDZXIxYmZ5Xy1sdW1GV1VjQW8zRG5qdGdXOUsxek83YXYtQQ",
+   "title": "Motilal Oswal Financial Services Limited Market Cap – NSE:MOTILALOFS - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Bdi1ZbFh1cVg2UUNNYmNhZUticWxSOTJtWEVaY1c0ZWl3VGV2VmlKWHhrZjN2c09tQmtnd3Z2UjlESkpPcHRsSXRQV1Y4cVNYYjh2UWU3dWhBdmdDZXIxYmZ5Xy1sdW1GV1VjQW8zRG5qdGdXOUsxek83YXYtQQ?oc=5",
+   "date": "Wed, 23 Dec 2026 05:03:13 GMT",
+   "source": "TradingView"
+  },
   {
    "id": "CBMibEFVX3lxTE0wRGhGTGNVRlUtSWJTbHU3a0lZWVp6d0wxekxrV1NBYzBZOHVjOE1vOEJlXzlxVkp4bDU4bExhbllxdFU4a3NqaXlrbEpYc2laZTN4anlSZ1RsZG1rVEY2elRpN3R5RnNtMEJ0Mg",
    "title": "Motilal Oswal Fin Share Price - Live NSE: MOTILALOFS Stock Price & Chart - Upstox",
@@ -1645,7 +1665,7 @@
  ],
  "verdict": {
   "verdict": "BUY",
-  "price": 1289.4,
+  "price": 1295.5,
   "dots": [
    1,
    -1,
@@ -1654,18 +1674,18 @@
    1
   ],
   "positive": 4,
-  "reason": "Gate ✓ · RSI 60 · Wave wave 1/5 · Value -50%",
+  "reason": "Gate ✓ · RSI 61 · Wave wave 1/5 · Value -50%",
   "caps": [],
   "plan": {
-   "entry": 1289.4,
+   "entry": 1295.5,
    "entry_type": "buy at the next open (limit 1% above close)",
-   "stop": 1206.47,
-   "target1": 1455.26,
-   "target2": 1538.19,
+   "stop": 1214.59,
+   "target1": 1457.33,
+   "target2": 1538.24,
    "target2_basis": "3R",
-   "risk_pct": 6.4,
-   "size_hint_qty": 58,
-   "size_hint_value": 74785,
+   "risk_pct": 6.2,
+   "size_hint_qty": 57,
+   "size_hint_value": 73844,
    "size_basis": "1% of Rs 500,000 at risk, max 15% per stock",
    "invalidation": 886.75,
    "invalidation_basis": "wave count"
@@ -1675,8 +1695,8 @@
   "wave": "up wave 1 of 5 (new impulse)",
   "invalidation": 886.75,
   "source": {
-   "session_date": "2026-12-24",
-   "built_at": "2026-12-26T12:28+05:30",
+   "session_date": "2026-12-28",
+   "built_at": "2026-12-29T05:04+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

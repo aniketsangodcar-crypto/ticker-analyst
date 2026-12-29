@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29T05:06+05:30",
+ "updated": "2026-12-29T17:59+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
    "name": "Molbio Diagnostics Limited",
    "sector": "Healthcare",
    "added": "2026-12-12",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
+   "price": 1453.8,
+   "pct_from_52w_high": -13.8,
    "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
@@ -36,15 +36,15 @@
    "upside": null,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-29T05:00+05:30"
+   "updated": "2026-12-29T17:58+05:30"
   },
   {
    "symbol": "AEQUS",
    "name": "Aequs Limited",
    "sector": "Industrials",
    "added": "2026-12-12",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
+   "price": 230.18,
+   "pct_from_52w_high": -21.9,
    "darvas": "forming",
    "setup": "avoid",
    "trigger": null,
@@ -56,14 +56,14 @@
     "dividend": 0
    },
    "verdict": "AVOID",
-   "verdict_reason": "Gate ✗ · RSI 52 · Wave unclear",
+   "verdict_reason": "Gate ✗ · RSI 47 · Wave wave 3/5",
    "verdict_caps": [
     "quality veto: fails gate: ROE -18% < 15%"
    ],
    "verdict_plan": null,
    "verdict_source": {
-    "session_date": "2026-12-24",
-    "built_at": "2026-12-26T12:28+05:30",
+    "session_date": "2026-12-28",
+    "built_at": "2026-12-29T05:04+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Persistent cash burn and negative returns despite revenue scale make this an AVOID.",
@@ -77,17 +77,17 @@
    "upside": null,
    "red_flags": 2,
    "results": null,
-   "updated": "2026-12-29T05:01+05:30"
+   "updated": "2026-12-29T17:58+05:30"
   },
   {
    "symbol": "MOTILALOFS",
    "name": "Motilal Oswal Financial Services Limited",
    "sector": "Financial Services",
    "added": "2026-12-12",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
+   "price": 1325.0,
+   "pct_from_52w_high": -0.4,
    "darvas": "in box",
-   "setup": "wait",
+   "setup": "ready",
    "trigger": 1336.65,
    "snowflake": {
     "value": 2,
@@ -97,25 +97,25 @@
     "dividend": 0
    },
    "verdict": "BUY",
-   "verdict_reason": "Gate ✓ · RSI 60 · Wave wave 1/5 · Value -50%",
+   "verdict_reason": "Gate ✓ · RSI 61 · Wave wave 1/5 · Value -50%",
    "verdict_caps": [],
    "verdict_plan": {
-    "entry": 1289.4,
+    "entry": 1295.5,
     "entry_type": "buy at the next open (limit 1% above close)",
-    "stop": 1206.47,
-    "target1": 1455.26,
-    "target2": 1538.19,
+    "stop": 1214.59,
+    "target1": 1457.33,
+    "target2": 1538.24,
     "target2_basis": "3R",
-    "risk_pct": 6.4,
-    "size_hint_qty": 58,
-    "size_hint_value": 74785,
+    "risk_pct": 6.2,
+    "size_hint_qty": 57,
+    "size_hint_value": 73844,
     "size_basis": "1% of Rs 500,000 at risk, max 15% per stock",
     "invalidation": 886.75,
     "invalidation_basis": "wave count"
    },
    "verdict_source": {
-    "session_date": "2026-12-24",
-    "built_at": "2026-12-26T12:28+05:30",
+    "session_date": "2026-12-28",
+    "built_at": "2026-12-29T05:04+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "With negative cash conversion and a fair value model showing downside against an in-line valuation, the stock is a HOLD-WATCH.",
@@ -129,16 +129,16 @@
    "upside": -36.7,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-29T05:03+05:30"
+   "updated": "2026-12-29T17:59+05:30"
   },
   {
    "symbol": "HDFCBANK",
    "name": "HDFC Bank Limited",
    "sector": "Financial Services",
    "added": "2026-12-13",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
-   "darvas": "in box",
+   "price": 850.75,
+   "pct_from_52w_high": -15.5,
+   "darvas": "breakdown",
    "setup": "avoid",
    "trigger": null,
    "snowflake": {
@@ -149,14 +149,14 @@
     "dividend": 3
    },
    "verdict": "AVOID",
-   "verdict_reason": "Gate ✗ · RSI 56 · Wave wave 1/5 · Value -54%",
+   "verdict_reason": "Gate ✗ · RSI 55 · Wave wave 1/5 · Value -54%",
    "verdict_caps": [
     "quality veto: fails gate: ROE 11% < 15%"
    ],
    "verdict_plan": null,
    "verdict_source": {
-    "session_date": "2026-12-24",
-    "built_at": "2026-12-26T12:28+05:30",
+    "session_date": "2026-12-28",
+    "built_at": "2026-12-29T05:04+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "HOLD-WATCH",
@@ -170,15 +170,15 @@
    "upside": -55.7,
    "red_flags": 0,
    "results": "2027-01-16",
-   "updated": "2026-12-29T05:03+05:30"
+   "updated": "2026-12-29T17:59+05:30"
   },
   {
    "symbol": "RBA",
    "name": "Restaurant Brands Asia Limited",
    "sector": "Consumer Cyclical",
    "added": "2026-12-14",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
+   "price": 88.11,
+   "pct_from_52w_high": -20.7,
    "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
@@ -190,14 +190,14 @@
     "dividend": 0
    },
    "verdict": "AVOID",
-   "verdict_reason": "Gate ✗ · RSI 44 · Wave down wave 3/5 · Value -82%",
+   "verdict_reason": "Gate ✗ · RSI 39 · Wave down wave 3/5 · Value -83%",
    "verdict_caps": [
     "quality veto: fails gate: ROE -13% < 15%; D/E 1.2x too high"
    ],
    "verdict_plan": null,
    "verdict_source": {
-    "session_date": "2026-12-24",
-    "built_at": "2026-12-26T12:28+05:30",
+    "session_date": "2026-12-28",
+    "built_at": "2026-12-29T05:04+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Burdened by persistent losses, unproven unit profitability, and heavy debt, this stock is an AVOID.",
@@ -211,15 +211,15 @@
    "upside": null,
    "red_flags": 3,
    "results": null,
-   "updated": "2026-12-29T05:05+05:30"
+   "updated": "2026-12-29T17:59+05:30"
   },
   {
    "symbol": "RKFORGE",
    "name": "Ramkrishna Forgings Limited",
    "sector": "Industrials",
    "added": "2026-12-16",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
+   "price": 913.15,
+   "pct_from_52w_high": -1.9,
    "darvas": "forming",
    "setup": "avoid",
    "trigger": null,
@@ -231,14 +231,14 @@
     "dividend": 0
    },
    "verdict": "AVOID",
-   "verdict_reason": "Gate ✗ · RSI 61 · Wave wave 1/5 · Value -43%",
+   "verdict_reason": "Gate ✗ · RSI 67 · Wave wave 1/5 · Value -45%",
    "verdict_caps": [
     "quality veto: fails gate: ROE 6% < 15%"
    ],
    "verdict_plan": null,
    "verdict_source": {
-    "session_date": "2026-12-24",
-    "built_at": "2026-12-26T12:28+05:30",
+    "session_date": "2026-12-28",
+    "built_at": "2026-12-29T05:04+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "AVOID",
@@ -252,7 +252,7 @@
    "upside": -40.6,
    "red_flags": 4,
    "results": null,
-   "updated": "2026-12-29T05:06+05:30"
+   "updated": "2026-12-29T17:59+05:30"
   }
  ]
 }

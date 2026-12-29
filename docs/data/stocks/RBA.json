@@ -1,6 +1,6 @@
 {
  "symbol": "RBA",
- "updated": "2026-12-29T05:05+05:30",
+ "updated": "2026-12-29T17:59+05:30",
  "added": "2026-12-14",
  "info": {
   "name": "Restaurant Brands Asia Limited",
@@ -272,41 +272,45 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 43.6,
-  "macd": -0.08,
-  "macd_signal": 0.5,
-  "macd_histogram": -0.58,
-  "atr": 3.45,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 88.11,
+  "rsi14": 42.8,
+  "macd": -0.7,
+  "macd_signal": 0.19,
+  "macd_histogram": -0.89,
+  "atr": 3.48,
+  "dma50": 90.91,
+  "dma200": 80.29,
   "high_52w": 111.15,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.81,
+  "pct_from_52w_high": -20.7,
+  "volume_vs_avg": 0.85,
   "trend": "sideways",
   "darvas": {
    "status": "in box",
    "top": 101.0,
    "bottom": 85.5,
-   "days_in_box": 33,
+   "days_in_box": 34,
    "last_break": {
     "date": "2026-09-18",
     "type": "breakdown",
     "level": 95.17,
-    "bars_ago": 66
+    "bars_ago": 67
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   93.93,
+   97.0,
+   99.45
+  ],
+  "support_zones": [
+   85.5,
+   84.06,
+   80.29
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE -13% < 15%; D/E 1.2x too high)"
   },
   "chart": [
-   {
-    "d": "2025-12-22",
-    "c": 64.74
-   },
    {
     "d": "2025-12-23",
     "c": 66.23
@@ -1301,7 +1305,11 @@
    },
    {
     "d": "2026-12-28",
-    "c": NaN
+    "c": 86.61
+   },
+   {
+    "d": "2026-12-29",
+    "c": 88.11
    }
   ]
  },
@@ -1626,27 +1634,27 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 89.15,
+  "price": 86.61,
   "dots": [
    -2,
    -1,
    0,
    -1,
-   2
+   1
   ],
   "positive": 1,
-  "reason": "Gate ✗ · RSI 44 · Wave down wave 3/5 · Value -82%",
+  "reason": "Gate ✗ · RSI 39 · Wave down wave 3/5 · Value -83%",
   "caps": [
    "quality veto: fails gate: ROE -13% < 15%; D/E 1.2x too high"
   ],
   "plan": null,
   "change": null,
-  "fund_asof": "2026-12-25",
+  "fund_asof": "2026-12-29",
   "wave": "down wave 3 of 5 (early, below the wave-1 top)",
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-24",
-   "built_at": "2026-12-26T12:28+05:30",
+   "session_date": "2026-12-28",
+   "built_at": "2026-12-29T05:04+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-29T05:03+05:30",
+ "updated": "2026-12-29T17:59+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -299,41 +299,44 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 56.4,
-  "macd": 16.36,
-  "macd_signal": 20.88,
-  "macd_histogram": -4.52,
-  "atr": 14.48,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 850.75,
+  "rsi14": 51.0,
+  "macd": 12.28,
+  "macd_signal": 18.86,
+  "macd_histogram": -6.58,
+  "atr": 14.95,
+  "dma50": 806.29,
+  "dma200": 772.74,
   "high_52w": 1006.4,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.46,
-  "trend": "sideways",
+  "pct_from_52w_high": -15.5,
+  "volume_vs_avg": 1.37,
+  "trend": "up",
   "darvas": {
-   "status": "in box",
-   "top": 886.3,
-   "bottom": 858.0,
-   "days_in_box": 3,
+   "status": "breakdown",
+   "top": null,
+   "bottom": null,
+   "days_in_box": null,
    "last_break": {
-    "date": "2026-10-26",
+    "date": "2026-12-28",
     "type": "breakdown",
-    "level": 690.5,
-    "bars_ago": 42
+    "level": 858.0,
+    "bars_ago": 1
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   886.3,
+   994.0
+  ],
+  "support_zones": [
+   846.0,
+   806.29,
+   762.25
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 11% < 15%)"
   },
   "chart": [
-   {
-    "d": "2025-12-22",
-    "c": 987.7
-   },
    {
     "d": "2025-12-23",
     "c": 996.6
@@ -1328,7 +1331,11 @@
    },
    {
     "d": "2026-12-28",
-    "c": NaN
+    "c": 857.55
+   },
+   {
+    "d": "2026-12-29",
+    "c": 850.75
    }
   ]
  },
@@ -1404,7 +1411,7 @@
  "results_date": {
   "date": "2027-01-16",
   "purpose": "Board Meeting Intimation HDFC BANK LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to in",
-  "days_away": 19
+  "days_away": 18
  },
  "insiders": {
   "buy_cr": 0.0,
@@ -1412,6 +1419,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMiV0FVX3lxTFBxMzZZdnp3Z1NiWnB5QkpfU0U1UHFlMTZrX3BvbHdJN214RnpLbU9tMkNMQzhQRi1vS296dm81QktWVVJNOHFxMFhqemJQR25sVUVhUU16aw",
+   "title": "HDFC Bank Limited ADR (HDB) Share Price Today, Live Chart and News - TechGraph",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxMzZZdnp3Z1NiWnB5QkpfU0U1UHFlMTZrX3BvbHdJN214RnpLbU9tMkNMQzhQRi1vS296dm81QktWVVJNOHFxMFhqemJQR25sVUVhUU16aw?oc=5",
+   "date": "Mon, 21 Sep 2026 11:11:45 GMT",
+   "source": "TechGraph"
+  },
   {
    "id": "CBMia0FVX3lxTE5aN1hUNVlDOTVoMVpJZ2lrQ2ZhdmhQTnUzakVpNWRCQ0Z1eXVFZnNJYy1zSlBqNFJEMlpJbFhMV01tYWFocXY0UUtaUU5ocm9jNTV4RllWbGp5MlZhaTYyeXB1RDFSU2t6NW93",
    "title": "HDFCBANK Outlook for the Week (December 28, 2026 – January 01, 2027) - Equitypandit",
@@ -1620,7 +1634,7 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 859.8,
+  "price": 857.55,
   "dots": [
    -2,
    -1,
@@ -1629,7 +1643,7 @@
    2
   ],
   "positive": 2,
-  "reason": "Gate ✗ · RSI 56 · Wave wave 1/5 · Value -54%",
+  "reason": "Gate ✗ · RSI 55 · Wave wave 1/5 · Value -54%",
   "caps": [
    "quality veto: fails gate: ROE 11% < 15%"
   ],
@@ -1639,8 +1653,8 @@
   "wave": "up wave 1 of 5 (new impulse)",
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-24",
-   "built_at": "2026-12-26T12:28+05:30",
+   "session_date": "2026-12-28",
+   "built_at": "2026-12-29T05:04+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

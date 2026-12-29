@@ -1,6 +1,6 @@
 {
  "symbol": "AEQUS",
- "updated": "2026-12-29T05:01+05:30",
+ "updated": "2026-12-29T17:58+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
@@ -258,17 +258,17 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 52.2,
-  "macd": 1.03,
-  "macd_signal": -0.22,
-  "macd_histogram": 1.25,
-  "atr": 9.23,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 230.18,
+  "rsi14": 48.6,
+  "macd": 0.34,
+  "macd_signal": -0.18,
+  "macd_histogram": 0.52,
+  "atr": 8.93,
+  "dma50": 231.26,
+  "dma200": 214.98,
   "high_52w": 294.7,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.24,
+  "pct_from_52w_high": -21.9,
+  "volume_vs_avg": 0.66,
   "trend": "sideways",
   "darvas": {
    "status": "forming",
@@ -279,20 +279,24 @@
     "date": "2026-10-15",
     "type": "breakdown",
     "level": 260.6,
-    "bars_ago": 48
+    "bars_ago": 49
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   246.0,
+   256.2,
+   271.21
+  ],
+  "support_zones": [
+   216.62,
+   213.41,
+   196.5
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE -18% < 15%)"
   },
   "chart": [
-   {
-    "d": "2025-12-22",
-    "c": 144.64
-   },
    {
     "d": "2025-12-23",
     "c": 142.33
@@ -1287,7 +1291,11 @@
    },
    {
     "d": "2026-12-28",
-    "c": NaN
+    "c": 228.53
+   },
+   {
+    "d": "2026-12-29",
+    "c": 230.18
    }
   ]
  },
@@ -1579,27 +1587,27 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 235.11,
+  "price": 228.53,
   "dots": [
    -2,
    1,
    0,
-   0,
+   1,
    1
   ],
-  "positive": 2,
-  "reason": "Gate ✗ · RSI 52 · Wave unclear",
+  "positive": 3,
+  "reason": "Gate ✗ · RSI 47 · Wave wave 3/5",
   "caps": [
    "quality veto: fails gate: ROE -18% < 15%"
   ],
   "plan": null,
   "change": null,
   "fund_asof": "2026-12-25",
-  "wave": null,
+  "wave": "up wave 3 of 5 (early, below the wave-1 top)",
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-24",
-   "built_at": "2026-12-26T12:28+05:30",
+   "session_date": "2026-12-28",
+   "built_at": "2026-12-29T05:04+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

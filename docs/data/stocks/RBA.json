@@ -1,17 +1,17 @@
 {
  "symbol": "RBA",
- "updated": "2026-12-30T22:47+05:30",
+ "updated": "2026-12-31T02:07+05:30",
  "added": "2026-12-14",
  "info": {
   "name": "Restaurant Brands Asia Limited",
   "sector": "Consumer Cyclical",
   "industry": "Restaurants",
   "summary": "Restaurant Brands Asia Limited, together with its subsidiaries, operates quick service restaurant chains in India and Indonesia. It develops, establishes, operates, and franchises restaurants under the Burger King brand in India, as well as Burger King and POPEYES brands in Indonesia. The company was formerly known as Burger King India Limited and changed its name to Restaurant Brands Asia Limited in February 2022. Restaurant Brands Asia Limited was incorporated in 2013 and is based in Mumbai, India.",
-  "price": 88.11,
-  "market_cap": 62754373632.0,
+  "price": 86.86,
+  "market_cap": 61864087552.0,
   "beta": 0.419,
   "pe": null,
-  "forward_pe": 132.24567,
+  "forward_pe": 130.36952,
   "yahoo_insiders_pct": 0.47597,
   "promoter_pct": null,
   "institutions_pct": 0.28217,
@@ -245,10 +245,10 @@
     "lo": 88.0,
     "hi": 125.0,
     "n": 10,
-    "gap_pct": 25.8
+    "gap_pct": 27.6
    },
    "unverified": [],
-   "price": 88.11
+   "price": 86.86
   },
   "checks": {
    "items": {
@@ -272,16 +272,16 @@
   }
  },
  "technicals": {
-  "close": 86.86,
-  "rsi14": 40.6,
-  "macd": -0.95,
-  "macd_signal": -0.04,
-  "macd_histogram": -0.91,
+  "close": NaN,
+  "rsi14": 42.8,
+  "macd": -0.7,
+  "macd_signal": 0.01,
+  "macd_histogram": -0.71,
   "atr": 3.39,
-  "dma50": 90.82,
-  "dma200": 80.41,
+  "dma50": NaN,
+  "dma200": NaN,
   "high_52w": 111.15,
-  "pct_from_52w_high": -21.9,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 1.23,
   "trend": "sideways",
   "darvas": {
@@ -296,16 +296,8 @@
     "bars_ago": 68
    }
   },
-  "breakout_zones": [
-   93.93,
-   97.0,
-   99.45
-  ],
-  "support_zones": [
-   85.5,
-   84.06,
-   80.41
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE -13% < 15%; D/E 1.2x too high)"
@@ -1309,47 +1301,75 @@
    },
    {
     "d": "2026-12-30",
-    "c": 86.86
+    "c": NaN
    }
   ]
  },
  "answers": {
-  "q1": "The company earns revenue by selling burgers, sides, and beverages through company-owned Burger King restaurants in India and Indonesia, plus Popeyes in Indonesia. India operations drive an UNVERIFIED: ~75% of sales, with Indonesia contributing the rest.",
-  "q2": "It holds exclusive master franchise rights for Burger King, giving it brand visibility and prime retail locations. However, fierce fast-food competition severely limits its pricing power, resulting in persistent bottom-line losses.",
-  "q3": "The Indian quick-service restaurant industry is projected to grow at an UNVERIFIED: 10% to 12% annual rate over the next five years. Growth is powered by urbanisation, youth demographics, and expanding food delivery networks.",
-  "q4": "Sales expanded steadily at an 11.2% annual rate from ₹2,054.3 crore in 2023 to ₹2,822.6 crore in 2026. However, profits are non-existent, with the business recording a ₹187.1 crore net loss in 2026.",
-  "q5": "No, return on capital was -0.4% in 2026 compared to a 9.0% cost of capital, destroying shareholder wealth. ROIC has remained negative across all past four reporting years.",
-  "q6": "The balance sheet is heavily strained with ₹1,773.5 crore of net debt against just ₹193.5 crore in cash. Net debt is 4.94 times EBITDA, and interest coverage is negative at -0.1x.",
-  "q7": "No, the company has posted continuous annual net losses of over ₹180 crore for the last four years. Free cash flow remains negative, burning ₹69.5 crore in 2026 due to heavy store rollout costs.",
-  "q8": "Promoter shareholding details are UNVERIFIED, but a worrying 40.0% of promoter shares are pledged. Institutions own 28.2% of the company.",
-  "q9": "Capital allocation is aggressive and debt-dependent, with ₹1,123.5 crore in operational cash eclipsed by ₹1,283.8 crore in store capex and ₹775.9 crore in acquisitions. Lenders, not operating profits, have financed this rapid store expansion.",
-  "q10": "Valuation multiples like P/E and EV/FCF cannot be computed because both earnings and free cash flow are negative. The biggest risk is the crushing ₹1,967.0 crore debt load triggering a liquidity crunch before stores become profitable.",
+  "q1": "The company makes money by operating quick service restaurants under the Burger King and Popeyes brands in India and Indonesia. Segment breakdown percentages are UNVERIFIED.",
+  "q2": "It has no pricing power given its negative ROIC and intense competition in the quick service restaurant sector. Brand loyalty to Burger King does not translate into high margins.",
+  "q3": "Industry growth rate figures are UNVERIFIED as no specific five-year market CAGR is provided in the text. However, peers like Jubilant and Devyani show strong historical revenue CAGRs above 22%.",
+  "q4": "Revenue grew consistently from ₹2,054.3 crore in 2023 to ₹2,822.6 crore in 2026. EPS grew consistently over the same 4-year period, though statements only cover 4 years.",
+  "q5": "No, ROIC is -0.4% in 2026, which fails to beat the cost of capital estimated at 9.0%. The spread is a negative 9.4%.",
+  "q6": "The balance sheet is heavily stretched with a net debt of ₹1,773.5 crore and a net debt to EBITDA of 4.94. Cash stands at ₹193.5 crore against total debt of ₹1,967.0 crore.",
+  "q7": "No, net income remains deeply negative, resulting in inconsistent free cash flows of -₹228.1 crore in 2023, ₹63.9 crore in 2024, ₹73.4 crore in 2025, and -₹69.5 crore in 2026.",
+  "q8": "Institutional holding stands at 28.2%, but promoter shareholding details and pledge of 40.0% come with UNVERIFIED flags due to lack of standard NSE shareholding pattern verification.",
+  "q9": "Over 4 years, total CFO of ₹1,123.5 crore was entirely consumed by heavy capital expenditures of ₹1,283.8 crore and acquisitions of ₹775.9 crore, exceeding cash generated.",
+  "q10": "Valuation cannot be assessed via P/E or EV/FCF because earnings and free cash flows are negative. The main bear risk is the heavy debt load of ₹1,773.5 crore exceeding projected cash flows.",
   "unit_economics": [
    {
-    "metric": "Direct food cost per ₹100 revenue",
-    "value": "₹54.1",
-    "plain": "For every ₹100 of food sold, raw food ingredients cost ₹54.1.",
-    "source": "computed"
-   },
-   {
-    "metric": "Store operating cost per ₹100 revenue",
-    "value": "₹32.7",
-    "plain": "Store staff and restaurant operational expenses consume ₹32.7 out of every ₹100 in sales.",
+    "metric": "Direct cost per ₹100 of revenue",
+    "value": "₹54.10",
+    "plain": "They spend ₹54.10 on raw materials and direct costs to generate ₹100 of revenue.",
     "source": "computed"
    }
   ],
-  "industry_metric": "Average Daily Sales (ADS)",
-  "bull": "Rapid store expansion and growing brand awareness could eventually yield operational scale and turn store economics cash positive.",
-  "bear": "Persistent net losses, negative return on capital, and ₹1,773.5 crore in net debt create severe balance sheet stress.",
-  "verdict": "Given the chronic losses, dangerous leverage, and negative cash generation, investors should stay away. AVOID",
-  "peer_note": "Unlike profitable peers such as Jubilant FoodWorks and Westlife Foodworld, RBA loses ₹6.6 on every ₹100 of revenue due to heavy financing costs and overheads.",
+  "industry_metric": "Direct cost per ₹100 of revenue",
+  "bull": "The aggressive expansion of the Burger King and Popeyes footprint across India and Indonesia drives solid top-line revenue growth of 11.2%.",
+  "bear": "Staggering net debt of ₹1,773.5 crore, negative ROIC of -0.4%, and persistent net losses make this an unsustainable capital structure.",
+  "verdict": "Heavy debt, negative returns, and persistent cash burn make this an unsustainable play. AVOID",
+  "peer_note": "RBA's direct cost of ₹54.10 per ₹100 is higher than peers like Jubilant FoodWorks at ₹48.70 and Westlife at ₹50.40.",
   "flags": [
-   "Promoter shareholding percentage not verified from an exchange filing source",
-   "Geographic revenue split between India and Indonesia UNVERIFIED",
-   "Only 4 years of financial statements available"
+   "Promoter shareholding not verified from an NSE shareholding-pattern source",
+   "Only 4 years of financial statements available",
+   "Historical P/E not computable"
   ]
  },
- "peers": [],
+ "peers": [
+  {
+   "symbol": "DEVYANI",
+   "name": "Devyani International Limited",
+   "revenue_cr": 5611.5,
+   "ebitda_margin": 15.9,
+   "direct_cost_per_100": 52.2,
+   "revenue_cagr": 23.2,
+   "roic": 3.4,
+   "net_debt_ebitda": 3.69,
+   "pe": null
+  },
+  {
+   "symbol": "WESTLIFE",
+   "name": "Westlife Foodworld Limited",
+   "revenue_cr": 2625.6,
+   "ebitda_margin": 13.8,
+   "direct_cost_per_100": 50.4,
+   "revenue_cagr": 4.8,
+   "roic": 6.5,
+   "net_debt_ebitda": 4.64,
+   "pe": 4426.2
+  },
+  {
+   "symbol": "JUBLFOOD",
+   "name": "Jubilant FoodWorks Limited",
+   "revenue_cr": 9512.5,
+   "ebitda_margin": 20.9,
+   "direct_cost_per_100": 48.7,
+   "revenue_cagr": 22.6,
+   "roic": 10.2,
+   "net_debt_ebitda": 2.29,
+   "pe": 71.2
+  }
+ ],
  "red_flags": [
   {
    "type": "Promoter pledge",
@@ -1417,18 +1437,18 @@
    "source": "Yahoo Finance"
   },
   {
+   "id": "CBMiqwFBVV95cUxQcjN4RXhDRDVGeXVsclVWbk9YZXFsMTJES2dFc2tBNlVxakN2bWRTdGlGSFA0RmlLdVNGRFVHT3RVa0pxaHg5WmVCRmxTNW80UHEzTVY2VVhLVTRkR1lRc0oxYTN2NDZnOU53eFRIdDE4cnJSZnNXREx2ZkdyWHduMTM1ZkhpOGFxbUdrUENacWZLay1LREhtNFIzMmlUWThFR3ZlNkhmbGpPazQ",
+   "title": "Wall Street Analysts Believe RB Global (RBA) Could Rally 33.14%: Here's is How to Trade - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcjN4RXhDRDVGeXVsclVWbk9YZXFsMTJES2dFc2tBNlVxakN2bWRTdGlGSFA0RmlLdVNGRFVHT3RVa0pxaHg5WmVCRmxTNW80UHEzTVY2VVhLVTRkR1lRc0oxYTN2NDZnOU53eFRIdDE4cnJSZnNXREx2ZkdyWHduMTM1ZkhpOGFxbUdrUENacWZLay1LREhtNFIzMmlUWThFR3ZlNkhmbGpPazQ?oc=5",
+   "date": "Mon, 07 Dec 2026 08:00:00 GMT",
+   "source": "Nasdaq"
+  },
+  {
    "id": "CBMiyAFBVV95cUxQRk9odWs4U1N4UDdIMW9WZWxkbmFldFhMV1d5SzU1RElIV21zRjRneE42UW91V0paQ0pHMUI2Z0kzZ2x1eUNYMzRsbUhXN2M1R3VOa3k0SmJpYWpZVHlGWXpIdHVtRjhDN3MxMDdJZUpmdDViMF9MZkdteE8wT09MVlZ3NHhLS2NLSHR0R0FONkJnaWVKdVBJc1UyYVY3VkdJQnJOak9QdlhqQ3NZclo5WUl2aEZrUktmaUg1UW5GaXB2TGVHZEVWaQ",
    "title": "Lenexis pledges 14.84% RBA stake to fund INR 3,873 crore acquisition debt - scanx.trade",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRk9odWs4U1N4UDdIMW9WZWxkbmFldFhMV1d5SzU1RElIV21zRjRneE42UW91V0paQ0pHMUI2Z0kzZ2x1eUNYMzRsbUhXN2M1R3VOa3k0SmJpYWpZVHlGWXpIdHVtRjhDN3MxMDdJZUpmdDViMF9MZkdteE8wT09MVlZ3NHhLS2NLSHR0R0FONkJnaWVKdVBJc1UyYVY3VkdJQnJOak9QdlhqQ3NZclo5WUl2aEZrUktmaUg1UW5GaXB2TGVHZEVWaQ?oc=5",
    "date": "Wed, 12 Aug 2026 13:42:21 GMT",
    "source": "scanx.trade"
-  },
-  {
-   "id": "CBMinAFBVV95cUxQQ1lGRGRCckJoNzR6V1AyazY1LWpaTTl4RkowdUdYeC1KSDlnWEZYWExJQ2FQR2JWbmhyZFpUZ3pNQ2NEendaSjA1bXR6MEFoUjlqQTRlc002d2VCQUlFOGFtQ1BWWGZUT192WU1uOVV2UFU0S09CY1RPdEZBYUFmdUFPeHNGOUpXQ2RQTG9LN09qTEFSUTM2NEhGdEE",
-   "title": "Aussie shares edge higher as RBA minutes cool rate cut hopes - CommBank",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ1lGRGRCckJoNzR6V1AyazY1LWpaTTl4RkowdUdYeC1KSDlnWEZYWExJQ2FQR2JWbmhyZFpUZ3pNQ2NEendaSjA1bXR6MEFoUjlqQTRlc002d2VCQUlFOGFtQ1BWWGZUT192WU1uOVV2UFU0S09CY1RPdEZBYUFmdUFPeHNGOUpXQ2RQTG9LN09qTEFSUTM2NEhGdEE?oc=5",
-   "date": "Tue, 22 Dec 2026 06:20:29 GMT",
-   "source": "CommBank"
   }
  ],
  "announcements": [
@@ -1595,13 +1615,11 @@
  ],
  "data_flags": [
   "EV/FCF n/a (free cash flow negative, near zero or missing)",
-  "Geographic revenue split between India and Indonesia UNVERIFIED",
   "Historical P/E not computable",
   "Not meaningful: net debt (Rs 1,774 Cr) exceeds the value of projected cash flows",
   "Only 4 years of financial statements available",
   "Only 4 years of statements available (Yahoo gives ~4); 5-year view not verifiable",
   "Promoter shareholding not verified from an NSE shareholding-pattern source",
-  "Promoter shareholding percentage not verified from an exchange filing source",
   "Yahoo insider ownership is not a substitute for Indian promoter shareholding"
  ],
  "verdict": {

@@ -218,27 +218,27 @@
  "status": {
   "MOLBIO": {
    "darvas": "in box",
-   "close": 1448.2,
+   "close": NaN,
    "setup": "avoid"
   },
   "AEQUS": {
    "darvas": "forming",
-   "close": 239.94,
+   "close": NaN,
    "setup": "avoid"
   },
   "MOTILALOFS": {
    "darvas": "in box",
-   "close": 1325.0,
-   "setup": "ready"
+   "close": NaN,
+   "setup": "wait"
   },
   "HDFCBANK": {
    "darvas": "breakdown",
-   "close": 831.8,
+   "close": NaN,
    "setup": "avoid"
   },
   "RBA": {
    "darvas": "in box",
-   "close": 86.86,
+   "close": NaN,
    "setup": "avoid"
   },
   "ARK": {
@@ -248,7 +248,7 @@
   },
   "RKFORGE": {
    "darvas": "forming",
-   "close": 882.15,
+   "close": NaN,
    "setup": "avoid"
   }
  },

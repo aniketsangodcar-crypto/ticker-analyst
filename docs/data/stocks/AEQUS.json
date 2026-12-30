@@ -1,6 +1,6 @@
 {
  "symbol": "AEQUS",
- "updated": "2026-12-30T02:28+05:30",
+ "updated": "2026-12-30T17:22+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
@@ -258,18 +258,18 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 47.4,
-  "macd": 0.58,
-  "macd_signal": -0.13,
-  "macd_histogram": 0.71,
-  "atr": 8.93,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 239.94,
+  "rsi14": 55.5,
+  "macd": 0.94,
+  "macd_signal": 0.04,
+  "macd_histogram": 0.89,
+  "atr": 9.55,
+  "dma50": 230.87,
+  "dma200": 215.49,
   "high_52w": 294.7,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.66,
-  "trend": "sideways",
+  "pct_from_52w_high": -18.6,
+  "volume_vs_avg": 1.8,
+  "trend": "up",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -279,20 +279,24 @@
     "date": "2026-10-15",
     "type": "breakdown",
     "level": 260.6,
-    "bars_ago": 49
+    "bars_ago": 50
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   246.0,
+   256.2,
+   271.21
+  ],
+  "support_zones": [
+   230.87,
+   216.62,
+   213.41
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE -18% < 15%)"
   },
   "chart": [
-   {
-    "d": "2025-12-23",
-    "c": 142.33
-   },
    {
     "d": "2025-12-24",
     "c": 139.63
@@ -1287,7 +1291,11 @@
    },
    {
     "d": "2026-12-29",
-    "c": NaN
+    "c": 230.18
+   },
+   {
+    "d": "2026-12-30",
+    "c": 239.94
    }
   ]
  },
@@ -1381,6 +1389,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMisAFBVV95cUxOaF9wU3RzbXNmalhJd3VpZ3dCZ2pSN2tYeko2eldQLVUwWW1NdGFXU3pVOWRhbFoyS3E3ZXJUUXVVT2dHZXdVVWFFYnhuVG0zZG5wbkNVN2V0TmdiMXJuWDdhRmx1SjgxbFpCZ213bzFXUG1mMm05ZzZrNXV1RVdpckFLMjdKZzctbElxUW9vU25OdVBvNVhzR25wZS1oc3N5dVltZG1rci1rdkxDM0c4Ng",
+   "title": "Aequs Q2FY27 Results: Net loss widens to ₹524 Mn, revenue up 45% - scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaF9wU3RzbXNmalhJd3VpZ3dCZ2pSN2tYeko2eldQLVUwWW1NdGFXU3pVOWRhbFoyS3E3ZXJUUXVVT2dHZXdVVWFFYnhuVG0zZG5wbkNVN2V0TmdiMXJuWDdhRmx1SjgxbFpCZ213bzFXUG1mMm05ZzZrNXV1RVdpckFLMjdKZzctbElxUW9vU25OdVBvNVhzR25wZS1oc3N5dVltZG1rci1rdkxDM0c4Ng?oc=5",
+   "date": "Tue, 29 Dec 2026 00:55:25 GMT",
+   "source": "scanx.trade"
+  },
   {
    "id": "CBMijwFBVV95cUxOVGxac2VNWlpEblZfdXFOX1dZVVQ0d29tNWlBSFhNN0tBbVNqck43UlotUVVOdVlYXzFuV0l2SUYtWDQ2ZmJzRnBnT3ZfRFFFNFotNjhNQVFEZ01HQmxjZnhaWmxObVhMQTZzMFhQeWRqYms0QjhDdnZaMXpEdEVYWkFuOEZEUkF3eWRrTUlmVQ",
    "title": "Aequs Share Price Decline Despite New Long-Term Safran Deals For Airbus And Boeing Components - Kotak Neo",
@@ -1578,27 +1593,27 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 228.53,
+  "price": 230.18,
   "dots": [
    -2,
    1,
    0,
-   1,
+   0,
    1
   ],
-  "positive": 3,
-  "reason": "Gate ✗ · RSI 47 · Wave wave 3/5",
+  "positive": 2,
+  "reason": "Gate ✗ · RSI 49 · Wave unclear",
   "caps": [
    "quality veto: fails gate: ROE -18% < 15%"
   ],
   "plan": null,
   "change": null,
-  "fund_asof": "2026-12-25",
-  "wave": "up wave 3 of 5 (early, below the wave-1 top)",
+  "fund_asof": "2026-12-30",
+  "wave": null,
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-28",
-   "built_at": "2026-12-29T05:04+05:30",
+   "session_date": "2026-12-29",
+   "built_at": "2026-12-30T02:31+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

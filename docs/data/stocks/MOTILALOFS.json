@@ -1,6 +1,6 @@
 {
  "symbol": "MOTILALOFS",
- "updated": "2026-12-30T02:29+05:30",
+ "updated": "2026-12-30T17:23+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Motilal Oswal Financial Services Limited",
@@ -294,46 +294,49 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 60.6,
-  "macd": 35.7,
-  "macd_signal": 39.93,
-  "macd_histogram": -4.24,
-  "atr": 41.14,
-  "dma50": NaN,
-  "dma200": NaN,
-  "high_52w": 1330.0,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 1.01,
-  "trend": "sideways",
+  "close": 1325.0,
+  "rsi14": 65.3,
+  "macd": 35.84,
+  "macd_signal": 39.16,
+  "macd_histogram": -3.32,
+  "atr": 38.99,
+  "dma50": 1175.56,
+  "dma200": 962.38,
+  "high_52w": 1358.9,
+  "pct_from_52w_high": -2.5,
+  "volume_vs_avg": 1.72,
+  "trend": "up",
   "darvas": {
    "status": "in box",
    "top": 1330.0,
    "bottom": 1236.9,
-   "days_in_box": 4,
+   "days_in_box": 5,
    "last_break": {
     "date": "2026-12-09",
     "type": "breakout",
     "level": 1277.8,
-    "bars_ago": 13
+    "bars_ago": 14
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   1330.0,
+   1358.9
+  ],
+  "support_zones": [
+   1236.9,
+   1200.7,
+   1175.56
+  ],
   "swing": {
-   "setup": "wait",
-   "note": "Trigger nan% away",
+   "setup": "ready",
+   "note": "In box, 0.4% below top — buy only on close above trigger",
    "entry": 1336.65,
    "stop": 1236.9,
    "target": 1536.15,
    "risk_pct": 7.5,
-   "next_resistance": null
+   "next_resistance": 1358.9000244140625
   },
   "chart": [
-   {
-    "d": "2025-12-23",
-    "c": 881.05
-   },
    {
     "d": "2025-12-24",
     "c": 893.6
@@ -1328,7 +1331,11 @@
    },
    {
     "d": "2026-12-29",
-    "c": NaN
+    "c": 1325.0
+   },
+   {
+    "d": "2026-12-30",
+    "c": 1325.0
    }
   ]
  },
@@ -1412,6 +1419,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMiowFBVV95cUxNMlFKam5rdEk3VlZEMUZ4cXQyWEROdnNoUzVOME41bUlDa041SDB3WWRYS3FNZjFGcDVaWFVnSFJtYzhSZE9CZlllTFEtdUNsalBmQWFOcEl2dUNGTzR3dVQ1NHdWcDFyeThnbmlMaksxa3JQR0tFZ1JFYUp4Z0FmVktqVks1am5TMGNYQ0FuaWxGSDFtY3NEOWZnaXZoY3p5dUJR",
+   "title": "Motilal Oswal Financial Services 52 Week High Streak View - Univest",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMlFKam5rdEk3VlZEMUZ4cXQyWEROdnNoUzVOME41bUlDa041SDB3WWRYS3FNZjFGcDVaWFVnSFJtYzhSZE9CZlllTFEtdUNsalBmQWFOcEl2dUNGTzR3dVQ1NHdWcDFyeThnbmlMaksxa3JQR0tFZ1JFYUp4Z0FmVktqVks1am5TMGNYQ0FuaWxGSDFtY3NEOWZnaXZoY3p5dUJR?oc=5",
+   "date": "Tue, 15 Dec 2026 08:00:00 GMT",
+   "source": "Univest"
+  },
   {
    "id": "CBMibEFVX3lxTE0wRGhGTGNVRlUtSWJTbHU3a0lZWVp6d0wxekxrV1NBYzBZOHVjOE1vOEJlXzlxVkp4bDU4bExhbllxdFU4a3NqaXlrbEpYc2laZTN4anlSZ1RsZG1rVEY2elRpN3R5RnNtMEJ0Mg",
    "title": "Motilal Oswal Fin Share Price - Live NSE: MOTILALOFS Stock Price & Chart - Upstox",
@@ -1647,7 +1661,7 @@
  ],
  "verdict": {
   "verdict": "BUY",
-  "price": 1295.5,
+  "price": 1325.0,
   "dots": [
    1,
    -1,
@@ -1656,29 +1670,29 @@
    1
   ],
   "positive": 4,
-  "reason": "Gate ✓ · RSI 61 · Wave wave 1/5 · Value -50%",
+  "reason": "Gate ✓ · RSI 65 · Wave wave 1/5 · Value -51%",
   "caps": [],
   "plan": {
-   "entry": 1295.5,
+   "entry": 1325.0,
    "entry_type": "buy at the next open (limit 1% above close)",
-   "stop": 1214.59,
-   "target1": 1457.33,
-   "target2": 1538.24,
+   "stop": 1242.71,
+   "target1": 1489.57,
+   "target2": 1571.86,
    "target2_basis": "3R",
    "risk_pct": 6.2,
-   "size_hint_qty": 57,
-   "size_hint_value": 73844,
+   "size_hint_qty": 56,
+   "size_hint_value": 74200,
    "size_basis": "1% of Rs 500,000 at risk, max 15% per stock",
    "invalidation": 886.75,
    "invalidation_basis": "wave count"
   },
   "change": null,
-  "fund_asof": "2026-12-25",
+  "fund_asof": "2026-12-30",
   "wave": "up wave 1 of 5 (new impulse)",
   "invalidation": 886.75,
   "source": {
-   "session_date": "2026-12-28",
-   "built_at": "2026-12-29T05:04+05:30",
+   "session_date": "2026-12-29",
+   "built_at": "2026-12-30T02:31+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

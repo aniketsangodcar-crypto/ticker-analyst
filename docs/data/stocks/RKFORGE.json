@@ -1,6 +1,6 @@
 {
  "symbol": "RKFORGE",
- "updated": "2026-12-30T02:35+05:30",
+ "updated": "2026-12-30T17:25+05:30",
  "added": "2026-12-16",
  "info": {
   "name": "Ramkrishna Forgings Limited",
@@ -305,18 +305,18 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 66.8,
-  "macd": 38.42,
-  "macd_signal": 39.03,
-  "macd_histogram": -0.61,
-  "atr": 31.5,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 882.15,
+  "rsi14": 57.8,
+  "macd": 34.9,
+  "macd_signal": 38.15,
+  "macd_histogram": -3.25,
+  "atr": 33.58,
+  "dma50": 776.02,
+  "dma200": 656.55,
   "high_52w": 930.9,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.72,
-  "trend": "sideways",
+  "pct_from_52w_high": -5.2,
+  "volume_vs_avg": 0.63,
+  "trend": "up",
   "darvas": {
    "status": "forming",
    "top": null,
@@ -326,20 +326,22 @@
     "date": "2026-12-01",
     "type": "breakout",
     "level": 804.0,
-    "bars_ago": 19
+    "bars_ago": 20
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   930.9
+  ],
+  "support_zones": [
+   776.02,
+   735.05,
+   713.35
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 6% < 15%)"
   },
   "chart": [
-   {
-    "d": "2025-12-23",
-    "c": 524.15
-   },
    {
     "d": "2025-12-24",
     "c": 516.75
@@ -1334,7 +1336,11 @@
    },
    {
     "d": "2026-12-29",
-    "c": NaN
+    "c": 913.15
+   },
+   {
+    "d": "2026-12-30",
+    "c": 882.15
    }
   ]
  },
@@ -1635,7 +1641,7 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 912.5,
+  "price": 913.15,
   "dots": [
    -2,
    -2,
@@ -1644,18 +1650,18 @@
    1
   ],
   "positive": 3,
-  "reason": "Gate ✗ · RSI 67 · Wave wave 1/5 · Value -45%",
+  "reason": "Gate ✗ · RSI 67 · Wave wave 1/5 · Value -42%",
   "caps": [
    "quality veto: fails gate: ROE 6% < 15%"
   ],
   "plan": null,
   "change": null,
-  "fund_asof": "2026-12-25",
+  "fund_asof": "2026-12-30",
   "wave": "up wave 1 of 5 (new impulse)",
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-28",
-   "built_at": "2026-12-29T05:04+05:30",
+   "session_date": "2026-12-29",
+   "built_at": "2026-12-30T02:31+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-30T02:30+05:30",
+ "updated": "2026-12-30T17:25+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -299,18 +299,18 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 55.0,
-  "macd": 14.47,
-  "macd_signal": 19.3,
-  "macd_histogram": -4.83,
-  "atr": 14.95,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 831.8,
+  "rsi14": 41.8,
+  "macd": 8.92,
+  "macd_signal": 16.87,
+  "macd_histogram": -7.95,
+  "atr": 15.76,
+  "dma50": 808.39,
+  "dma200": 772.62,
   "high_52w": 1006.4,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 1.37,
-  "trend": "sideways",
+  "pct_from_52w_high": -17.3,
+  "volume_vs_avg": 0.71,
+  "trend": "up",
   "darvas": {
    "status": "breakdown",
    "top": null,
@@ -320,20 +320,24 @@
     "date": "2026-12-28",
     "type": "breakdown",
     "level": 858.0,
-    "bars_ago": 1
+    "bars_ago": 2
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   843.0,
+   886.3,
+   994.0
+  ],
+  "support_zones": [
+   808.39,
+   762.25,
+   747.0
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 11% < 15%)"
   },
   "chart": [
-   {
-    "d": "2025-12-23",
-    "c": 996.6
-   },
    {
     "d": "2025-12-24",
     "c": 997.2
@@ -1328,7 +1332,11 @@
    },
    {
     "d": "2026-12-29",
-    "c": NaN
+    "c": 850.75
+   },
+   {
+    "d": "2026-12-30",
+    "c": 831.8
    }
   ]
  },
@@ -1407,7 +1415,7 @@
  "results_date": {
   "date": "2027-01-16",
   "purpose": "Board Meeting Intimation HDFC BANK LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to in",
-  "days_away": 18
+  "days_away": 17
  },
  "insiders": {
   "buy_cr": 0.0,
@@ -1415,6 +1423,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMilwFBVV95cUxQdG5GZVp2VzMxRlhyeGtxZXB5elA2MXlXMnV5ZjR6ZjRQNDRUc2NwdVVCcjZ6MVRMUzJlRmQ5MUJpZ2VLc1g4Z01kczBtdVRHbmhEUW5jWVREUFRjdWJJVmg1Smh4d2RnVW5zVXVvOThPZ1lhNldUQzJiWU1NQnVsOFNDcWF2bHFUOWxobDNhdThzUEYtd2NF",
+   "title": "HDFC Bank Limited (HDB) Faces Margin and Leadership Challenges: Can India’s Banking Giant Regain Investor Confidence? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdG5GZVp2VzMxRlhyeGtxZXB5elA2MXlXMnV5ZjR6ZjRQNDRUc2NwdVVCcjZ6MVRMUzJlRmQ5MUJpZ2VLc1g4Z01kczBtdVRHbmhEUW5jWVREUFRjdWJJVmg1Smh4d2RnVW5zVXVvOThPZ1lhNldUQzJiWU1NQnVsOFNDcWF2bHFUOWxobDNhdThzUEYtd2NF?oc=5",
+   "date": "Mon, 07 Dec 2026 08:00:00 GMT",
+   "source": "Yahoo Finance"
+  },
   {
    "id": "CBMia0FVX3lxTE5aN1hUNVlDOTVoMVpJZ2lrQ2ZhdmhQTnUzakVpNWRCQ0Z1eXVFZnNJYy1zSlBqNFJEMlpJbFhMV01tYWFocXY0UUtaUU5ocm9jNTV4RllWbGp5MlZhaTYyeXB1RDFSU2t6NW93",
    "title": "HDFCBANK Outlook for the Week (December 28, 2026 – January 01, 2027) - Equitypandit",
@@ -1624,7 +1639,7 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 857.55,
+  "price": 850.75,
   "dots": [
    -2,
    -1,
@@ -1633,18 +1648,18 @@
    2
   ],
   "positive": 2,
-  "reason": "Gate ✗ · RSI 55 · Wave wave 1/5 · Value -54%",
+  "reason": "Gate ✗ · RSI 51 · Wave wave 1/5 · Value -54%",
   "caps": [
    "quality veto: fails gate: ROE 11% < 15%"
   ],
   "plan": null,
   "change": null,
-  "fund_asof": "2026-12-25",
+  "fund_asof": "2026-12-30",
   "wave": "up wave 1 of 5 (new impulse)",
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-28",
-   "built_at": "2026-12-29T05:04+05:30",
+   "session_date": "2026-12-29",
+   "built_at": "2026-12-30T02:31+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31T02:09+05:30",
+ "updated": "2026-12-31T17:50+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
    "name": "Molbio Diagnostics Limited",
    "sector": "Healthcare",
    "added": "2026-12-12",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
+   "price": 1463.6,
+   "pct_from_52w_high": -13.2,
    "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
@@ -36,16 +36,16 @@
    "upside": null,
    "red_flags": 0,
    "results": null,
-   "updated": "2026-12-31T01:58+05:30"
+   "updated": "2026-12-31T17:47+05:30"
   },
   {
    "symbol": "AEQUS",
    "name": "Aequs Limited",
    "sector": "Industrials",
    "added": "2026-12-12",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
-   "darvas": "forming",
+   "price": 237.04,
+   "pct_from_52w_high": -19.6,
+   "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
    "snowflake": {
@@ -56,14 +56,14 @@
     "dividend": 0
    },
    "verdict": "AVOID",
-   "verdict_reason": "Gate ✗ · RSI 49 · Wave unclear",
+   "verdict_reason": "Gate ✗ · RSI 56 · Wave wave 3/5",
    "verdict_caps": [
     "quality veto: fails gate: ROE -18% < 15%"
    ],
    "verdict_plan": null,
    "verdict_source": {
-    "session_date": "2026-12-29",
-    "built_at": "2026-12-30T02:31+05:30",
+    "session_date": "2026-12-30",
+    "built_at": "2026-12-31T01:58+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Earnings dilution and cash burn outweigh aerospace growth prospects, making this an AVOID.",
@@ -77,18 +77,18 @@
    "upside": null,
    "red_flags": 2,
    "results": null,
-   "updated": "2026-12-31T02:01+05:30"
+   "updated": "2026-12-31T17:47+05:30"
   },
   {
    "symbol": "MOTILALOFS",
    "name": "Motilal Oswal Financial Services Limited",
    "sector": "Financial Services",
    "added": "2026-12-12",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
-   "darvas": "in box",
-   "setup": "wait",
-   "trigger": 1336.65,
+   "price": 1352.0,
+   "pct_from_52w_high": -0.5,
+   "darvas": "fresh breakout",
+   "setup": "ready",
+   "trigger": 1352.0,
    "snowflake": {
     "value": 2,
     "future": 5,
@@ -102,11 +102,11 @@
    "verdict_plan": {
     "entry": 1325.0,
     "entry_type": "buy at the next open (limit 1% above close)",
-    "stop": 1242.71,
-    "target1": 1489.57,
-    "target2": 1571.86,
+    "stop": 1247.01,
+    "target1": 1480.97,
+    "target2": 1558.96,
     "target2_basis": "3R",
-    "risk_pct": 6.2,
+    "risk_pct": 5.9,
     "size_hint_qty": 56,
     "size_hint_value": 74200,
     "size_basis": "1% of Rs 500,000 at risk, max 15% per stock",
@@ -114,8 +114,8 @@
     "invalidation_basis": "wave count"
    },
    "verdict_source": {
-    "session_date": "2026-12-29",
-    "built_at": "2026-12-30T02:31+05:30",
+    "session_date": "2026-12-30",
+    "built_at": "2026-12-31T01:58+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Weak free cash flow and high net debt demand caution despite strong headline earnings. AVOID-WATCH",
@@ -129,15 +129,15 @@
    "upside": -38.1,
    "red_flags": 1,
    "results": null,
-   "updated": "2026-12-31T02:04+05:30"
+   "updated": "2026-12-31T17:47+05:30"
   },
   {
    "symbol": "HDFCBANK",
    "name": "HDFC Bank Limited",
    "sector": "Financial Services",
    "added": "2026-12-13",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
+   "price": 847.9,
+   "pct_from_52w_high": -15.7,
    "darvas": "breakdown",
    "setup": "avoid",
    "trigger": null,
@@ -149,14 +149,14 @@
     "dividend": 3
    },
    "verdict": "AVOID",
-   "verdict_reason": "Gate ✗ · RSI 51 · Wave wave 1/5 · Value -54%",
+   "verdict_reason": "Gate ✗ · RSI 42 · Wave wave 2/5 · Value -52%",
    "verdict_caps": [
     "quality veto: fails gate: ROE 11% < 15%"
    ],
    "verdict_plan": null,
    "verdict_source": {
-    "session_date": "2026-12-29",
-    "built_at": "2026-12-30T02:31+05:30",
+    "session_date": "2026-12-30",
+    "built_at": "2026-12-31T01:58+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Earnings dilution and margin pressures suggest caution, making this an AVOID.",
@@ -170,15 +170,15 @@
    "upside": -54.3,
    "red_flags": 0,
    "results": "2027-01-16",
-   "updated": "2026-12-31T02:07+05:30"
+   "updated": "2026-12-31T17:47+05:30"
   },
   {
    "symbol": "RBA",
    "name": "Restaurant Brands Asia Limited",
    "sector": "Consumer Cyclical",
    "added": "2026-12-14",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
+   "price": 87.68,
+   "pct_from_52w_high": -21.1,
    "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
@@ -190,14 +190,14 @@
     "dividend": 0
    },
    "verdict": "AVOID",
-   "verdict_reason": "Gate ✗ · RSI 43 · Wave down wave 3/5 · Value -82%",
+   "verdict_reason": "Gate ✗ · RSI 41 · Wave down wave 3/5 · Value -83%",
    "verdict_caps": [
     "quality veto: fails gate: ROE -13% < 15%; D/E 1.2x too high"
    ],
    "verdict_plan": null,
    "verdict_source": {
-    "session_date": "2026-12-29",
-    "built_at": "2026-12-30T02:31+05:30",
+    "session_date": "2026-12-30",
+    "built_at": "2026-12-31T01:58+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "Heavy debt, negative returns, and persistent cash burn make this an unsustainable play. AVOID",
@@ -211,16 +211,16 @@
    "upside": null,
    "red_flags": 3,
    "results": null,
-   "updated": "2026-12-31T02:07+05:30"
+   "updated": "2026-12-31T17:49+05:30"
   },
   {
    "symbol": "RKFORGE",
    "name": "Ramkrishna Forgings Limited",
    "sector": "Industrials",
    "added": "2026-12-16",
-   "price": NaN,
-   "pct_from_52w_high": NaN,
-   "darvas": "forming",
+   "price": 915.15,
+   "pct_from_52w_high": -1.7,
+   "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
    "snowflake": {
@@ -231,14 +231,14 @@
     "dividend": 0
    },
    "verdict": "AVOID",
-   "verdict_reason": "Gate ✗ · RSI 67 · Wave wave 1/5 · Value -42%",
+   "verdict_reason": "Gate ✗ · RSI 58 · Wave wave 1/5 · Value -40%",
    "verdict_caps": [
     "quality veto: fails gate: ROE 6% < 15%"
    ],
    "verdict_plan": null,
    "verdict_source": {
-    "session_date": "2026-12-29",
-    "built_at": "2026-12-30T02:31+05:30",
+    "session_date": "2026-12-30",
+    "built_at": "2026-12-31T01:58+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
    "ai_view": "AVOID",
@@ -252,7 +252,7 @@
    "upside": -38.6,
    "red_flags": 4,
    "results": null,
-   "updated": "2026-12-31T02:09+05:30"
+   "updated": "2026-12-31T17:50+05:30"
   }
  ]
 }

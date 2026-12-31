@@ -1,6 +1,6 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2026-12-31T02:07+05:30",
+ "updated": "2026-12-31T17:47+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
@@ -299,18 +299,18 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 51.0,
-  "macd": 12.28,
-  "macd_signal": 17.54,
-  "macd_histogram": -5.26,
-  "atr": 15.76,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 847.9,
+  "rsi14": 50.0,
+  "macd": 7.46,
+  "macd_signal": 14.99,
+  "macd_histogram": -7.53,
+  "atr": 15.9,
+  "dma50": 810.77,
+  "dma200": 772.65,
   "high_52w": 1006.4,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.71,
-  "trend": "sideways",
+  "pct_from_52w_high": -15.7,
+  "volume_vs_avg": 0.5,
+  "trend": "up",
   "darvas": {
    "status": "breakdown",
    "top": null,
@@ -320,20 +320,23 @@
     "date": "2026-12-28",
     "type": "breakdown",
     "level": 858.0,
-    "bars_ago": 2
+    "bars_ago": 3
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   886.3,
+   994.0
+  ],
+  "support_zones": [
+   846.0,
+   810.77,
+   762.25
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 11% < 15%)"
   },
   "chart": [
-   {
-    "d": "2025-12-24",
-    "c": 997.2
-   },
    {
     "d": "2025-12-26",
     "c": 992.1
@@ -1328,7 +1331,11 @@
    },
    {
     "d": "2026-12-30",
-    "c": NaN
+    "c": 831.8
+   },
+   {
+    "d": "2026-12-31",
+    "c": 847.9
    }
   ]
  },
@@ -1407,7 +1414,7 @@
  "results_date": {
   "date": "2027-01-16",
   "purpose": "Board Meeting Intimation HDFC BANK LIMITED has informed the Exchange about Board Meeting to be held on 16-Jan-2027 to in",
-  "days_away": 17
+  "days_away": 16
  },
  "insiders": {
   "buy_cr": 0.0,
@@ -1621,27 +1628,27 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 850.75,
+  "price": 831.8,
   "dots": [
    -2,
    -1,
    0,
-   1,
+   -1,
    2
   ],
-  "positive": 2,
-  "reason": "Gate ✗ · RSI 51 · Wave wave 1/5 · Value -54%",
+  "positive": 1,
+  "reason": "Gate ✗ · RSI 42 · Wave wave 2/5 · Value -52%",
   "caps": [
    "quality veto: fails gate: ROE 11% < 15%"
   ],
   "plan": null,
   "change": null,
   "fund_asof": "2026-12-30",
-  "wave": "up wave 1 of 5 (new impulse)",
+  "wave": "up wave 2 of 5",
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-29",
-   "built_at": "2026-12-30T02:31+05:30",
+   "session_date": "2026-12-30",
+   "built_at": "2026-12-31T01:58+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

@@ -14,7 +14,9 @@
   "bd:HDFCBANK:2026-12-28": "2026-12-28T18:32:04.740325+05:30",
   "ready:MOTILALOFS:2026-12-29": "2026-12-29T17:58:59.868855+05:30",
   "bd:HDFCBANK:2026-12-29": "2026-12-29T17:59:07.667656+05:30",
-  "ready:MOTILALOFS:2026-12-30": "2026-12-30T17:22:22.444797+05:30"
+  "ready:MOTILALOFS:2026-12-30": "2026-12-30T17:22:22.444797+05:30",
+  "bo:MOTILALOFS:2026-12-31": "2026-12-31T17:47:24.214662+05:30",
+  "ready:MOTILALOFS:2026-12-31": "2026-12-31T17:47:25.062399+05:30"
  },
  "seen_news": [
   "CBMibkFVX3lxTFBNNXZWdWRSTEdkTFZlal93QXdseVI1bm5BT0R2WVhlRHl3cG53QTktUHRLejBhOVZjNjZJZ0hmV1pzQXQ1eFhMOWFENHZOVVppd192SGJwOUNHeTFvaGFRc1VubWpQNUc0VWVpY0N3",
@@ -172,7 +174,10 @@
   "CBMiowFBVV95cUxNMlFKam5rdEk3VlZEMUZ4cXQyWEROdnNoUzVOME41bUlDa041SDB3WWRYS3FNZjFGcDVaWFVnSFJtYzhSZE9CZlllTFEtdUNsalBmQWFOcEl2dUNGTzR3dVQ1NHdWcDFyeThnbmlMaksxa3JQR0tFZ1JFYUp4Z0FmVktqVks1am5TMGNYQ0FuaWxGSDFtY3NEOWZnaXZoY3p5dUJR",
   "CBMilwFBVV95cUxQdG5GZVp2VzMxRlhyeGtxZXB5elA2MXlXMnV5ZjR6ZjRQNDRUc2NwdVVCcjZ6MVRMUzJlRmQ5MUJpZ2VLc1g4Z01kczBtdVRHbmhEUW5jWVREUFRjdWJJVmg1Smh4d2RnVW5zVXVvOThPZ1lhNldUQzJiWU1NQnVsOFNDcWF2bHFUOWxobDNhdThzUEYtd2NF",
   "CBMikgFBVV95cUxNNjVXU0dyLUN1RW1ObUNlRkphX0Utdk9xZ21jOXowanJrMFFZbXQ1MS1MaTBkMF9XdlktZDVfYlRDejd4UTZVMG5sc0hyREtqWjBtTEthcnJPSzdNdnpOOXV0dzJ3cU84d05EdndmMlBVdHk5aFN3Yk1FOFRvaDR6QS1fRmxRV243d2had2h0NGhsdw",
-  "CBMiW0FVX3lxTFBFTHZTazBVT29WV0ZpTXVHVzlob0dqX3pqV3hWX2tVNTBHdzRnQjFWRVFyTXVjWjEyZnZXWFZ0aHNkdE1kUTBfZUdILTJZTWpYc25VOVE4SDdyTzg"
+  "CBMiW0FVX3lxTFBFTHZTazBVT29WV0ZpTXVHVzlob0dqX3pqV3hWX2tVNTBHdzRnQjFWRVFyTXVjWjEyZnZXWFZ0aHNkdE1kUTBfZUdILTJZTWpYc25VOVE4SDdyTzg",
+  "CBMiqwFBVV95cUxQcjN4RXhDRDVGeXVsclVWbk9YZXFsMTJES2dFc2tBNlVxakN2bWRTdGlGSFA0RmlLdVNGRFVHT3RVa0pxaHg5WmVCRmxTNW80UHEzTVY2VVhLVTRkR1lRc0oxYTN2NDZnOU53eFRIdDE4cnJSZnNXREx2ZkdyWHduMTM1ZkhpOGFxbUdrUENacWZLay1LREhtNFIzMmlUWThFR3ZlNkhmbGpPazQ",
+  "CBMimAFBVV95cUxNVlBHTzFtSm8yUzdXUjV5UjJhbmlPQzFrREl1b09feU9qal9BWWFsVjNHdDdwaFFibDVrRUlUYVdWUFRKVFlyaVZJQVVKTG42Z0tsYnJKUnRTM0NLdlJwZnZYdkxNYVQwS1RnNGNzV0NRNVI5NnZfYV9idjd3T3hHaDdFLUtZUnVNNVlBZDI2N1N1Vl8tZVJoOQ",
+  "CBMic0FVX3lxTE15UEdGV3ZsTF9rNC1KTFlMVTAzdzJnOGd3WFFzdWFPVkE0LXd4NXNRNE1xeVNuU0ZPMXlUNjNXQW1FdjVLRmZnRDVDTHlfbTNzQmpwamE4VW0tS2pSY3BMS1k3bTN6SFNabVVtX3NweU9JQXM"
  ],
  "seen_docs": [
   "106885053",
@@ -213,32 +218,33 @@
   "106897835",
   "106898183",
   "106898223",
-  "106902880"
+  "106902880",
+  "106905477"
  ],
  "status": {
   "MOLBIO": {
    "darvas": "in box",
-   "close": NaN,
+   "close": 1463.6,
    "setup": "avoid"
   },
   "AEQUS": {
-   "darvas": "forming",
-   "close": NaN,
+   "darvas": "in box",
+   "close": 237.04,
    "setup": "avoid"
   },
   "MOTILALOFS": {
-   "darvas": "in box",
-   "close": NaN,
-   "setup": "wait"
+   "darvas": "fresh breakout",
+   "close": 1352.0,
+   "setup": "ready"
   },
   "HDFCBANK": {
    "darvas": "breakdown",
-   "close": NaN,
+   "close": 847.9,
    "setup": "avoid"
   },
   "RBA": {
    "darvas": "in box",
-   "close": NaN,
+   "close": 87.68,
    "setup": "avoid"
   },
   "ARK": {
@@ -247,8 +253,8 @@
    "setup": null
   },
   "RKFORGE": {
-   "darvas": "forming",
-   "close": NaN,
+   "darvas": "in box",
+   "close": 915.15,
    "setup": "avoid"
   }
  },

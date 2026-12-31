@@ -1,6 +1,6 @@
 {
  "symbol": "RKFORGE",
- "updated": "2026-12-31T02:09+05:30",
+ "updated": "2026-12-31T17:50+05:30",
  "added": "2026-12-16",
  "info": {
   "name": "Ramkrishna Forgings Limited",
@@ -305,41 +305,43 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 66.9,
-  "macd": 38.07,
-  "macd_signal": 38.78,
-  "macd_histogram": -0.71,
-  "atr": 33.58,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 915.15,
+  "rsi14": 63.5,
+  "macd": 34.64,
+  "macd_signal": 37.45,
+  "macd_histogram": -2.8,
+  "atr": 34.42,
+  "dma50": 780.5,
+  "dma200": 658.37,
   "high_52w": 930.9,
-  "pct_from_52w_high": NaN,
+  "pct_from_52w_high": -1.7,
   "volume_vs_avg": 0.63,
-  "trend": "sideways",
+  "trend": "up",
   "darvas": {
-   "status": "forming",
-   "top": null,
-   "bottom": null,
-   "days_in_box": null,
+   "status": "in box",
+   "top": 930.9,
+   "bottom": 864.6,
+   "days_in_box": 0,
    "last_break": {
     "date": "2026-12-01",
     "type": "breakout",
     "level": 804.0,
-    "bars_ago": 20
+    "bars_ago": 21
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   930.9
+  ],
+  "support_zones": [
+   864.6,
+   780.5,
+   735.05
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 6% < 15%)"
   },
   "chart": [
-   {
-    "d": "2025-12-24",
-    "c": 516.75
-   },
    {
     "d": "2025-12-26",
     "c": 511.6
@@ -1334,7 +1336,11 @@
    },
    {
     "d": "2026-12-30",
-    "c": NaN
+    "c": 882.15
+   },
+   {
+    "d": "2026-12-31",
+    "c": 915.15
    }
   ]
  },
@@ -1432,6 +1438,20 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMimAFBVV95cUxNVlBHTzFtSm8yUzdXUjV5UjJhbmlPQzFrREl1b09feU9qal9BWWFsVjNHdDdwaFFibDVrRUlUYVdWUFRKVFlyaVZJQVVKTG42Z0tsYnJKUnRTM0NLdlJwZnZYdkxNYVQwS1RnNGNzV0NRNVI5NnZfYV9idjd3T3hHaDdFLUtZUnVNNVlBZDI2N1N1Vl8tZVJoOQ",
+   "title": "Ramkrishna Forgings 52 Week High Streak: Investors Watch - Univest",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVlBHTzFtSm8yUzdXUjV5UjJhbmlPQzFrREl1b09feU9qal9BWWFsVjNHdDdwaFFibDVrRUlUYVdWUFRKVFlyaVZJQVVKTG42Z0tsYnJKUnRTM0NLdlJwZnZYdkxNYVQwS1RnNGNzV0NRNVI5NnZfYV9idjd3T3hHaDdFLUtZUnVNNVlBZDI2N1N1Vl8tZVJoOQ?oc=5",
+   "date": "Tue, 29 Dec 2026 08:00:00 GMT",
+   "source": "Univest"
+  },
+  {
+   "id": "CBMic0FVX3lxTE15UEdGV3ZsTF9rNC1KTFlMVTAzdzJnOGd3WFFzdWFPVkE0LXd4NXNRNE1xeVNuU0ZPMXlUNjNXQW1FdjVLRmZnRDVDTHlfbTNzQmpwamE4VW0tS2pSY3BMS1k3bTN6SFNabVVtX3NweU9JQXM",
+   "title": "Ramkrishna Forgings Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15UEdGV3ZsTF9rNC1KTFlMVTAzdzJnOGd3WFFzdWFPVkE0LXd4NXNRNE1xeVNuU0ZPMXlUNjNXQW1FdjVLRmZnRDVDTHlfbTNzQmpwamE4VW0tS2pSY3BMS1k3bTN6SFNabVVtX3NweU9JQXM?oc=5",
+   "date": "Wed, 27 May 2026 08:07:00 GMT",
+   "source": "NDTV Profit"
+  },
   {
    "id": "CBMiekFVX3lxTE9tc3ZtNlVPY0d2ZVdraG1ra2R6cXByVjhoVndTUUl1Vl9YYXlWbkRFTUtfd3NsZkc5OWQ2RlZNajJ1UEpYb0wtUjhQM1J4d0JjVXFWY3hpRDA4bEN6TS1mQmdIbXBCMU5mQUhkTC14c3NOX3h5azEyVlF3",
    "title": "RKFORGE Forecast — Price Target — Prediction for 2027 - TradingView",
@@ -1635,7 +1655,7 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 913.15,
+  "price": 882.15,
   "dots": [
    -2,
    -2,
@@ -1644,7 +1664,7 @@
    1
   ],
   "positive": 3,
-  "reason": "Gate ✗ · RSI 67 · Wave wave 1/5 · Value -42%",
+  "reason": "Gate ✗ · RSI 58 · Wave wave 1/5 · Value -40%",
   "caps": [
    "quality veto: fails gate: ROE 6% < 15%"
   ],
@@ -1654,8 +1674,8 @@
   "wave": "up wave 1 of 5 (new impulse)",
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-29",
-   "built_at": "2026-12-30T02:31+05:30",
+   "session_date": "2026-12-30",
+   "built_at": "2026-12-31T01:58+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

@@ -1,6 +1,6 @@
 {
  "symbol": "RBA",
- "updated": "2027-01-01T02:16+05:30",
+ "updated": "2027-01-01T18:17+05:30",
  "added": "2026-12-14",
  "info": {
   "name": "Restaurant Brands Asia Limited",
@@ -272,41 +272,45 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 40.6,
-  "macd": -0.95,
-  "macd_signal": -0.22,
-  "macd_histogram": -0.73,
-  "atr": 3.64,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 88.56,
+  "rsi14": 45.0,
+  "macd": -1.08,
+  "macd_signal": -0.41,
+  "macd_histogram": -0.67,
+  "atr": 3.77,
+  "dma50": 90.68,
+  "dma200": 80.67,
   "high_52w": 111.15,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 1.92,
+  "pct_from_52w_high": -20.3,
+  "volume_vs_avg": 1.93,
   "trend": "sideways",
   "darvas": {
    "status": "in box",
    "top": 101.0,
    "bottom": 85.5,
-   "days_in_box": 36,
+   "days_in_box": 37,
    "last_break": {
     "date": "2026-09-18",
     "type": "breakdown",
     "level": 95.17,
-    "bars_ago": 69
+    "bars_ago": 70
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   93.93,
+   97.0,
+   99.45
+  ],
+  "support_zones": [
+   85.5,
+   84.06,
+   80.67
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE -13% < 15%; D/E 1.2x too high)"
   },
   "chart": [
-   {
-    "d": "2025-12-26",
-    "c": 61.39
-   },
    {
     "d": "2025-12-29",
     "c": 64.0
@@ -1301,7 +1305,11 @@
    },
    {
     "d": "2026-12-31",
-    "c": NaN
+    "c": 87.68
+   },
+   {
+    "d": "2027-01-01",
+    "c": 88.56
    }
   ]
  },
@@ -1394,6 +1402,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMilwFBVV95cUxOa0NHSjlQaW44YmdMT1V0MUJtV1F0TUpoMTNGM193X0w4U0dySExFWDJ4YXBqUVdNZlkydGF2YTJIanRNd3dwdk91VVdiYkJJM3FmMXVVbmloY1lDLU0xazdOYTFJN0QyWlNuMXBITEMtUE9LeDhQM0hzNTJmMmtyU1lDSVlxZ0hVNVV5UUQxbllNM0RiS2RZ",
+   "title": "1. The Global Macro-financial Environment | Financial Stability Review – October 2026 - www.rba.gov.au",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa0NHSjlQaW44YmdMT1V0MUJtV1F0TUpoMTNGM193X0w4U0dySExFWDJ4YXBqUVdNZlkydGF2YTJIanRNd3dwdk91VVdiYkJJM3FmMXVVbmloY1lDLU0xazdOYTFJN0QyWlNuMXBITEMtUE9LeDhQM0hzNTJmMmtyU1lDSVlxZ0hVNVV5UUQxbllNM0RiS2RZ?oc=5",
+   "date": "Wed, 21 Oct 2026 07:00:00 GMT",
+   "source": "www.rba.gov.au"
+  },
   {
    "id": "CBMiakFVX3lxTE1ieW5URXo1R25BTFpNQ1UxZmI2NHpTSi1Ja0ljd1FCckJRbjJLVEo5RUZyZWlyTmFfYWNCOFpURldPUl9tZkJhMlZOS1R5b3BFMXdRZWFhWWVaVTY2OEJsYTQzU3NKMDdjM2c",
    "title": "Speech Managing Australia’s Official Reserve Assets - Reserve Bank of Australia",
@@ -1626,27 +1641,27 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 86.86,
+  "price": 87.87,
   "dots": [
    -2,
    -1,
    0,
-   -2,
+   -1,
    1
   ],
   "positive": 1,
-  "reason": "Gate ✗ · RSI 41 · Wave down wave 3/5 · Value -83%",
+  "reason": "Gate ✗ · RSI 43 · Wave down wave 3/5 · Value -84%",
   "caps": [
    "quality veto: fails gate: ROE -13% < 15%; D/E 1.2x too high"
   ],
   "plan": null,
   "change": null,
-  "fund_asof": "2026-12-29",
+  "fund_asof": "2027-01-01",
   "wave": "down wave 3 of 5 (early, below the wave-1 top)",
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-30",
-   "built_at": "2026-12-31T01:58+05:30",
+   "session_date": "2026-12-31",
+   "built_at": "2027-01-01T02:13+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

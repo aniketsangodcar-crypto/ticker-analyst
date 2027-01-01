@@ -1,6 +1,6 @@
 {
  "symbol": "AEQUS",
- "updated": "2027-01-01T02:13+05:30",
+ "updated": "2027-01-01T18:17+05:30",
  "added": "2026-12-12",
  "info": {
   "name": "Aequs Limited",
@@ -258,41 +258,45 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 55.5,
-  "macd": 0.94,
-  "macd_signal": 0.22,
-  "macd_histogram": 0.71,
-  "atr": 9.39,
-  "dma50": NaN,
-  "dma200": NaN,
+  "close": 232.9,
+  "rsi14": 50.1,
+  "macd": 0.99,
+  "macd_signal": 0.41,
+  "macd_histogram": 0.58,
+  "atr": 9.26,
+  "dma50": 229.9,
+  "dma200": 216.56,
   "high_52w": 294.7,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.26,
-  "trend": "sideways",
+  "pct_from_52w_high": -21.0,
+  "volume_vs_avg": 0.45,
+  "trend": "up",
   "darvas": {
    "status": "in box",
    "top": 248.22,
    "bottom": 226.69,
-   "days_in_box": 0,
+   "days_in_box": 1,
    "last_break": {
     "date": "2026-10-15",
     "type": "breakdown",
     "level": 260.6,
-    "bars_ago": 51
+    "bars_ago": 52
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   246.0,
+   256.2,
+   271.21
+  ],
+  "support_zones": [
+   226.69,
+   216.62,
+   213.41
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE -18% < 15%)"
   },
   "chart": [
-   {
-    "d": "2025-12-26",
-    "c": 139.37
-   },
    {
     "d": "2025-12-29",
     "c": 134.72
@@ -1287,7 +1291,11 @@
    },
    {
     "d": "2026-12-31",
-    "c": NaN
+    "c": 237.04
+   },
+   {
+    "d": "2027-01-01",
+    "c": 232.9
    }
   ]
  },
@@ -1376,6 +1384,13 @@
   "days": 90
  },
  "news": [
+  {
+   "id": "CBMilgFBVV95cUxPejdtRUQxZlpQRDF5c2c5ZjVyTVZ5TmU5RnBDRFdhd1haUlc0WVl1S2I0MHZWMjNsc3I1aElaNmZYUjNLaW5aU2JicnFzVEZDUVVLZ0lLTzV6YmlPRDU4blpnYzhuOUlMdC1XNmF0S2V4dkNOUjFVcWwxbXpINlVlNGs1dGhOcFdwcFpsaC1HM0JyZmZhWEE",
+   "title": "Compare with - Equitymaster",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPejdtRUQxZlpQRDF5c2c5ZjVyTVZ5TmU5RnBDRFdhd1haUlc0WVl1S2I0MHZWMjNsc3I1aElaNmZYUjNLaW5aU2JicnFzVEZDUVVLZ0lLTzV6YmlPRDU4blpnYzhuOUlMdC1XNmF0S2V4dkNOUjFVcWwxbXpINlVlNGs1dGhOcFdwcFpsaC1HM0JyZmZhWEE?oc=5",
+   "date": "Thu, 31 Dec 2026 23:32:35 GMT",
+   "source": "Equitymaster"
+  },
   {
    "id": "CBMijwFBVV95cUxOVGxac2VNWlpEblZfdXFOX1dZVVQ0d29tNWlBSFhNN0tBbVNqck43UlotUVVOdVlYXzFuV0l2SUYtWDQ2ZmJzRnBnT3ZfRFFFNFotNjhNQVFEZ01HQmxjZnhaWmxObVhMQTZzMFhQeWRqYms0QjhDdnZaMXpEdEVYWkFuOEZEUkF3eWRrTUlmVQ",
    "title": "Aequs Share Price Decline Despite New Long-Term Safran Deals For Airbus And Boeing Components - Kotak Neo",
@@ -1574,27 +1589,27 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 239.94,
+  "price": 237.09,
   "dots": [
    -2,
    1,
    0,
-   1,
+   0,
    1
   ],
-  "positive": 3,
-  "reason": "Gate ✗ · RSI 56 · Wave wave 3/5",
+  "positive": 2,
+  "reason": "Gate ✗ · RSI 53 · Wave unclear",
   "caps": [
    "quality veto: fails gate: ROE -18% < 15%"
   ],
   "plan": null,
   "change": null,
   "fund_asof": "2026-12-30",
-  "wave": "up wave 3 of 5 (early, below the wave-1 top)",
+  "wave": null,
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-30",
-   "built_at": "2026-12-31T01:58+05:30",
+   "session_date": "2026-12-31",
+   "built_at": "2027-01-01T02:13+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

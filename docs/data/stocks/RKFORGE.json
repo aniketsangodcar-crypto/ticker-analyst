@@ -1,6 +1,6 @@
 {
  "symbol": "RKFORGE",
- "updated": "2027-01-01T02:17+05:30",
+ "updated": "2027-01-01T18:20+05:30",
  "added": "2026-12-16",
  "info": {
   "name": "Ramkrishna Forgings Limited",
@@ -305,41 +305,43 @@
   }
  },
  "technicals": {
-  "close": NaN,
-  "rsi14": 57.8,
-  "macd": 34.9,
-  "macd_signal": 37.5,
-  "macd_histogram": -2.6,
-  "atr": 34.42,
-  "dma50": NaN,
-  "dma200": NaN,
-  "high_52w": 930.9,
-  "pct_from_52w_high": NaN,
-  "volume_vs_avg": 0.63,
-  "trend": "sideways",
+  "close": 939.15,
+  "rsi14": 67.0,
+  "macd": 35.96,
+  "macd_signal": 37.15,
+  "macd_histogram": -1.19,
+  "atr": 35.79,
+  "dma50": 785.58,
+  "dma200": 660.26,
+  "high_52w": 949.0,
+  "pct_from_52w_high": -1.0,
+  "volume_vs_avg": 1.23,
+  "trend": "up",
   "darvas": {
-   "status": "in box",
+   "status": "fresh breakout",
    "top": 930.9,
-   "bottom": 864.6,
-   "days_in_box": 0,
+   "bottom": null,
+   "days_in_box": null,
    "last_break": {
-    "date": "2026-12-01",
+    "date": "2027-01-01",
     "type": "breakout",
-    "level": 804.0,
-    "bars_ago": 21
+    "level": 930.9,
+    "bars_ago": 0
    }
   },
-  "breakout_zones": [],
-  "support_zones": [],
+  "breakout_zones": [
+   949.0
+  ],
+  "support_zones": [
+   785.58,
+   735.05,
+   713.35
+  ],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 6% < 15%)"
   },
   "chart": [
-   {
-    "d": "2025-12-26",
-    "c": 511.6
-   },
    {
     "d": "2025-12-29",
     "c": 512.9
@@ -1334,7 +1336,11 @@
    },
    {
     "d": "2026-12-31",
-    "c": NaN
+    "c": 915.15
+   },
+   {
+    "d": "2027-01-01",
+    "c": 939.15
    }
   ]
  },
@@ -1626,7 +1632,55 @@
    "red_flags": []
   }
  ],
- "reports": [],
+ "reports": [
+  {
+   "date": "01-Jan-2027 13:22:04",
+   "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+   "url": "https://nsearchives.nseindia.in/corporate/RKFORGE_01012027132110_STExcIntPlantVisit12Jan27.pdf",
+   "debrief": {
+    "headline": "Ramkrishna Forgings schedules institutional plant visit in Jamshedpur with no financial presentation planned.",
+    "key_numbers": [
+     "Net debt ₹2,281.6 crore",
+     "Cash ₹167.2 crore",
+     "Total debt ₹2,448.8 crore",
+     "Net debt to EBITDA 3.95"
+    ],
+    "unit_metrics": [],
+    "guidance": "none given",
+    "changes": "UNVERIFIED: Added a physical plant visit for institutional investors in Jamshedpur on January 12, 2027.",
+    "red_flags": [
+     "High net debt of ₹2,281.6 crore with a stretched net debt to EBITDA of 3.95",
+     "Rich valuation at a PE of 90.2 against a historical median of 37.0"
+    ],
+    "impact": "neutral",
+    "action": "Avoid buying given the stretched leverage of ₹2,281.6 crore and rich PE of 90.2 until debt materially reduces."
+   }
+  },
+  {
+   "date": "01-Jan-2027 14:43:17",
+   "subject": "Press Release",
+   "url": "https://nsearchives.nseindia.in/corporate/RKFORGE_01012027144248_StExcPressrelease1Jan27.pdf",
+   "debrief": {
+    "headline": "JV commences commercial production at Chennai forged wheel facility.",
+    "key_numbers": [
+     "Project investment of ₹2,181 crore",
+     "Annual production capacity of 2,28,000 wheels",
+     "Ministry of Railways contract valued at ₹12,227 crore",
+     "Contract volume of 15.40 lakh forged wheels over 20 years",
+     "Annual offtake of 80,000 wheels",
+     "RKFL holds a 51% stake in JV"
+    ],
+    "unit_metrics": [],
+    "guidance": "none given",
+    "changes": "The joint venture transitioned from a project phase to commercial production at the Chennai facility.",
+    "red_flags": [
+     "Net debt of ₹2,281.6 crore and high net debt to EBITDA of 3.95x indicate a stretched balance sheet for funding heavy capital projects."
+    ],
+    "impact": "positive",
+    "action": "Acknowledge long-term order visibility and diversification, but monitor leverage and cash flows closely before adding to positions at a rich PE of 90.2x."
+   }
+  }
+ ],
  "data_flags": [
   "EV/FCF n/a (free cash flow negative, near zero or missing)",
   "Only 4 years of statements available (Yahoo gives ~4); 5-year view not verifiable",
@@ -1636,7 +1690,7 @@
  ],
  "verdict": {
   "verdict": "AVOID",
-  "price": 882.15,
+  "price": 913.05,
   "dots": [
    -2,
    -2,
@@ -1645,7 +1699,7 @@
    1
   ],
   "positive": 3,
-  "reason": "Gate ✗ · RSI 58 · Wave wave 1/5 · Value -40%",
+  "reason": "Gate ✗ · RSI 63 · Wave wave 1/5 · Value -42%",
   "caps": [
    "quality veto: fails gate: ROE 6% < 15%"
   ],
@@ -1655,8 +1709,8 @@
   "wave": "up wave 1 of 5 (new impulse)",
   "invalidation": null,
   "source": {
-   "session_date": "2026-12-30",
-   "built_at": "2026-12-31T01:58+05:30",
+   "session_date": "2026-12-31",
+   "built_at": "2027-01-01T02:13+05:30",
    "engine": "confluence v1 (5 pillars, vetoes)"
   }
  }

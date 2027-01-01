@@ -1,13 +1,13 @@
 {
- "updated": "2027-01-01T23:11+05:30",
+ "updated": "2027-01-02T02:41+05:30",
  "stocks": [
   {
    "symbol": "MOLBIO",
    "name": "Molbio Diagnostics Limited",
    "sector": "Healthcare",
    "added": "2026-12-12",
-   "price": 1456.3,
-   "pct_from_52w_high": -13.7,
+   "price": NaN,
+   "pct_from_52w_high": NaN,
    "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
@@ -31,20 +31,20 @@
     "answered": 5
    },
    "valuation_method": "P/E band vs history/sector, adjusted for growth",
-   "pe": 108.4,
+   "pe": 107.9,
    "fair_value": null,
    "upside": null,
    "red_flags": 0,
    "results": null,
-   "updated": "2027-01-01T23:11+05:30"
+   "updated": "2027-01-02T02:31+05:30"
   },
   {
    "symbol": "AEQUS",
    "name": "Aequs Limited",
    "sector": "Industrials",
    "added": "2026-12-12",
-   "price": 232.9,
-   "pct_from_52w_high": -21.0,
+   "price": NaN,
+   "pct_from_52w_high": NaN,
    "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
@@ -66,7 +66,7 @@
     "built_at": "2027-01-01T02:13+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Heavy ongoing losses and debt-fueled capital expenditure make the risk-reward unacceptably poor, so the stock is an AVOID.",
+   "ai_view": "AVOID",
    "checks": {
     "passed": 1,
     "answered": 5
@@ -77,15 +77,15 @@
    "upside": null,
    "red_flags": 2,
    "results": null,
-   "updated": "2027-01-01T23:11+05:30"
+   "updated": "2027-01-02T02:35+05:30"
   },
   {
    "symbol": "MOTILALOFS",
    "name": "Motilal Oswal Financial Services Limited",
    "sector": "Financial Services",
    "added": "2026-12-12",
-   "price": 1390.0,
-   "pct_from_52w_high": -0.6,
+   "price": NaN,
+   "pct_from_52w_high": NaN,
    "darvas": "fresh breakout",
    "setup": "wait",
    "trigger": 1336.65,
@@ -118,26 +118,26 @@
     "built_at": "2027-01-01T02:13+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Given negative cash conversion and a 39.3% downside to historical valuation norms, the stock is best monitored from the sidelines. HOLD-WATCH",
+   "ai_view": "Given the rich valuation and weak cash conversion despite strong revenue growth, the stock is a WATCH-AVOID.",
    "checks": {
     "passed": 3,
     "answered": 4
    },
    "valuation_method": "P/E vs history on through-cycle earnings, adjusted for AUM/revenue growth",
-   "pe": 30.7,
+   "pe": 31.6,
    "fair_value": 820.0,
-   "upside": -39.3,
+   "upside": -41.0,
    "red_flags": 1,
    "results": null,
-   "updated": "2027-01-01T23:11+05:30"
+   "updated": "2027-01-02T02:37+05:30"
   },
   {
    "symbol": "HDFCBANK",
    "name": "HDFC Bank Limited",
    "sector": "Financial Services",
    "added": "2026-12-13",
-   "price": 842.5,
-   "pct_from_52w_high": -16.3,
+   "price": NaN,
+   "pct_from_52w_high": NaN,
    "darvas": "breakdown",
    "setup": "avoid",
    "trigger": null,
@@ -159,26 +159,26 @@
     "built_at": "2027-01-01T02:13+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "Sluggish per-share profit growth and an ROE below capital costs warrant caution until merger synergies surface; HOLD-WATCH.",
+   "ai_view": "A premium franchise facing short-term return on equity headwinds and stagnant per-share earnings growth warrants a HOLD-WATCH.",
    "checks": {
     "passed": 4,
     "answered": 4
    },
    "valuation_method": "P/B justified by ROE and credit cost (residual income)",
-   "pe": 18.5,
+   "pe": 18.4,
    "fair_value": 380.0,
-   "upside": -55.2,
+   "upside": -54.9,
    "red_flags": 0,
    "results": "2027-01-16",
-   "updated": "2027-01-01T23:11+05:30"
+   "updated": "2027-01-02T02:39+05:30"
   },
   {
    "symbol": "RBA",
    "name": "Restaurant Brands Asia Limited",
    "sector": "Consumer Cyclical",
    "added": "2026-12-14",
-   "price": 88.56,
-   "pct_from_52w_high": -20.3,
+   "price": NaN,
+   "pct_from_52w_high": NaN,
    "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
@@ -200,7 +200,7 @@
     "built_at": "2027-01-01T02:13+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "A chronic cash burner with heavy leverage and unproven profitability, this stock is an AVOID.",
+   "ai_view": "Persistent operating losses, value destruction, and excessive debt make this uninvestable, warranting an AVOID.",
    "checks": {
     "passed": 1,
     "answered": 5
@@ -211,16 +211,16 @@
    "upside": null,
    "red_flags": 3,
    "results": null,
-   "updated": "2027-01-01T23:11+05:30"
+   "updated": "2027-01-02T02:40+05:30"
   },
   {
    "symbol": "RKFORGE",
    "name": "Ramkrishna Forgings Limited",
    "sector": "Industrials",
    "added": "2026-12-16",
-   "price": 939.15,
-   "pct_from_52w_high": -1.0,
-   "darvas": "fresh breakout",
+   "price": NaN,
+   "pct_from_52w_high": NaN,
+   "darvas": "in box",
    "setup": "avoid",
    "trigger": null,
    "snowflake": {
@@ -241,18 +241,18 @@
     "built_at": "2027-01-01T02:13+05:30",
     "engine": "confluence v1 (5 pillars, vetoes)"
    },
-   "ai_view": "The high debt load and negative free cash flow despite massive capex make this an AVOID.",
+   "ai_view": "Heavy capital intensity and weak cash generation offset the large railway order book, making the stock too expensive at these levels. AVOID",
    "checks": {
     "passed": 2,
     "answered": 7
    },
    "valuation_method": "Mid-cycle earnings x through-cycle sector P/E",
-   "pe": 90.2,
+   "pe": 92.5,
    "fair_value": 542.0,
-   "upside": -40.8,
+   "upside": -42.3,
    "red_flags": 4,
    "results": null,
-   "updated": "2027-01-01T23:11+05:30"
+   "updated": "2027-01-02T02:41+05:30"
   }
  ]
 }

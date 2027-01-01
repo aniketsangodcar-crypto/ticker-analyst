@@ -1,25 +1,25 @@
 {
  "symbol": "HDFCBANK",
- "updated": "2027-01-01T23:11+05:30",
+ "updated": "2027-01-02T02:39+05:30",
  "added": "2026-12-13",
  "info": {
   "name": "HDFC Bank Limited",
   "sector": "Financial Services",
   "industry": "Banks - Regional",
   "summary": "HDFC Bank Limited provides banking and financial products and services to individuals and businesses in India, Bahrain, Hong Kong, Singapore, and Dubai. The company operates through Treasury, Retail Banking, Wholesale Banking, Other Banking Business, Insurance Business, and Other segments. It offers savings, salary, current, rural, public provident fund, pension, and demat accounts; fixed and recurring deposits; and safe deposit lockers, as well as offshore accounts and deposits, and overdrafts against fixed deposits. The company also provides personal, home, car and pre owned car, marriage, two-wheeler, business, doctor, educational, gold, consumer, and rural loans; loans against properties, securities, mutual funds, and car; loans for professionals; government sponsored programs; and loans on credit card, as well as working capital, term loans, supply chain management, project finance, export finance, commercial vehicle / equipment finance, tractor finance, infrastructure, and agriculture finance. In addition, it offers credit, debit, prepaid, forex, and kisan gold cards; payment and collection, export, import, remittance, bank guarantee, letter of credit, trade, hedging, and merchant and cash management services; and insurance and investment products. Further, the company provides short term finance, bill discounting, structured finance, export credit, loan repayment, custodial, and documents collection services; online, mobile, and phone banking services; unified payment interface, immediate payment, national electronic funds transfer, and real time gross settlement services; channel financing, vendor financing, money market, derivatives, employee trusts, cash surplus corporates, tax payment, and bankers to rights/public issue services; and financial solutions for supply chain partners and agricultural customers. It operates branches and automated teller machines in various cities/towns. The company was incorporated in 1994 and is headquartered in Mumbai, India.",
-  "price": 847.9,
-  "market_cap": 13088557367296.0,
+  "price": 842.5,
+  "market_cap": 13005200818176.0,
   "beta": 0.343,
-  "pe": 18.533335,
-  "forward_pe": 13.810683,
-  "yahoo_insiders_pct": 0.0030899998,
+  "pe": 18.4153,
+  "forward_pe": 13.745555,
+  "yahoo_insiders_pct": 0.00307,
   "promoter_pct": null,
-  "institutions_pct": 0.59563,
-  "dividend_yield": 0.015628757,
+  "institutions_pct": 0.59586,
+  "dividend_yield": 0.015331997,
   "shares_out": 15436439406.0,
   "employees": 210109,
   "website": "https://www.hdfc.bank.in",
-  "target_mean": 974.95,
+  "target_mean": 976.2,
   "target_low": 830.0,
   "target_high": 1270.0,
   "analysts": 40
@@ -166,7 +166,7 @@
    "flags": []
   },
   "q10": {
-   "pe": 18.5,
+   "pe": 18.4,
    "pe_hist_median": 17.299999999999997,
    "pe_history": [
     [
@@ -186,7 +186,7 @@
      16.0
     ]
    ],
-   "ev_fcf": 15.1,
+   "ev_fcf": 15.0,
    "ev_fcf_hist_median": 15.7,
    "ev_fcf_history": [
     [
@@ -237,7 +237,7 @@
     "Breakdown adds to ₹162, not ₹100 (other income/one-offs)"
    ]
   },
-  "dividend_yield": 0.015628757,
+  "dividend_yield": 0.015331997,
   "dcf": {
    "meaningful": true,
    "fair": {
@@ -256,14 +256,14 @@
    },
    "method": "pb_roe",
    "method_label": "P/B justified by ROE and credit cost (residual income)",
-   "upside_base_pct": -55.2,
+   "upside_base_pct": -54.9,
    "street": {
-    "mean": 975.0,
+    "mean": 976.2,
     "lo": 830.0,
     "hi": 1270.0,
     "n": 40,
-    "gap_pct": 15.0,
-    "model_vs_street_pct": -61.0
+    "gap_pct": 15.9,
+    "model_vs_street_pct": -61.1
    },
    "unverified": [
     "credit cost not available on free data: bear case assumes 2 pts lower ROE"
@@ -271,8 +271,8 @@
    "bear": 247.0,
    "base": 380.0,
    "bull": 552.0,
-   "upside_base": -55.2,
-   "price": 847.9,
+   "upside_base": -54.9,
+   "price": 842.5,
    "flags": [
     "UNVERIFIED: credit cost not available on free data: bear case assumes 2 pts lower ROE"
    ]
@@ -299,18 +299,18 @@
   }
  },
  "technicals": {
-  "close": 842.5,
-  "rsi14": 47.6,
-  "macd": 5.81,
-  "macd_signal": 13.15,
-  "macd_histogram": -7.34,
+  "close": NaN,
+  "rsi14": 50.0,
+  "macd": 7.46,
+  "macd_signal": 13.48,
+  "macd_histogram": -6.02,
   "atr": 14.76,
-  "dma50": 813.38,
-  "dma200": 772.62,
+  "dma50": NaN,
+  "dma200": NaN,
   "high_52w": 1006.4,
-  "pct_from_52w_high": -16.3,
+  "pct_from_52w_high": NaN,
   "volume_vs_avg": 0.2,
-  "trend": "up",
+  "trend": "sideways",
   "darvas": {
    "status": "breakdown",
    "top": null,
@@ -323,15 +323,8 @@
     "bars_ago": 4
    }
   },
-  "breakout_zones": [
-   886.3,
-   994.0
-  ],
-  "support_zones": [
-   813.38,
-   762.25,
-   747.0
-  ],
+  "breakout_zones": [],
+  "support_zones": [],
   "swing": {
    "setup": "avoid",
    "note": "Verdict AVOID: no buy plan (quality veto: fails gate: ROE 11% < 15%)"
@@ -1335,50 +1328,38 @@
    },
    {
     "d": "2027-01-01",
-    "c": 842.5
+    "c": NaN
    }
   ]
  },
  "answers": {
-  "q1": "The bank generates revenue primarily through retail lending, wholesale banking, treasury, and insurance services. Segmental revenue splits are UNVERIFIED in the provided dataset.",
-  "q2": "Its moat stems from an immense branch network, a deeply entrenched low-cost deposit franchise, and trusted retail brand. However, aggressive pricing competition across home and retail loans limits pricing power.",
-  "q3": "Indian system-wide credit is projected to expand at UNVERIFIED: 12-14% annually over the next five years. Growth will be led by retail consumption loans and recovering private corporate capital expenditure.",
-  "q4": "Revenue expanded at a 27.5% CAGR to ₹249,561.8 crore in 2026, heavily distorted upward by the parent merger. EPS growth was virtually flat at a 1.0% CAGR over the period, showing uneven per-share compounding.",
-  "q5": "Standard ROIC is not applicable to commercial banks, but Return on Equity stands at a subdued 8.6%. This fails to beat its estimated 11.0% cost of equity.",
-  "q6": "Traditional debt-to-EBITDA metrics do not apply to banks, which operate on structural leverage. It holds ₹365,067.4 crore in cash against ₹664,364.0 crore in debt and borrowings.",
-  "q7": "Operating cash flows translate well into cash flow, delivering a four-year conversion rate of 144.0%. In 2026, it generated ₹106,577.6 crore in free cash flow against ₹70,479.3 crore of net profit.",
-  "q8": "Institutions control 59.6% of shares with zero promoter pledging. As a professionally managed institution, it lacks a traditional founding promoter group.",
-  "q9": "Cash deployment was directed heavily toward managing liabilities, with ₹512,280.8 crore spent repaying borrowings over four years. Shareholders received ₹55,014.0 crore in dividends, representing 14% of operating cash flow.",
-  "q10": "At a P/E of 18.5, it trades roughly in line with its historical median of 17.3. The primary bear risk is persistent margin compression from elevated deposit costs following its mega-merger.",
+  "q1": "HDFC Bank earns money through retail, wholesale, and treasury banking operations, collecting ₹2,49,561.8 crore in 2026 revenue mainly from loan interest and fees. The provided data does not break down exact segment percentage shares.",
+  "q2": "Its massive branch network and low-cost deposit franchise provide a strong moat, though retail lending faces stiff competition from peers like ICICI Bank. It has solid lending pricing power, keeping profit at ₹28.2 per ₹100 of operational revenue despite ₹74.6 in interest payouts.",
+  "q3": "Indian banking credit is projected to grow at UNVERIFIED: 12% to 14% annually over the next 5 years, supported by retail consumption and infrastructure spending.",
+  "q4": "Revenue grew at a 27.5% CAGR over the last 3 years to ₹2,49,561.8 crore in 2026, but EPS CAGR was stagnant at just 1.0%. The available data spans only 4 years, making a full 5-year trend unverifiable.",
+  "q5": "Standard ROIC/WACC metrics do not apply to banks; however, its return on equity stands at a modest 8.6%. This ROE falls short of the estimated 11.0% cost of equity, indicating weak excess economic returns post-merger.",
+  "q6": "Traditional Net Debt/EBITDA is not applicable to banks as deposits and borrowings fund operations. The bank maintains comfortable liquidity with ₹3,65,067.4 crore in cash against total borrowings of ₹6,64,364.0 crore.",
+  "q7": "Cash conversion is exceptionally high, averaging 144.0% over the last 4 years. Free cash flow reached ₹1,06,577.6 crore in 2026 compared to net income of ₹70,479.3 crore.",
+  "q8": "Institutions hold a dominant 59.6% stake with zero pledged shares. Promoter shareholding is unverified from the available data as the bank is professionally managed without an identifiable promoter group.",
+  "q9": "Over 4 years, operating cash flow totaled ₹3,81,370.0 crore, with capital expenditure taking just 6% (₹21,663.9 crore) and dividends taking 14% (₹55,014.0 crore). The vast majority went toward managing obligations, including ₹5,12,280.8 crore in debt repayment.",
+  "q10": "At a P/E of 18.4x, valuation is roughly in line with its historical median of 17.3x, while its EV/FCF of 15.0x sits slightly below its 15.7x median. The number one risk is prolonged margin compression and sluggish ROE recovery following the HDFC Ltd merger integration.",
   "unit_economics": [
    {
-    "metric": "Interest cost to revenue",
+    "metric": "Cost of funds & credit cost breakdown per ₹100 revenue",
     "value": "74.6%",
-    "plain": "For every ₹100 of revenue, the bank pays ₹74.6 out as interest to depositors and lenders.",
-    "source": "computed"
-   },
-   {
-    "metric": "Operating overhead to revenue",
-    "value": "48.0%",
-    "plain": "For every ₹100 of revenue, it spends ₹48.0 on employee salaries, branches, and administration.",
-    "source": "computed"
-   },
-   {
-    "metric": "Owner profit retention",
-    "value": "28.2%",
-    "plain": "For every ₹100 of revenue, it keeps ₹28.2 as net profit after accounting for non-interest income and tax.",
+    "plain": "For every ₹100 of revenue, the bank pays ₹74.6 to depositors and lenders as interest, spends ₹48.0 on operations, and retains ₹28.2 as net profit.",
     "source": "computed"
    }
   ],
-  "industry_metric": "Cost of Funds %",
-  "bull": "Unmatched branch distribution and cross-selling scale post-merger offer strong long-term compounding as India's private credit demand grows.",
-  "bear": "A weak 8.6% ROE and stagnant 1.0% EPS CAGR highlight prolonged merger integration indigestion and margin pressure.",
-  "verdict": "Sluggish per-share profit growth and an ROE below capital costs warrant caution until merger synergies surface; HOLD-WATCH.",
-  "peer_note": "HDFC Bank trades at 18.5 times earnings, cheaper than Kotak (24.2) and ICICI Bank (19.9), but its 1.0% EPS CAGR lags ICICI's stronger post-merger operational momentum.",
+  "industry_metric": "Cost of funds %",
+  "bull": "HDFC Bank boasts unmatched deposit scale, robust cash generation, and a dominant market share to ride long-term Indian credit growth.",
+  "bear": "Stagnant EPS growth of 1.0% and an ROE of 8.6% trailing its cost of equity signal ongoing digestion issues from the mortgage merger.",
+  "verdict": "A premium franchise facing short-term return on equity headwinds and stagnant per-share earnings growth warrants a HOLD-WATCH.",
+  "peer_note": "HDFC Bank trades at 18.4x P/E, cheaper than ICICI Bank at 20.0x and Kotak Mahindra Bank at 24.1x, but suffers from slower recent EPS growth.",
   "flags": [
-   "Segment revenue breakdown UNVERIFIED in provided data",
-   "Credit cost and Net Interest Margin (NIM) not reported in data",
-   "Standard 5-year historical view limited to 4 years of data"
+   "5-year financial history unavailable (only 4 years provided)",
+   "Promoter shareholding not verified from an NSE shareholding pattern source",
+   "Credit cost and NIM not available in free data"
   ]
  },
  "peers": [
@@ -1391,18 +1372,7 @@
    "revenue_cagr": 18.1,
    "roic": null,
    "net_debt_ebitda": null,
-   "pe": 19.9
-  },
-  {
-   "symbol": "AXISBANK",
-   "name": "Axis Bank Limited",
-   "revenue_cr": 88067.3,
-   "ebitda_margin": null,
-   "direct_cost_per_100": null,
-   "revenue_cagr": 12.2,
-   "roic": null,
-   "net_debt_ebitda": null,
-   "pe": 14.6
+   "pe": 20.0
   },
   {
    "symbol": "KOTAKBANK",
@@ -1413,7 +1383,18 @@
    "revenue_cagr": 14.1,
    "roic": null,
    "net_debt_ebitda": null,
-   "pe": 24.2
+   "pe": 24.1
+  },
+  {
+   "symbol": "AXISBANK",
+   "name": "Axis Bank Limited",
+   "revenue_cr": 88067.3,
+   "ebitda_margin": null,
+   "direct_cost_per_100": null,
+   "revenue_cagr": 12.2,
+   "roic": null,
+   "net_debt_ebitda": null,
+   "pe": 14.9
   }
  ],
  "red_flags": [],
@@ -1432,21 +1413,14 @@
    "id": "CBMiW0FVX3lxTE1WdkJlRjNJZE9HNjlMcXd2U25qbnUtMFhSRXRscVA3UW9nRElrZ0oxTWdEaENMS1J1YWNsU2xUTG9uMV9GZkhaeU0zcmtoV1B1RjA1bExTNE1sNDA",
    "title": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance Singapore",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WdkJlRjNJZE9HNjlMcXd2U25qbnUtMFhSRXRscVA3UW9nRElrZ0oxTWdEaENMS1J1YWNsU2xUTG9uMV9GZkhaeU0zcmtoV1B1RjA1bExTNE1sNDA?oc=5",
-   "date": "Wed, 30 Dec 2026 13:59:59 GMT",
+   "date": "Thu, 31 Dec 2026 17:26:01 GMT",
    "source": "Yahoo Finance Singapore"
   },
   {
-   "id": "CBMia0FVX3lxTE5aN1hUNVlDOTVoMVpJZ2lrQ2ZhdmhQTnUzakVpNWRCQ0Z1eXVFZnNJYy1zSlBqNFJEMlpJbFhMV01tYWFocXY0UUtaUU5ocm9jNTV4RllWbGp5MlZhaTYyeXB1RDFSU2t6NW93",
-   "title": "HDFCBANK Outlook for the Week (December 28, 2026 – January 01, 2027) - Equitypandit",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aN1hUNVlDOTVoMVpJZ2lrQ2ZhdmhQTnUzakVpNWRCQ0Z1eXVFZnNJYy1zSlBqNFJEMlpJbFhMV01tYWFocXY0UUtaUU5ocm9jNTV4RllWbGp5MlZhaTYyeXB1RDFSU2t6NW93?oc=5",
-   "date": "Thu, 24 Dec 2026 08:00:00 GMT",
-   "source": "Equitypandit"
-  },
-  {
-   "id": "CBMivAFBVV95cUxPX2JTak0tYk9wYXp0TVJpZ1RmYUx0cU5mSmhpb0sxYVVNNGNBWjZaQnNxS1p2Q1UwY0dhQ24xY0NMa0haSHhOaEh5ekFPbE1OVG5YaGR6ckZSTmVVbFRwdWx4NGRna21FMjQ1VXpTSEZUTExkMndKcDVmOFlBbnJ2bk1kVTYteU1mR1dxWWM4Slluc2hJSnk3ckdVQ0ItbU40bkdrdW1TbFAxMzFTbGphNkhvYlRJT09lbFMxLQ",
-   "title": "HDFC Bank Limited Schedules Board Meeting for Financial Results and Announces Trading Window Closure - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX2JTak0tYk9wYXp0TVJpZ1RmYUx0cU5mSmhpb0sxYVVNNGNBWjZaQnNxS1p2Q1UwY0dhQ24xY0NMa0haSHhOaEh5ekFPbE1OVG5YaGR6ckZSTmVVbFRwdWx4NGRna21FMjQ1VXpTSEZUTExkMndKcDVmOFlBbnJ2bk1kVTYteU1mR1dxWWM4Slluc2hJSnk3ckdVQ0ItbU40bkdrdW1TbFAxMzFTbGphNkhvYlRJT09lbFMxLQ?oc=5",
-   "date": "Tue, 22 Dec 2026 08:00:00 GMT",
+   "id": "CBMisAFBVV95cUxPOFFrYWh2T3lYZW5ObzNzRFFoSEFoMy0wT21iV2F2T3dKc3dtaDhKSk1MSUVwZHFMNGZlMGpFYlFwY0RPS0FwMy1wQ0ljNXRZeUtDY3pSRmZzbUpoX3ZNeURnWVNtVDhRTEM2ZlhjVDFLNkppUW9FM2xWRWtnYzV5MnJWTjFGb3gycTZhMV80UzRjNXJ3MFo4OVdreldUY2RLcllCdnNCbjQyTkFsTmtmcA",
+   "title": "HDFC Bank Limited Reports Grant of Equity Stock Options and Restricted Stock Units - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFFrYWh2T3lYZW5ObzNzRFFoSEFoMy0wT21iV2F2T3dKc3dtaDhKSk1MSUVwZHFMNGZlMGpFYlFwY0RPS0FwMy1wQ0ljNXRZeUtDY3pSRmZzbUpoX3ZNeURnWVNtVDhRTEM2ZlhjVDFLNkppUW9FM2xWRWtnYzV5MnJWTjFGb3gycTZhMV80UzRjNXJ3MFo4OVdreldUY2RLcllCdnNCbjQyTkFsTmtmcA?oc=5",
+   "date": "Tue, 15 Dec 2026 08:00:00 GMT",
    "source": "Nasdaq"
   },
   {
@@ -1457,18 +1431,25 @@
    "source": "Simply Wall St"
   },
   {
+   "id": "CBMi4AFBVV95cUxORW9RWGtBSHlDdGZtVUZhNnhZa2xCUWNIal90aGdYQ0lfQkhVM1RzZExQTFMyOTBKM1VMYU5xOXdGUVNmZWNlSFBSa2xqNnN1a25PR2xVX244Y1Q2YWU2M1h6VDdtR1VTSk96WkYzNVJELTU4SVp1dkZ0N25ONGYxQjdsQ3ljejdzZ1llcWE5V3A2QVpZYVF3dmdqTE1uY3ZXbTQ5aUVnMjJqWkN1UEFnT2doaTVLMnJJOW56U3BDMVlFNVphMzJnNXQyR0wwVTRzWjY2ZzNLc25kaHVPNk9EWg",
+   "title": "Stock Of The Day \n\nBuy HDFC Bank Futures on decline:\n\nSL 800 Tgt 828, 835, 842\n-New MD Anup Bagchi is meeting with Investors in Singapore is very encouraging\n\n#StockOfTheDay #HDFCBank #StockMarketToday #AnilSinghvi - Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORW9RWGtBSHlDdGZtVUZhNnhZa2xCUWNIal90aGdYQ0lfQkhVM1RzZExQTFMyOTBKM1VMYU5xOXdGUVNmZWNlSFBSa2xqNnN1a25PR2xVX244Y1Q2YWU2M1h6VDdtR1VTSk96WkYzNVJELTU4SVp1dkZ0N25ONGYxQjdsQ3ljejdzZ1llcWE5V3A2QVpZYVF3dmdqTE1uY3ZXbTQ5aUVnMjJqWkN1UEFnT2doaTVLMnJJOW56U3BDMVlFNVphMzJnNXQyR0wwVTRzWjY2ZzNLc25kaHVPNk9EWg?oc=5",
+   "date": "Thu, 19 Nov 2026 08:00:00 GMT",
+   "source": "Facebook"
+  },
+  {
+   "id": "CBMickFVX3lxTE8xVWhRc1lydXNhZjJSREw0VlJKSTRIbUxQejRMLXlrbDFla2F6azZJd1l5eUUyM3hYaVlLT1hvNjdlMU5rVWQzUTh3azUzaF9nUlNMSjk5MTBrN3pyVXgwaEpScnR4RU02SDVXVGs3Tm9QQQ",
+   "title": "HDFC Bank Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xVWhRc1lydXNhZjJSREw0VlJKSTRIbUxQejRMLXlrbDFla2F6azZJd1l5eUUyM3hYaVlLT1hvNjdlMU5rVWQzUTh3azUzaF9nUlNMSjk5MTBrN3pyVXgwaEpScnR4RU02SDVXVGs3Tm9QQQ?oc=5",
+   "date": "Fri, 25 Dec 2026 08:00:00 GMT",
+   "source": "NDTV Profit"
+  },
+  {
    "id": "CBMi2wFBVV95cUxNVnNFc3JGNlRQZ1pXTUxwdnBIS3hqd2VrNjMwdDZ6OVhlM0VHZTl2d2RwUjJ6ZTdzYUNpZVBwUzVmS3ltMmQ1RmpYSEkxSU9sQUQwemx0VExsVzJ5LWloM214djZzU1p2dmxPYVFGRWZwOU5UOG5aNUxNNW1wRnMtUHhnX3lRdElFS1ZmcUdKdHBldC1YZ0VIb2lhVnRXR3BkUWY3blotMHRMQlhvZy1PWFBQOHpGeERKUnNhZV9EZGpocVVQUUw4V3FVelpIVlpXQkFFT1I0ZXZDUlU",
    "title": "HDFC Bank Limited Stock 12‑Month Price Target Cut to INR 957.95, Implies 41% Upside - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVnNFc3JGNlRQZ1pXTUxwdnBIS3hqd2VrNjMwdDZ6OVhlM0VHZTl2d2RwUjJ6ZTdzYUNpZVBwUzVmS3ltMmQ1RmpYSEkxSU9sQUQwemx0VExsVzJ5LWloM214djZzU1p2dmxPYVFGRWZwOU5UOG5aNUxNNW1wRnMtUHhnX3lRdElFS1ZmcUdKdHBldC1YZ0VIb2lhVnRXR3BkUWY3blotMHRMQlhvZy1PWFBQOHpGeERKUnNhZV9EZGpocVVQUUw4V3FVelpIVlpXQkFFT1I0ZXZDUlU?oc=5",
    "date": "Tue, 27 Oct 2026 07:00:00 GMT",
    "source": "TradingView"
-  },
-  {
-   "id": "CBMiUEFVX3lxTE5OR1M3THRtTERvWDhiSGhfemR6Q0xDSUQwMVFpZlNFMWh6LU1FV1RnZGlONW82UTFHVkw3bGtfVkZDRWMtSHVtYzB3QmdXSzJI",
-   "title": "HDFC Bank Limited (HDB) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OR1M3THRtTERvWDhiSGhfemR6Q0xDSUQwMVFpZlNFMWh6LU1FV1RnZGlONW82UTFHVkw3bGtfVkZDRWMtSHVtYzB3QmdXSzJI?oc=5",
-   "date": "Thu, 31 Dec 2026 11:07:13 GMT",
-   "source": "Yahoo! Finance Canada"
   },
   {
    "id": "CBMiYkFVX3lxTE9zTTZEM0d6dExZRVlWUF8tV2VmOFk5aGpqdC1nX0YxRVFOMWZ4UFNpd3YtT3drTUJua2RVZUl5QXN2OFJUY3lRcWhRLW1saHEtUTh2NVRzdnBRcjF2ZFhNdmpR",
@@ -1478,10 +1459,10 @@
    "source": "TechGraph"
   },
   {
-   "id": "CBMisAFBVV95cUxPOFFrYWh2T3lYZW5ObzNzRFFoSEFoMy0wT21iV2F2T3dKc3dtaDhKSk1MSUVwZHFMNGZlMGpFYlFwY0RPS0FwMy1wQ0ljNXRZeUtDY3pSRmZzbUpoX3ZNeURnWVNtVDhRTEM2ZlhjVDFLNkppUW9FM2xWRWtnYzV5MnJWTjFGb3gycTZhMV80UzRjNXJ3MFo4OVdreldUY2RLcllCdnNCbjQyTkFsTmtmcA",
-   "title": "HDFC Bank Limited Reports Grant of Equity Stock Options and Restricted Stock Units - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFFrYWh2T3lYZW5ObzNzRFFoSEFoMy0wT21iV2F2T3dKc3dtaDhKSk1MSUVwZHFMNGZlMGpFYlFwY0RPS0FwMy1wQ0ljNXRZeUtDY3pSRmZzbUpoX3ZNeURnWVNtVDhRTEM2ZlhjVDFLNkppUW9FM2xWRWtnYzV5MnJWTjFGb3gycTZhMV80UzRjNXJ3MFo4OVdreldUY2RLcllCdnNCbjQyTkFsTmtmcA?oc=5",
-   "date": "Tue, 15 Dec 2026 08:00:00 GMT",
+   "id": "CBMivAFBVV95cUxPX2JTak0tYk9wYXp0TVJpZ1RmYUx0cU5mSmhpb0sxYVVNNGNBWjZaQnNxS1p2Q1UwY0dhQ24xY0NMa0haSHhOaEh5ekFPbE1OVG5YaGR6ckZSTmVVbFRwdWx4NGRna21FMjQ1VXpTSEZUTExkMndKcDVmOFlBbnJ2bk1kVTYteU1mR1dxWWM4Slluc2hJSnk3ckdVQ0ItbU40bkdrdW1TbFAxMzFTbGphNkhvYlRJT09lbFMxLQ",
+   "title": "HDFC Bank Limited Schedules Board Meeting for Financial Results and Announces Trading Window Closure - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX2JTak0tYk9wYXp0TVJpZ1RmYUx0cU5mSmhpb0sxYVVNNGNBWjZaQnNxS1p2Q1UwY0dhQ24xY0NMa0haSHhOaEh5ekFPbE1OVG5YaGR6ckZSTmVVbFRwdWx4NGRna21FMjQ1VXpTSEZUTExkMndKcDVmOFlBbnJ2bk1kVTYteU1mR1dxWWM4Slluc2hJSnk3ckdVQ0ItbU40bkdrdW1TbFAxMzFTbGphNkhvYlRJT09lbFMxLQ?oc=5",
+   "date": "Tue, 22 Dec 2026 08:00:00 GMT",
    "source": "Nasdaq"
   }
  ],
@@ -1624,13 +1605,13 @@
  ],
  "reports": [],
  "data_flags": [
+  "5-year financial history unavailable (only 4 years provided)",
   "Breakdown adds to ₹162, not ₹100 (other income/one-offs)",
-  "Credit cost and Net Interest Margin (NIM) not reported in data",
+  "Credit cost and NIM not available in free data",
   "Net Debt/EBITDA not computable from available data",
   "Only 4 years of statements available (Yahoo gives ~4); 5-year view not verifiable",
+  "Promoter shareholding not verified from an NSE shareholding pattern source",
   "Promoter shareholding not verified from an NSE shareholding-pattern source",
-  "Segment revenue breakdown UNVERIFIED in provided data",
-  "Standard 5-year historical view limited to 4 years of data",
   "UNVERIFIED: credit cost not available on free data: bear case assumes 2 pts lower ROE",
   "Use ROE as context; separately assess asset quality, capital adequacy, NIM, credit cost and leverage.",
   "Yahoo insider ownership is not a substitute for Indian promoter shareholding"
